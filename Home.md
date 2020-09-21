@@ -1,4 +1,4 @@
-Welcome to the projetIntegrationGrp6 wiki!
+Welcome to the projet Integration Grp6 wiki!
 
 # Membres 
 
