@@ -1,9 +1,82 @@
+# Introduction
+ Notre projet est de créer une porte coulissante connectée en Wi-Fi. La gestion des portes sera possible via une application mobile, contenant toutes les fonctionnalités nécessaire à son bon fonctionnement (ouverture/fermeture des portes, tags de porte, historique de fréquentation, ...)
+
+Les différents User Stories ci-dessous vont expliquer les différents fonctionnalités possibles par et via cette porte.
+
 # User Stories
- Voici les différents User Stories que nous allons développer dans le cadre de notre projet, triées par ordre d'importance :
-1. En tant qu’utilisateur, je veux pouvoir m’identifier pour accéder à l’application.
-2. En tant qu’utilisateur, je veux pouvoir enregistrer une porte dans mon application.
-3. En tant qu’utilisateur, je veux pouvoir gérer une porte.(nom, permission, historique, suppression)
-4. En tant qu’utilisateur, je veux pouvoir ouvrir ou fermer une porte choisie à distance.
-5. En tant qu’utilisateur, je veux pouvoir ouvrir une porte pendant un temps déterminé, et qu’elle se ferme une fois ce temps dépassé.
-6. En tant qu’utilisateur, je veux pouvoir consulter et modifier mes données personnelles.
+## US n°1 : Inscription 
+En tant qu’utilisateur, je veux pouvoir me créer un compte sur l’application.
+Lorsque j’ouvre l’application j'atterris sur l’écran de connexion sur lequel se trouve un bouton d’inscription me renvoyant sur formulaire me permettant de m’inscrire.
+
+Dans ce formulaire je désire indiquer : 
+* Nom
+* Prénom
+* Pseudo
+* Téléphone
+* Sexe
+* Mon adresse mail
+* Mon mot de passe
+* La confirmation de mon mot de passe
+
+Je veux aussi pouvoir visualiser mon mot de passe afin de vérifier que celui-ci est bon.
+
+Finalement en cas de soucis dans le remplissage du formulaire, je veux que celui-ci nous prévienne (ex : mdp de confirmation non correct) .
+
+## US n°2 : Connexion
+En tant qu’utilisateur, je veux pouvoir me connecter à mon compte pour accéder aux fonctionnalités de l’application.
+
+Démarrage de l’application: 
+* Un formulaire de connexion avec adresse mail et mot de passe
+* Un bouton de connexion. 
+* Un bouton d’inscription pour un nouvel utilisateur
+* Un bouton de récupération de mot de passe. 
+
+## US n°3 : Réinitialisation de mot de passe
+En tant qu’utilisateur, je veux pouvoir réinitialiser mon mot de passe en cas d’oubli. 
+* Lors du démarrage de l’application, un bouton “Réinitialiser mon mot de passe” doit me renvoyer vers une formulaire qui demande l’adresse mail de l’utilisateur. 
+* Un mail sera ensuite envoyé à l’adresse mail correspondante, pour confirmer la demande de réinitialisation de mot de passe.
+* Si la personne confirme via mail, l’application s’ouvrira avec un nouveau formulaire qui demandera 2 fois le nouveau mot de passe.
+
+## US n°4 : Ajout d'une porte
+En tant qu’utilisateur, je souhaite pouvoir ajouter une porte via un id et un mot de passe.
+* Une porte, lors de son intégration en base de données, se verra attribuer un ID ainsi qu’un mot de passe aléatoire.
+* Ce mot de passe et cet ID seront communiqués à l’utilisateur qui a fait la demande de la porte.
+* Dans le menu des navigations, l’utilisateur aura un onglet pour ajouter une porte.
+* L’utilisateur pourra ensuite ajouter une porte via son ID et s’y connecter via son mot de passe attribué.
+
+## US n°5 : Liste des portes
+
+En tant qu’utilisateur, je veux pouvoir avoir accès à la liste des portes pour lesquelles j’ai accès.
+ 
+* Dans le menu de navigation, l’utilisateur aura un onglet “Mes portes” .
+* Dans cet onglet, l’utilisateur trouvera une liste des portes auxquelles il a accès.
+* Lorsque l’utilisateur cliquera sur une des portes, il aura d’abord cela l'amènera sur une page contenant les informations de cette porte.
+* Tout d’abord l'utilisateur aura l’information du statut de la porte, ouverte ou fermée.
+* Ensuite, il aura accès au bouton “historique”
+* Enfin, l’utilisateur aura accès à un bouton qui sera “ouvrir” ou “fermer” selon l’état de la porte.
+	
+## US n°6 : Ouverture et fermeture de porte
+En tant qu’utilisateur, je veux pouvoir ouvrir ou fermer une porte choisie à distance via l'application.
+* Chaque porte a une lumière de couleur indiquant son état (ouverte, fermée).
+* Un bouton sur chaque porte permettra de gérer l'ouverture ou la fermeture de celle-ci.
+* L'utilisateur sera prévenu par un indice de couleur si une opération est déjà en cours. Le cas échéant, l'utilisateur ne pourra pas tenter d'ouvrir ou de fermer la porte.
+
+## US n°7 : Nom et tag des portes
+En tant qu’utilisateur, je veux pouvoir attribuer un nom propre ainsi qu’un tag à chaque porte enregistrée au sein de mon compte afin de la reconnaître.
+* Sur la vue contenant les informations de la porte l’utilisateur aura accès à un bouton “paramètre”.
+* Ce bouton dirigera l’utilisateur vers une vue lui permettant de modifier le tag, le nom ou la photo de la porte.
+* Dans la vue “mes portes”, les portes seront rangées par tag.
+* Pour chaque tag, les portes seront triées par ordre alphabétique.
+
+## US n°8 : Suppression de porte
+En tant qu’utilisateur, je veux pouvoir supprimer (une porte de ma liste afin de réduire le nombre de portes dans ma liste.)
+
+## US n°9 : Historique de fréquentation d'un porte
+En tant qu’utilisateur, je veux pouvoir accéder à l’historique d’utilisation d’une porte afin d’être au courant des mouvements effectués
+l’historique contiendra l’heure du mouvement ainsi que le nom de l’utilisateur.
+
+## US n°10 : Modification des données personnelles
+En tant qu’utilisateur, je veux pouvoir consulter et modifier mes données personnelles.
+Une page “Mon compte” y serait dédiée. Elle reprendrait toutes les données de l’utilisateur (nom, prénom, mail, mdp,...) ainsi qu’un bouton permettant à l’utilisateur de modifier ses informations personnelles. 
+
 
