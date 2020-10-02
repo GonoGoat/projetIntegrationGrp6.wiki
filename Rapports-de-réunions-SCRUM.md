@@ -36,3 +36,20 @@
 * Mécanisme d'authentification pour ajouter une porte
 * Pseudo dans pour inscription et connexion
 * Système de tag pour rassembler différentes portes
+# Sprint 2
+## Product Backlog
+**Date :** 02/10/2020
+* Tom et Nathan débuteront une application mobile, cette fois-ci cohérente à notre projet.
+* Lucas et Matthieu créeront le serveur Node.js qui hébergera notre API
+* Gauthier s'occupera de déployer les différents services
+* Damien continuera l'avancement des recherches en électronique et en mécanique
+* Tout le monde continuera ses formations respectives
+## Sprint Backlog
+**Date :** 02/01/2020
+* Tout le monde continue sa formation React Native. **Temps re-estimé:** 30h/personne.
+* Gauthier, Tom, Damien et Arnaud vont continuer de se former en Node.js.  **Temps re-estimé :** 5h/personne.
+* Tom et Nathan débuteront le développement concret de notre application mobile. **Temps estimé :** 10h.
+* Lucas et Matthieu créeront le serveur Node.js ainsi qu'une API statique cohérente au projet. **Temps estimé :** 4h.
+* Gauthier s'occupera des différentes phases du déploiement de nos service (**Temps estimé : 14h**) : La mise en ligne de notre base de données **(1h)**,
+la mise en ligne du serveur hébergeant notre API **(3h)**, la mise en place de la procédure de livraison continue pour notre serveur Node.js **(5h)** et mettre en place la récupération des données de notre base de données par notre serveur Node.js **(5h)**.
+* Damien continuera d'établir nos besoin en matériel électronique et mécanique. **Temps estimé :** 3h.
