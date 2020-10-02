@@ -4,7 +4,7 @@
 Les différents User Stories ci-dessous vont expliquer les différents fonctionnalités possibles par et via cette porte.
 
 # User Stories
-## US n°1 : Inscription 
+## US n°1 : Inscription (Lucas)
 En tant qu’utilisateur, je veux pouvoir me créer un compte sur l’application.
 Lorsque j’ouvre l’application j'atterris sur l’écran de connexion sur lequel se trouve un bouton d’inscription me renvoyant sur formulaire me permettant de m’inscrire.
 
@@ -22,7 +22,7 @@ Je veux aussi pouvoir visualiser mon mot de passe afin de vérifier que celui-ci
 
 Finalement en cas de soucis dans le remplissage du formulaire, je veux que celui-ci nous prévienne (ex : mdp de confirmation non correct) .
 
-## US n°2 : Connexion
+## US n°2 : Connexion (Nathan)
 En tant qu’utilisateur, je veux pouvoir me connecter à mon compte pour accéder aux fonctionnalités de l’application.
 
 Démarrage de l’application: 
@@ -44,7 +44,7 @@ En tant qu’utilisateur, je souhaite pouvoir ajouter une porte via un id et un 
 * Dans le menu des navigations, l’utilisateur aura un onglet pour ajouter une porte.
 * L’utilisateur pourra ensuite ajouter une porte via son ID et s’y connecter via son mot de passe attribué.
 
-## US n°5 : Liste des portes
+## US n°5 : Liste des portes (Damien)
 
 En tant qu’utilisateur, je veux pouvoir avoir accès à la liste des portes pour lesquelles j’ai accès.
  
@@ -55,7 +55,7 @@ En tant qu’utilisateur, je veux pouvoir avoir accès à la liste des portes po
 * Ensuite, il aura accès au bouton “historique”
 * Enfin, l’utilisateur aura accès à un bouton qui sera “ouvrir” ou “fermer” selon l’état de la porte.
 	
-## US n°6 : Ouverture et fermeture de porte
+## US n°6 : Ouverture et fermeture de porte (Gauthier)
 En tant qu’utilisateur, je veux pouvoir ouvrir ou fermer une porte choisie à distance via l'application.
 * Chaque porte a une lumière de couleur indiquant son état (ouverte, fermée).
 * Un bouton sur chaque porte permettra de gérer l'ouverture ou la fermeture de celle-ci.
@@ -71,7 +71,7 @@ En tant qu’utilisateur, je veux pouvoir attribuer un nom propre ainsi qu’un 
 ## US n°8 : Suppression de porte
 En tant qu’utilisateur, je veux pouvoir supprimer (une porte de ma liste afin de réduire le nombre de portes dans ma liste.)
 
-## US n°9 : Historique de fréquentation d'un porte
+## US n°9 : Historique de fréquentation d'un porte (Matthieu)
 En tant qu’utilisateur, je veux pouvoir accéder à l’historique d’utilisation d’une porte afin d’être au courant des mouvements effectués
 l’historique contiendra l’heure du mouvement ainsi que le nom de l’utilisateur.
 
