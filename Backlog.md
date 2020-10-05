@@ -61,7 +61,7 @@ En tant qu’utilisateur, je veux pouvoir ouvrir ou fermer une porte choisie à 
 * Un bouton sur chaque porte permettra de gérer l'ouverture ou la fermeture de celle-ci.
 * L'utilisateur sera prévenu par un indice de couleur si une opération est déjà en cours. Le cas échéant, l'utilisateur ne pourra pas tenter d'ouvrir ou de fermer la porte.
 
-## US n°7 : Nom et tag des portes
+## US n°7 : Nom et tag des portes ( Arnaud )
 En tant qu’utilisateur, je veux pouvoir attribuer un nom propre ainsi qu’un tag à chaque porte enregistrée au sein de mon compte afin de la reconnaître.
 * Sur la vue contenant les informations de la porte l’utilisateur aura accès à un bouton “paramètre”.
 * Ce bouton dirigera l’utilisateur vers une vue lui permettant de modifier le tag, le nom ou la photo de la porte.
