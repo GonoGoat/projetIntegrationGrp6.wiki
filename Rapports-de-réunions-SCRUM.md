@@ -29,8 +29,8 @@
 * Tom : **2h** (Initiation Node.js)
 
 **Temps des réunions** : 
-* Sprint/Product Backlog : 2h
-* Sprint Retrospective : 1h30
+* Sprint/Product Backlog : **2h**
+* Sprint Retrospective : **1h30**
 ### Elements améliorables
 * La réalisation et distinction des User Stories et technical tasks.
 * Mécanisme d'authentification pour ajouter une porte
