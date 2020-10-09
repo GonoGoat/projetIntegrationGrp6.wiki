@@ -45,7 +45,7 @@
 * Damien continuera l'avancement des recherches en électronique et en mécanique
 * Tout le monde continuera ses formations respectives
 ## Sprint Backlog
-**Date :** 02/01/2020
+**Date :** 02/10/2020
 * Tout le monde continue sa formation React Native. **Temps re-estimé:** 30h/personne.
 * Gauthier, Tom, Damien et Arnaud vont continuer de se former en Node.js.  **Temps re-estimé :** 5h/personne.
 * Tom et Nathan débuteront le développement concret de notre application mobile. **Temps estimé :** 10h.
@@ -53,3 +53,20 @@
 * Gauthier et Arnaud s'occuperont des différentes phases du déploiement de nos service (**Temps estimé : 14h**) : La mise en ligne de notre base de données **(1h)**,
 la mise en ligne du serveur hébergeant notre API **(3h)**, la mise en place de la procédure de livraison continue pour notre serveur Node.js **(5h)** et mettre en place la récupération des données de notre base de données par notre serveur Node.js **(5h)**.
 * Damien continuera d'établir nos besoin en matériel électronique et mécanique. **Temps estimé :** 3h.
+## "Weekly Scrum"
+**Date :** 08/10/2020
+### Travail effectué
+* Lucas et Matthieu ont élaboré une API locale fonctionnelle avec des interractions avec la base de données, ainsi que des tests avec l'outil Postman
+* Nathan a avancé sur sa formation React Native, en appliquant ses connaissances pour effectuer le début des pages d'inscription et de connexion
+* Tom a également suivi sa formation React Native mais a lui contribué à effectuer le menu de navigation
+* Arnaud a avancé dans ses 2 formations (React Native et Node.js) tout en ayant effectué l'achat du VPS nécessaire à la mise en ligne de notre infrastructure
+* Damien a avancé dans les 2 formations citées précédemment et a fortement avancé sur les recherches en matériel électronique
+* Gauthier a avancé sur sa formation Node.js tout en gérant le Trello et le wiki GitHub
+### Travail restant
+* Déploiement concret de l'infrastructure
+* Les formations propres à chacun
+* Le style et la mise en commun des différents travaux effectués sur l'application mobile
+* Documentation de l'API
+* Calcul de la vélocité de chacun
+### Bloquage
+Le seul problème qui a persisté concerne de nombreux conflits avec les "node_modules" nécessaire au développement de l'application mobile
