@@ -69,7 +69,7 @@ Paramètres :
 
 Permet d'ajouter l'accès d'un utilisateur à une porte, en lui donnant un tag ainsi qu'un nom particulier
 
-### POST - /addHistory/:id/:door/:users/:moment/:action
+### POST - /addHistory/
 Paramètres :
 - Identifiant de la donnée d'historique
 - Identifiant de la porte
