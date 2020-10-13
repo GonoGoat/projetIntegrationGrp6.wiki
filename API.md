@@ -5,7 +5,8 @@
 <h3>GET - /listUsers</h3>
 Permet de récupérer l'ensemble des utilisateurs
 
-<h3>GET - /listUsers/</h3> /*Changer le nom (voir avec Lucas)*/
+<h3>GET - /listUsers/</h3> 
+/*Changer le nom (voir avec Lucas)*/
 Paramètre : 
  - Identifiant de l'utilisateur
 Permet de récupérer un utilisateur à l'aide de son identifiant unique
