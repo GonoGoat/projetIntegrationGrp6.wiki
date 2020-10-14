@@ -31,7 +31,7 @@ Justification
  - La documentation de PostgreSQL très claire et la communauté est très présente. Il est donc très facile de trouver des informations concernant l'installation, le développement ou encore le debugging pour cette base de données.
  - PostgreSQL facilite aussi la migration de base données ou encore de créer / récupérer des backups sur celui-ci que sur ses rivaux.
  - Contrairement à MySQL par exemple, PostgreSQL est totalement Open Source. En étant Open Source, cela permet de ne pas dépendre d'une entreprise en particulier, et d'évoluer parfaitement en fonction des demandes et des envies des développeurs. Il y a aussi une certaine fiabilité dans le sens où du jour au lendemain, aucune entreprise possédant PostgreSQL ne peut rendre celui-ci payant ou du moins le rendre en accès réduit, ce qui impliquerait que nous perdrions tout notre secteur de base de données dans notre site.
- - Énormément de frameworks et de librairies supportent PostgreSQL, au point où il est très difficile d'en citer un seul qui ne le supporte pas. Angular et Node.js faisant partie de tout ce groupe supportant PostgreSQL, il ne va donc pas être trop compliqué d'implémenter cette base de données dans notre projet.
+ - Énormément de frameworks et de librairies supportent PostgreSQL, au point où il est très difficile d'en citer un seul qui ne le supporte pas. Node.js faisant partie de tout ce groupe supportant PostgreSQL, il ne va donc pas être trop compliqué d'implémenter cette base de données dans notre projet.
 
 ## Electronique
 **Choix :** Arduino
