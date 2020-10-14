@@ -2,82 +2,88 @@
 
 <h2>Différentes requêtes</h2>
 
-### GET - /listUsers
-Permet de récupérer l'ensemble des utilisateurs
-
-### GET - /listUsers/
-/*Changer le nom (voir avec Lucas)*/
+### GET - /user/:id
 Paramètre : 
 - Identifiant de l'utilisateur
-Permet de récupérer un utilisateur à l'aide de son identifiant unique
 
-### GET - /listTagByUser/
-Paramètre : 
-- Identifiant de l'utilisateur
-Permet de récupérer l'ensemble des tags utilisés par un utilisateur à l'aide de son identifiant
+Permet de récupérer toutes les données à l'utilisateur dont l'identifiant est spécifié en paramètre
 
-### POST - /addUser/
+### POST - /newUser/:firstname/:lastname/:sexe/:mail/:password
 Paramètres : 
-- Identifiant de l'utilisateur
 - Prénom
 - Nom
 - Sexe
 - Mail
 - Mot de passe
 
-Permet d'ajouter un utilisateur lors de la création d'un compte
+Permet d'ajouter un utilisateur à la base de données
 
-### GET - /listAccessByDoor/
-Paramètre :
+### GET - /access/:door
+Paramètre : 
 - Identifiant de la porte
-Permet de récupérer l'ensemble des utilisateurs ayant accès à une certaine porte, dont l'identifiant unique est en paramètre
 
-### GET - /listDoors/
-Paramètre :
+Permet de récupérer l'ensemble des accès de la porte dont l'identifiant est spécifié en paramètres
+
+### GET - /door/:id
+Paramètre : 
 - Identifiant de la porte
-DEMANDER A LUCAS
 
-### GET - /listDoorsByTag/
+Permet de récupérer les informations liées à la porte dont l'identifiant est spécifié en paramètres
+
+### GET - /doorTag/:tag
 Paramètre :
-- Tag
-Permet de récupérer l'ensemble des portes présentes dans le tag spécifié en paramètre
+- Nom du tag
 
-### GET - /listDoorsByTagAndUser/:tag/:user
+Permet de récupérer l'ensemble des accès liés à un certain tag dont le nom est spécifié en paramètres
+
+### GET - /doorTagUser/:tag/:users
 Paramètres :
-- Tag
+- Nom du tag
 - Identifiant de l'utilisateur
-Permet de récupérer l'ensemble des portes présentes dans le tag spécifié en paramètre, propre à l'utilisateur spécifié en paramètre
 
-### GET - /listHistoryByDoor/:door
+Permet de récupérer l'ensemble des portes faisant partie du tag spécifié en paramètres, et dont le tag appartient à l'utilisateur spécifié en paramètres.
+
+### GET - /userTag/:userId
 Paramètre :
-- Identifiant de la porte
-Permet de récupérer l'historique d'une porte dont l'identifiant est spécifié en paramètre
+- Identifiant de l'utilisateur
 
-### POST - /addDoor/
+Permet de récupérer l'ensemble des tag dont l'utilisateur spécifié en paramètres est propriétaire
+
+### GET - /doorHistory/:doorId
 Paramètres :
 - Identifiant de la porte
+Permet de récupérer l'historique de la porte dont l'identifiant est spécifié en paramètres
+
+### POST - /newaccess/:doorId/:userId/:tag/:name
+Paramètres :
+- Identifiant de la porte
+- Identifiant de l'utilisateur
+- Nom du tag
+- Surnom donné à la porte dont l'identifiant est spécifié en paramètres par l'utilisateur dont l'identifiant est spécifié en paramètres
+
+Permet d'ajouter dans la base de données un nouvel accès d'un utilisateur à une porte
+
+### POST - /newdoor/:password/:status
+Paramètres :
 - Mot de passe
 - Statut
-Permet d'ajouter une porte lors de la création de celle-ci
 
-### POST - /addAccess/
+Permet d'ajouter une porte à la base de données
+
+### POST - /newhistory/:doorId/:userId/:date/:action
 Paramètres :
 - Identifiant de la porte
 - Identifiant de l'utilisateur
-- Tag attribué à la porte
-- Surnom attribué à la porte dont l'identifiant est donnée en paramètre par l'utilisateur dont l'identifiant est donnée en paramètre
+- Date et heure à laquelle la modification a été réalisée
+- Booléen : Ouverture ou fermeture
 
-Permet d'ajouter l'accès d'un utilisateur à une porte, en lui donnant un tag ainsi qu'un nom particulier
+Permet d'ajouter un historique contenant l'utilisateur, la porte, la date et l'action liés au changement d'état d'une porte
 
-### POST - /addHistory/
+### POST - /changeDoorStatus/:doorId
 Paramètres :
-- Identifiant de la donnée d'historique
 - Identifiant de la porte
-- Identifiant de l'utilisateur
-- Date et heure de l'action
-- Action effectuée (booléen équivalent à l'ouverture ou la fermeture de la porte)
 
-Permet d'ajouter un historique dès qu'une porte change de statut, pour savoir qui a ouvert/fermé une porte et quand
+Permet de modifier l'état de la porte
 
 
 
