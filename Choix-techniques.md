@@ -7,6 +7,10 @@ Afin de réaliser notre projet, nous avons dû choisir quelles technologies util
 
 ### Justification
 
+- React native est, comme son nom le dit, basé sur les composants natifs des User Interfaces iOS et Android. Cela permet un gain de temps et une base de code simplifiée et unifiée.
+- Un autre avantage avec React Native est la possibilité de rafraichir l'affichage de l'application beaucoup plus rapidement. En effet, cela évite une compilation complète et inutile après chaque modification du code source.
+- Le code source d'une application React Native est décomposé en composants modulaires et facilement testables. Ces composants sont égallement réutilisables pour plusieurs vue, ce qui permet d'alléger le cours et de modifier efficacement plusieurs pages. Il suffit de modifier le code du composant pour que toutes les pages de l'application qui utilisent ce dernier soient modifiées.
+
 ## Back-End
 **Choix :** Node.js
 
