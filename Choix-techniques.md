@@ -44,6 +44,7 @@ Afin de réaliser notre projet, nous avons dû choisir quelles technologies util
 **Choix :** Arduino
 
 ### Justification
+Pour la réalisation de ce projet, il faut que notre porte soit connectée à internet pour pouvoir communiquer avec. Pour cela, nous avions donc besoin d'un moteur, d'un module wifi et d'un microcontrôleur qui fait le lien entre les deux. Pour ce dernier, nous sommes partis sur de l'Arduino en grande partie grâce à la documentation présente sur internet.  En effet, la plupart des projets de domotique étant réalisé à l'aide d'Arduino, nous pouvons trouver énormément de documentation à ce sujet sur internet, ce qui nous aide clairement pour notre projet. De plus, Arduino est aussi réputé pour être fiable, ce qui est clairement un atout.
 
 ## Service de conteneurisation
 **Choix :** Docker
