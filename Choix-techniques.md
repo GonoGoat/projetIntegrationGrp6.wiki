@@ -5,7 +5,7 @@ Afin de réaliser notre projet, nous avons dû choisir quelles technologies util
 ## Front-end
 **Choix :** React Native
 
-Justification
+### Justification
 
 ## Back-End
 **Choix :** Node.js
@@ -26,7 +26,7 @@ Justification
 
 <img src="https://user-images.githubusercontent.com/56078106/80692469-e6035f00-8ad1-11ea-9507-87a7a95c0ba4.png" alt="logoPostgres" width="100px"/> 
 
-Justification
+### Justification
 
  - La documentation de PostgreSQL très claire et la communauté est très présente. Il est donc très facile de trouver des informations concernant l'installation, le développement ou encore le debugging pour cette base de données.
  - PostgreSQL facilite aussi la migration de base données ou encore de créer / récupérer des backups sur celui-ci que sur ses rivaux.
@@ -36,11 +36,11 @@ Justification
 ## Electronique
 **Choix :** Arduino
 
-Justification
+### Justification
 
 ## Service de conteneurisation
 **Choix :** Docker
 
-Justification
+### Justification
 
 
