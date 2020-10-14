@@ -48,6 +48,8 @@ Afin de réaliser notre projet, nous avons dû choisir quelles technologies util
 ## Service de conteneurisation
 **Choix :** Docker
 
+<img src="https://www.lebigdata.fr/wp-content/uploads/2018/05/docker-tout-savoir-660x330.png?ezimgfmt=rs:662x331/rscb1/ng:webp/ngcb1" alt="logoDocker" width="150px"/> 
+
 ### Justification
 
 
