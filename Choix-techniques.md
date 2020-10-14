@@ -52,4 +52,16 @@ Afin de réaliser notre projet, nous avons dû choisir quelles technologies util
 
 ### Justification
 
+- Modularité :
+L'approche de Docker en matière de conteneurisation repose sur la décomposition des applications : c'est-à-dire la capacité de réparer ou de mettre à jour une partie d'une application sans devoir désactiver l'ensemble de cette dernière. En plus de cette approche basée sur les microservices.
 
+- Couches et contrôle des versions d'image :
+Chaque fichier image Docker est composé d'une série de couches. Ces couches sont assemblées dans une image unique. Chaque modification de l'image engendre la création d'une couche. Chaque fois qu'un utilisateur exécute une commande, comme run ou copy, une nouvelle couche se crée.
+
+Docker réutilise ces couches pour la construction de nouveaux conteneurs, accélérant ainsi le processus de construction. Les modifications intermédiaires sont partagées entre les images, ce qui optimise la vitesse, la taille et l'efficacité. Qui dit superposition de couches, dit contrôle des versions. À chaque changement, un journal des modifications est mis à jour afin de vous offrir un contrôle total des images de votre conteneur.
+
+- Restauration :
+La fonction la plus intéressante de la superposition de couches est sans doute la restauration. Chaque image est composée de couches. Aussi, si l'itération actuelle d'une image ne convient pas, on peut restaurer la version précédente. Cette fonction favorise le développement agile.
+
+- Déploiement rapide :
+Pas besoin de redémarrer le système d'exploitation pour ajouter ou déplacer le conteneur d'un processus.
