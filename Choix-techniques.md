@@ -5,14 +5,14 @@ Afin de réaliser notre projet, nous avons dû choisir quelles technologies util
 ## Front-end
 **Choix :** React Native
 
-###Justification
+Justification
 
 ## Back-End
 **Choix :** Node.js
 
 <img src="https://user-images.githubusercontent.com/56078106/80692210-915fe400-8ad1-11ea-9058-87c62d0d13ad.png" alt="logoNode" width="100px"/> 
 
-Justification
+### Justification
 
  - Notre application est en full stack javascript grâce a react que nous utilisons en front-end. Cela va nous permettre d'économiser du temps d'apprentissage et de ne pas séparer notre groupes au niveau des langages à utiliser. De plus tout le monde sera apte a comprendre le code et à le modifier/réparer.
  - La communauté Node.js semble très présente, ce qui implique que les informations seraient bien plus facile et rapide à trouver. C'est un des éléments principaux que nous recherchons en tant qu'étudiants, car la découverte et la manière d'apprentissage sont très importantes dans le développement.
