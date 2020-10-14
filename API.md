@@ -89,13 +89,13 @@ Permet de modifier l'état de la porte
 
 # Static
 
-### GET - /user/:id
+### GET - /listUsers/:id
 Paramètre : 
 - Identifiant de l'utilisateur
 
 Permet de récupérer toutes les données à l'utilisateur dont l'identifiant est spécifié en paramètre
 
-### POST - /newUser/:firstname/:lastname/:sexe/:mail/:password
+### POST - /addUser/:id/:firstname/:lastname/:sexe/:mail/:password'
 Paramètres : 
 - Prénom
 - Nom
@@ -105,25 +105,25 @@ Paramètres :
 
 Permet d'ajouter un utilisateur à la base de données
 
-### GET - /access/:door
+### GET - /listAccessByDoor/:DoorId
 Paramètre : 
 - Identifiant de la porte
 
 Permet de récupérer l'ensemble des accès de la porte dont l'identifiant est spécifié en paramètres
 
-### GET - /door/:id
+### GET - /listDoors/:id
 Paramètre : 
 - Identifiant de la porte
 
 Permet de récupérer les informations liées à la porte dont l'identifiant est spécifié en paramètres
 
-### GET - /doorTag/:tag
+### GET - /listDoorsByTag/:tag
 Paramètre :
 - Nom du tag
 
 Permet de récupérer l'ensemble des accès liés à un certain tag dont le nom est spécifié en paramètres
 
-### GET - /doorTagUser/:tag/:users
+### GET - /listDoorsByTagAndUser/:tag/:user
 Paramètres :
 - Nom du tag
 - Identifiant de l'utilisateur
@@ -136,12 +136,12 @@ Paramètre :
 
 Permet de récupérer l'ensemble des tag dont l'utilisateur spécifié en paramètres est propriétaire
 
-### GET - /doorHistory/:doorId
+### GET - /listHistoryByDoor/:door
 Paramètres :
 - Identifiant de la porte
 Permet de récupérer l'historique de la porte dont l'identifiant est spécifié en paramètres
 
-### POST - /newaccess/:doorId/:userId/:tag/:name
+### POST - /addAccess/:id/:user/:tag/:nickname
 Paramètres :
 - Identifiant de la porte
 - Identifiant de l'utilisateur
@@ -150,14 +150,14 @@ Paramètres :
 
 Permet d'ajouter dans la base de données un nouvel accès d'un utilisateur à une porte
 
-### POST - /newdoor/:password/:status
+### POST - /addDoor/:id/:password/:statut
 Paramètres :
 - Mot de passe
 - Statut
 
 Permet d'ajouter une porte à la base de données
 
-### POST - /newhistory/:doorId/:userId/:date/:action
+### POST - /addHistory/:id/:door/:users/:moment/:action
 Paramètres :
 - Identifiant de la porte
 - Identifiant de l'utilisateur
@@ -166,11 +166,7 @@ Paramètres :
 
 Permet d'ajouter un historique contenant l'utilisateur, la porte, la date et l'action liés au changement d'état d'une porte
 
-### POST - /changeDoorStatus/:doorId
-Paramètres :
-- Identifiant de la porte
 
-Permet de modifier l'état de la porte
 
 
 
