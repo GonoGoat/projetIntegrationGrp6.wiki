@@ -3,6 +3,9 @@ Afin de réaliser notre projet, nous avons dû choisir quelles technologies util
 
 # Technologies
 ## Front-end
+
+<img src="https://www.manhattanmobile.com/wp-content/uploads/2018/08/react-native-workshop.jpg" alt="logoReact" width="150px"/> 
+
 **Choix :** React Native
 
 ### Justification
