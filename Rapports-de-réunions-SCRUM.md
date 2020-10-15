@@ -1,13 +1,17 @@
 # Liste des sprints
-* Sprint 1 (17/09 → 01/10)
-* Sprint 2 (01/10 → 15/10)
-* Sprint 3 (15/10 → 29/10)
+## [Sprint 1 (17/09 → 01/10)](https://github.com/PastoriLucas/projetIntegrationGrp6/wiki/Rapports-de-r%C3%A9unions-SCRUM#sprint-1-1709--0110)
+## [Sprint 2 (01/10 → 15/10)](https://github.com/PastoriLucas/projetIntegrationGrp6/wiki/Rapports-de-r%C3%A9unions-SCRUM#sprint-2-0110--1510)
+## [Sprint 3 (15/10 → 29/10)](https://github.com/PastoriLucas/projetIntegrationGrp6/wiki/Rapports-de-r%C3%A9unions-SCRUM#sprint-3-1510--2910)
+
 ***
+
 # Sprint 1 (17/09 → 01/10)
+
 ## Product Backlog
 **Date :** 27/09/2020
 * Tout le monde essaierait de par sa formation à créer une petite application mobile fonctionnelle
 * Lucas, Nathan et Damien se consacreront déjà aux différentes maquettes et designs : Lucas au design de l'application mobile, Nathan et Damien à la porte en tant que telle avec son méchanisme
+
 ## Sprint Backlog
 **Date :** 27/09/2020
 * Tout le monde va suivre une formation React Native. **Temps estimé :** 10h/personne.
@@ -15,8 +19,10 @@
 * Lucas va élaborer les différents design et screenshot nécessaire au développemen de l'application. **Temps estimé :** 8h.
 * Damien et Nathan vont élaborer la maquette de la porte, comment la visualiser avec ses composants. **Temps estimé :** 1h.
 * Damien et Nathan vont effectuer des recherches concernants les différents composants électronique et mécanique nécessaire à l'élaboration de la porte. **Temps estimé :** 3h/personnes.
+
 ## Sprint Retrospective
 **Date :** 30/09/2020
+
 ### Travail effectué
 * Nathan a débuté les recherches concernant la partie électronique et mécanique du projet.
 * Damien a fait une première ébauche de la maquette de la porte
@@ -24,6 +30,7 @@
 * Tout le monde sauf Damien et Tom ont commencé à se former en React Native
 * Tom s'est initié à Node.js
 * Une base de données avec API minimaliste a été réalisée par Matthieu
+
 ### Temps investi
 * Arnaud : **2h** (Formation React Native)
 * Damien : **15min** (Maquette de la porte)
@@ -36,13 +43,15 @@
 **Temps des réunions** : 
 * Sprint/Product Backlog : **2h**
 * Sprint Retrospective : **1h30**
-### Elements améliorables
+
+### Eléments améliorables
 * La réalisation et distinction des User Stories et technical tasks.
 * Mécanisme d'authentification pour ajouter une porte
 * Pseudo dans pour inscription et connexion
 * Système de tag pour rassembler différentes portes
 
 # Sprint 2 (01/10 → 15/10)
+
 ## Product Backlog
 **Date :** 02/10/2020
 * Tom et Nathan débuteront une application mobile, cette fois-ci cohérente à notre projet.
@@ -50,6 +59,7 @@
 * Gauthier et Arnaud s'occuperont de déployer les différents services
 * Damien continuera l'avancement des recherches en électronique et en mécanique
 * Tout le monde continuera ses formations respectives
+
 ## Sprint Backlog
 **Date :** 02/10/2020
 * Tout le monde continue sa formation React Native. **Temps re-estimé:** 30h/personne.
@@ -59,8 +69,10 @@
 * Gauthier et Arnaud s'occuperont des différentes phases du déploiement de nos service (**Temps estimé : 14h**) : La mise en ligne de notre base de données **(1h)**,
 la mise en ligne du serveur hébergeant notre API **(3h)**, la mise en place de la procédure de livraison continue pour notre serveur Node.js **(5h)** et mettre en place la récupération des données de notre base de données par notre serveur Node.js **(5h)**.
 * Damien continuera d'établir nos besoin en matériel électronique et mécanique. **Temps estimé :** 3h.
+
 ## "Weekly Scrum"
 **Date :** 08/10/2020
+
 ### Travail effectué
 * Lucas et Matthieu ont élaboré une API locale fonctionnelle avec des interractions avec la base de données, ainsi que des tests avec l'outil Postman
 * Nathan a avancé sur sa formation React Native, en appliquant ses connaissances pour effectuer le début des pages d'inscription et de connexion
@@ -68,11 +80,48 @@ la mise en ligne du serveur hébergeant notre API **(3h)**, la mise en place de 
 * Arnaud a avancé dans ses 2 formations (React Native et Node.js) tout en ayant effectué l'achat du VPS nécessaire à la mise en ligne de notre infrastructure
 * Damien a avancé dans les 2 formations citées précédemment et a fortement avancé sur les recherches en matériel électronique
 * Gauthier a avancé sur sa formation Node.js tout en gérant le Trello et le wiki GitHub
+
 ### Travail restant
 * Déploiement concret de l'infrastructure
 * Les formations propres à chacun
 * Le style et la mise en commun des différents travaux effectués sur l'application mobile
 * Documentation de l'API
 * Calcul de la vélocité de chacun
+
 ### Bloquage
 Le seul problème qui a persisté concerne de nombreux conflits avec les "node_modules" nécessaire au développement de l'application mobile
+
+## Sprint Retrospective
+**Date :** 15/10/2020
+
+### Travail effectué
+* Nathan et Tom se sont tout les 2 formés en React Native et ont collaboré pour développer un menu de connexion et d'inscription (Nathan) ainsi qu'un menu de navigation (Tom).
+* Matthieu et Lucas ont créés l'API Node.js ainsi que sa documentation. Matthieu a pu également s'avancer dans sa formation en React Native, là ou Lucas essaie encore de le faire fonctionner.
+* Arnaud s'est formé en React Native et Node.js et a géré le VPS sur lequel il a déployé un container PostGreSQL et Node.js.
+* Damien a fini ses recherches en matériel électronique et a ainsi pu acheter le nécessaire, en plus de s'être initié à React Native et Node.js.
+* Gauthier a avancé dans ses formations Node.js et React Native en plus d'avoir géré le VPS et d'y déployer le container Node.js lié à la base de données, tout en continuant de gérer Trello et GitHub.
+
+## Temps investi
+* Arnaud : **15h40** (3h40 React Native + 5h Node.js + 7h Serveur/Déploiement)
+* Damien : **10h40** (2h React Native + 2h40 Node.js + 6h Electronique)
+* Gauthier : **14h40** (5h30 React Native + 2h45 Node.js + 4h Serveur + 2h25 Gestion Trello/GitHub)
+* Lucas : **12h40** (7h débug React Native + 5h40 API)
+* Matthieu : **7h10** (6h API + 1h10 Documentation API)
+* Nathan : **15h** (10h30 React Native + 2h30 Développement app)
+* Tom : **17h30** (8h30 React Native + 9h Développement app)
+
+**Temps des réunions :**
+* Sprint/Product Backlog : **1h15**
+* Weekly Scrum : **1h**
+* Briefing Démo : **30min**
+* Sprint Retrospective : **1h**
+
+### Eléments améliorables
+* Nous cherchons encore notre rythme et nos persuadés que nous pouvons augmenter notre rythme de travail.
+* Nous avons encore quelques détails manquants sur certaines user story et pouvons donc encore améliorer celles-ci.
+* Nous devons penser à prévoir des tâches "en trop" que n'importe qui pourrait démarrer s'il venait à bout des tâches qui lui auraient été données.
+* Notre Trello pouvait manquer de structure et de détails sur certains points, ce que nous devons donc corriger.
+* Nos end-points manquent, pour certains, de cohérence. D'autres n'existent pas encore alors que nécessaire au fonctionnement de l'application. Nous devons donc nous repencher sur ceci.
+
+# Sprint 3 (15/10 → 29/10)
+## Product Backlog
