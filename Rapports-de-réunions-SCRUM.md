@@ -1,4 +1,9 @@
-# Sprint 1
+# Liste des sprints
+* Sprint 1 (17/09 → 01/10)
+* Sprint 2 (01/10 → 15/10)
+* Sprint 3 (15/10 → 29/10)
+***
+# Sprint 1 (17/09 → 01/10)
 ## Product Backlog
 **Date :** 27/09/2020
 * Tout le monde essaierait de par sa formation à créer une petite application mobile fonctionnelle
@@ -36,7 +41,8 @@
 * Mécanisme d'authentification pour ajouter une porte
 * Pseudo dans pour inscription et connexion
 * Système de tag pour rassembler différentes portes
-# Sprint 2
+
+# Sprint 2 (01/10 → 15/10)
 ## Product Backlog
 **Date :** 02/10/2020
 * Tom et Nathan débuteront une application mobile, cette fois-ci cohérente à notre projet.
