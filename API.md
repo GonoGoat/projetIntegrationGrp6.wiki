@@ -8,7 +8,11 @@
 Paramètre : 
 - Identifiant de l'utilisateur
 
-Permet de récupérer toutes les données à l'utilisateur dont l'identifiant est spécifié en paramètre
+Permet de récupérer toutes les données liées à l'utilisateur dont l'identifiant est spécifié en paramètre
+
+### GET - /users
+
+Permet de récupérer toutes les données liées à l'ensemble des utilisateurs
 
 ### POST - /newUser/:firstname/:lastname/:sexe/:mail/:password
 Paramètres : 
@@ -31,6 +35,11 @@ Paramètre :
 - Identifiant de la porte
 
 Permet de récupérer les informations liées à la porte dont l'identifiant est spécifié en paramètres
+
+### GET - /doors
+
+Permet de récupérer les informations liées à l'ensemble des portes
+
 
 ### GET - /doorTag/:tag
 Paramètre :
