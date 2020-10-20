@@ -117,7 +117,7 @@ Le seul problème qui a persisté concerne de nombreux conflits avec les "node_m
 * Sprint Retrospective : **1h**
 
 ### Eléments améliorables
-* Nous cherchons encore notre rythme et nos persuadés que nous pouvons augmenter notre rythme de travail.
+* Nous cherchons encore notre rythme et sommes persuadés que nous pouvons augmenter notre rythme de travail.
 * Nous avons encore quelques détails manquants sur certaines user story et pouvons donc encore améliorer celles-ci.
 * Nous devons penser à prévoir des tâches "en trop" que n'importe qui pourrait démarrer s'il venait à bout des tâches qui lui auraient été données.
 * Notre Trello pouvait manquer de structure et de détails sur certains points, ce que nous devons donc corriger.
@@ -125,3 +125,50 @@ Le seul problème qui a persisté concerne de nombreux conflits avec les "node_m
 
 # Sprint 3 (15/10 → 29/10)
 ## Product Backlog
+**Date :** 15/10/2020
+* Tout le monde continuera d'avancer sur ses formations respectives
+* Lucas avancera sur la réalisation du système d'inscritpion de l'application mobile (User Story n°1)
+* Nathan continuera le développement du système de connexion sur l'application mobile (User Story n°2)
+* Tom débutera la fonctionnalité de listing des portes disponibles sur l'application (User Story n°5)
+* Matthieu s'occupera de développer l'affichage des détails des portes (User Story n°6)
+* Arnaud aidera Matthieu dans l'accomplissement de sa tâche, ainsi qu'intégrer les fonctionnalités d'intégration continue au niveau du serveur
+* Gauthier accompagnera Arnaud dans les différents réglages du serveur.
+* Damien avancera sur la fonctionnaliét d'ouverture et de fermeture de porte (User Story n°7)
+
+## Sprint Backlog
+**Date :** 15/10/2020
+### Damien
+* Technical Task n°7.3 : Construction de la maquette de la porte. **Temps estimé :** 6h
+* Technical Task n°7.4 : Liaison du moteur de la porte avec le microcontrôleur. **Temps estimé :** 2h
+### Matthieu
+* Technical Task n°6.1 : Status de la porte. **Temps estimé :** 0h30
+* Technical Task n°6.2 : Bouton ouverture/fermeture de la porte. **Temps estimé :** 2h
+* Technical Task n°6.3 : Accès historique. **Temps estimé :** 2h
+* Technical Task n°6.4 : Accès modification porte. **Temps estimé :** 1h
+* Technical Task n°6.5 : Style général de l'onglet. **Temps estimé :** 2h
+### Tom
+* Restructuration de l'application. **Temps estimé :** 1h
+* Technical Task n°5.1 : Onglet "Mes portes". **Temps estimé :** 0h30
+* Technical Task n°5.2 : Liste des tags. **Temps estimé :** 2h30
+* Technical Task n°5.3 : Liste des portes. **Temps estimé :** 4h
+* Technical Task n°5.4 : Accès aux détails des portes. **Temps estimé :** 1h
+* Technical Task n°5.5 : Style général de l'onglet. **Temps estimé :** 3h
+### Arnaud
+* Intégration continue. **Temps estimé :** 3h
+* Technical Task n°6.1 : Status de la porte. **Temps estimé :** 1h
+* Technical Task n°6.2 : Bouton ouverture/fermeture de la porte. **Temps estimé :** 2h
+* Technical Task n°6.3 : Accès historique. **Temps estimé :** 0h30
+* Technical Task n°6.4 : Accès modification porte. **Temps estimé :** 0h30
+* Technical Task n°6.5 : Style général de l'onglet. **Temps estimé :** 2h
+### Gauthier
+* Intégration continue. **Temps estimé :** 5h
+* Refactoring des endpoints API. **Temps estimé :** 5h
+### Nathan
+* Technical Task n°2.2 : Récupération des valeurs du formulaire. **Temps estimé :** 2h
+* Technical Task n°2.3 : Récupérer des données de la base de données. **Temps estimé :** 1h
+* Technical Task n°2.4 : Gestion des sessions utilisateurs. **Temps estimé :** 4h
+### Lucas
+* Technical Task n°1.1 : Formulaire d'inscription. **Temps estimé :** 2h
+* Technical Task n°1.2 : Enregistrement en base de données. **Temps estimé :** 3h
+* Technical Task n°1.3 : Encryption des mots de passe. **Temps estimé :** 2h
+* Technical Task n°1.5 : Gestion des erreurs. **Temps estimé :** 5h
