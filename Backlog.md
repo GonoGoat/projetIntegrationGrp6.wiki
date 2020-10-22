@@ -69,12 +69,15 @@ En tant qu’utilisateur, je veux pouvoir ouvrir ou fermer une porte choisie à 
 
 ![Ouverture porte](https://github.com/PastoriLucas/projetIntegrationGrp6/blob/master/Design/PORTES.png)
 
-## US n°7 : Nom et tag des portes (Arnaud)
+## US n°8 : Nom et tag des portes (Arnaud)
 En tant qu’utilisateur, je veux pouvoir attribuer un nom propre ainsi qu’un tag à chaque porte enregistrée au sein de mon compte afin de la reconnaître.
-* Sur la vue contenant les informations de la porte l’utilisateur aura accès à un bouton “paramètre”.
-* Ce bouton dirige l’utilisateur vers une vue lui permettant de modifier le tag, le nom ou la photo de la porte.
-* Dans la vue “mes portes”, les portes seront rangées par tag.
-* Pour chaque tag, les portes seront triées par ordre alphabétique.
+- Sur la vue contenant les informations de la porte l’utilisateur aura accès à un bouton “paramètre”.
+- Ce bouton dirigera l’utilisateur vers une vue lui permettant de modifier le tag, le nom ou la photo de la porte.
+__________________________________________
+- ÉTANT DONNÉ que je suis sur la page d'une porte, QUAND je clique sur le bouton “paramètres” ALORS j’arrive sur la page des paramètres.
+- ÉTANT DONNÉ que je suis sur la page paramètre d'une porte, QUAND je clique sur le bouton “paramètres” ALORS j’ai la possibilité de modifier la photo de celle-ci.
+- ÉTANT DONNÉ que je suis sur la page paramètre d'une porte et que j'ai modifier le nom, le tag de la porte ou l'image de la porte QUAND je clique sur le bouton “sauvegarder” et que les données ont été envoyées sur la DB ALORS je reviens sur la vue de la porte en question.
+
 
 ## US n°8 : Suppression de porte
 En tant qu’utilisateur, je veux pouvoir supprimer (une porte de ma liste afin de réduire le nombre de portes dans ma liste.)
