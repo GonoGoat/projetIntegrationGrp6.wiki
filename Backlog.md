@@ -90,9 +90,9 @@ En tant qu’utilisateur, je veux pouvoir consulter et modifier mes données per
 Une page “Mon compte” y serait dédiée. Elle reprendrait toutes les données de l’utilisateur (nom, prénom, mail, mdp,...) ainsi qu’un bouton permettant à l’utilisateur de modifier ses informations personnelles.
 
 Critères d'acceptance :
-Etant donné que je suis sur la page d'une porte, quand j'appuie sur le bouton 'Historique' de celle-ci, alors une page 'Historique' s'ouvrira .
-Étant donné que je suis sur la page historique d'une certaine porte, alors l'historique de cette porte s'affichera dans la page en question.
-Etant donné que je suis sur la page historique, alors je désire voir l'ensemble des heures auxquelles les actions ont été réalisées, le nom de l'utilisateur, et les différentes actions qui ont été réalisées.
+- Etant donné que je suis sur la page d'une porte, quand j'appuie sur le bouton 'Historique' de celle-ci, alors une page 'Historique' s'ouvrira .
+- Étant donné que je suis sur la page historique d'une certaine porte, alors l'historique de cette porte s'affichera dans la page en question.
+- Etant donné que je suis sur la page historique, alors je désire voir l'ensemble des heures auxquelles les actions ont été réalisées, le nom de l'utilisateur, et les différentes actions qui ont été réalisées.
 
 
 ![Données personnelles](https://github.com/PastoriLucas/projetIntegrationGrp6/blob/master/Design/page_profil.png)
