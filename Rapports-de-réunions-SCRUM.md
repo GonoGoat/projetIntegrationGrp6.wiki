@@ -91,8 +91,10 @@ la mise en ligne du serveur hébergeant notre API **(3h)**, la mise en place de 
 ### Bloquage
 Le seul problème qui a persisté concerne de nombreux conflits avec les "node_modules" nécessaire au développement de l'application mobile
 
-## Sprint Retrospective
+## Sprint Retrospective/Review
 **Date :** 15/10/2020
+
+**Rédacteur :** Gauthier Verschraegen
 
 ### Travail effectué
 * Nathan et Tom se sont tout les 2 formés en React Native et ont collaboré pour développer un menu de connexion et d'inscription (Nathan) ainsi qu'un menu de navigation (Tom).
@@ -117,17 +119,17 @@ Le seul problème qui a persisté concerne de nombreux conflits avec les "node_m
 * Sprint Retrospective : **1h**
 
 ### Eléments améliorables
-* Nous cherchons encore notre rythme et sommes persuadés que nous pouvons augmenter notre rythme de travail.
+* Nous voulons au fur et à mesure du projet optimiser le temps entre l'apprentissage et la mise en pratique de chaque fonctionnalité.
 * Nous avons encore quelques détails manquants sur certaines user story et pouvons donc encore améliorer celles-ci.
 * Nous devons penser à prévoir des tâches "en trop" que n'importe qui pourrait démarrer s'il venait à bout des tâches qui lui auraient été données.
-* Notre Trello pouvait manquer de structure et de détails sur certains points, ce que nous devons donc corriger.
-* Nos end-points manquent, pour certains, de cohérence. D'autres n'existent pas encore alors que nécessaire au fonctionnement de l'application. Nous devons donc nous repencher sur ceci.
+* Notre Trello ne distinguait pas suffisament les tâches en préparation, en cours et terminées. De plus, certaines cartes étaient incomplètes (pas d'objectif, de date de début, etc). Il pourra également être intéressant de mettre à jour les cartes évoluant au fur et à mesure du projet
+* Notre API n'est pas encore complète. En effet, il manque encore beaucoup de end-point. Et certains de ceux déjà présent sont trop complexe (/a/param1/param2 ...) ou leur nom n'est pas assez explicite. Nous allons donc retravailler cela.
 
 # Sprint 3 (15/10 → 29/10)
 ## Product Backlog
 **Date :** 15/10/2020
 * Tout le monde continuera d'avancer sur ses formations respectives
-* Lucas avancera sur la réalisation du système d'inscritpion de l'application mobile (User Story n°1)
+* Lucas avancera sur la réalisation du système d'inscription de l'application mobile (User Story n°1)
 * Nathan continuera le développement du système de connexion sur l'application mobile (User Story n°2)
 * Tom débutera la fonctionnalité de listing des portes disponibles sur l'application (User Story n°5)
 * Matthieu s'occupera de développer l'affichage des détails des portes (User Story n°6)
@@ -174,8 +176,27 @@ Le seul problème qui a persisté concerne de nombreux conflits avec les "node_m
 * Technical Task n°1.5 : Gestion des erreurs. **Temps estimé :** 5h
 
 ## "Weekly Scrum"
+**Date :** 22/10/2020
 ### Travail effectué
 * Nathan a réalisé les TT 2.2 et 2.3, à savoir l'encodage du formulaire et l'interraction avec la base de données.
-* Arnaud s'est documenté sur l'intégration continue et a avancé dans sa formation React Native.
+* Arnaud a aider à l'implémentation de l'intégration continue et a avancé dans sa formation React Native.
 * Damien a terminé la réalisation de la maquette du projet, correspondant à la TT 7.3.
-* Lucas a pû démarrer sa formation React 
+* Lucas a pû démarrer sa formation React Native, et ainsi développer l'US n°1 (Inscription) à l'exception des TT 1.1 et 1.4 (Le formulaire d'inscription et vérifier que les comptes n'existent pas déjà avant de les créer).
+* Tom a créer la navigation de base de l'application mobile, et ainsi réaliser la TT 5.1 demandant l'ajout de la page "Liste des portes" à l'onglet de navigation. Il a également débuté les requêtes API nécessaires au fonctionnement de l'US n°5 (Liste des portes). Pour se faire, il a pris le temps de prendre e main la base de données.
+* Matthieu a développé les TT 6.1 Statut de la porte et 6.2 Ouverture/fermeture de la porte avec des données statiques.
+* Gauthier a implémenté l'intégration continue dans le projet et a terminé son initiation à Node.js.
+
+### Travail restant
+* Nathan doit terminer la TT 2.4 Gestion des sessions utilisateurs
+* Arnaud viendra aider au développement de la US n°6 (et donc des TT 6.1 à 6.5).
+* Damien finira de lier le moteur au microcontrolleur (TT 7.4).
+* Lucas réalisera les TT restantes de la US n°1, à savoir les TT 1.1 et 1.4 expliquées ci-dessus. Il fournira également de nouveaux design de l'application mobile.
+* Tom continuera le développement des TT 5.2 à 5.5.
+* Matthieu reprendra la réalisation de l'US n°6 mais cette fois-ci avec des données issues de la base de données.
+* Gauthier repassera sur la structure de l'API et des différents end-points. Il pourra également débuter le développement de l'US n°4.
+* Chacun avancera sur ses formations respectives.
+
+### Bloquage
+* Nathan a rencontré quelques difficultés dans la gestion des différents package nécessaire aux sessions utilisateurs.
+* Lucas a eu besoin d'un certain temps pour maitriser les package Axios et Regex
+* Tom a légèrement bloqué sur le traitement des réponses en JSON.
