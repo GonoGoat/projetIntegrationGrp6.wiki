@@ -83,16 +83,21 @@ En tant qu’utilisateur, je veux pouvoir supprimer (une porte de ma liste afin 
 
 ## US n°9 : Historique de fréquentation d'un porte (Matthieu)
 En tant qu’utilisateur, je veux pouvoir accéder à l’historique d’utilisation d’une porte afin d’être au courant des mouvements effectués
-l’historique contiendra l’heure du mouvement ainsi que le nom de l’utilisateur.
+- L’historique contiendra l’heure à laquelle l’action a été réalisée
+- L’historique contiendra le nom et le prénom de l’utilisateur ayant effectué l’action.
+- L’historique contiendra l’action qui a été réalisée sur la porte (ouverture/fermeture)
 
-## US n°10 : Modification des données personnelles
-En tant qu’utilisateur, je veux pouvoir consulter et modifier mes données personnelles.
-Une page “Mon compte” y serait dédiée. Elle reprendrait toutes les données de l’utilisateur (nom, prénom, mail, mdp,...) ainsi qu’un bouton permettant à l’utilisateur de modifier ses informations personnelles.
 
 Critères d'acceptance :
 - Etant donné que je suis sur la page d'une porte, quand j'appuie sur le bouton 'Historique' de celle-ci, alors une page 'Historique' s'ouvrira .
 - Étant donné que je suis sur la page historique d'une certaine porte, alors l'historique de cette porte s'affichera dans la page en question.
 - Etant donné que je suis sur la page historique, alors je désire voir l'ensemble des heures auxquelles les actions ont été réalisées, le nom de l'utilisateur, et les différentes actions qui ont été réalisées.
+
+## US n°10 : Modification des données personnelles
+En tant qu’utilisateur, je veux pouvoir consulter et modifier mes données personnelles.
+Une page “Mon compte” y serait dédiée. Elle reprendrait toutes les données de l’utilisateur (nom, prénom, mail, mdp,...) ainsi qu’un bouton permettant à l’utilisateur de modifier ses informations personnelles.
+
+
 
 
 ![Données personnelles](https://github.com/PastoriLucas/projetIntegrationGrp6/blob/master/Design/page_profil.png)
