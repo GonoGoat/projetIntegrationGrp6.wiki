@@ -33,6 +33,17 @@ Démarrage de l’application:
 * Un bouton d’inscription pour un nouvel utilisateur
 * Un bouton de récupération de mot de passe.
 
+ÉTANT DONNÉ que je suis sur la page de connexion, QUAND je clique sur le bouton “connexion” et que les formulaires 'e-mail' et 'mot de passe' ne sont pas vides ALORS
+1. L'application récupère la liste des utilisateurs dans la base de données (GET /users/*)
+2. L'application vérifie la cohérence entre les données envoyées par le formulaire et les données récupérées dans la base de données.
+* SI les données correspondent, l'application récupère toutes les données liées à l'utilisateur (GET /userDoors/:userId (userId a déjà été récupéré))
+1. Les données récupérées sont stockées par l'application tant que la session utilisateur est ouverte.
+* SI les données ne correspondent pas, l'application affiche un message sous le formulaire : 'E-mail ou mot de passe incorrect'.
+
+ÉTANT DONNÉ que je suis sur la page de connexion, QUAND je clique sur le bouton “mot de passe oublié” ALORS j’arrive sur la page de récupération de mot de passe.
+
+ÉTANT DONNÉ que je suis sur la page de connexion, QUAND je clique sur le bouton “Pas encore de compte ?” ALORS j’arrive sur la page d'inscription.
+
 ![Connexion](https://github.com/PastoriLucas/projetIntegrationGrp6/blob/master/Design/login_2.png)
 
 ## US n°3 : Réinitialisation de mot de passe
