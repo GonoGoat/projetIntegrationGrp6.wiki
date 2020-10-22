@@ -75,8 +75,7 @@ En tant qu’utilisateur, je veux pouvoir attribuer un nom propre ainsi qu’un 
 - Ce bouton dirigera l’utilisateur vers une vue lui permettant de modifier le tag, le nom ou la photo de la porte.
 __________________________________________
 - ÉTANT DONNÉ que je suis sur la page d'une porte, QUAND je clique sur le bouton “paramètres” ALORS j’arrive sur la page des paramètres.
-- ÉTANT DONNÉ que je suis sur la page paramètre d'une porte, QUAND je clique sur le bouton “paramètres” ALORS j’ai la possibilité de modifier la photo de celle-ci.
-- ÉTANT DONNÉ que je suis sur la page paramètre d'une porte et que j'ai modifier le nom, le tag de la porte ou l'image de la porte QUAND je clique sur le bouton “sauvegarder” et que les données ont été envoyées sur la DB ALORS je reviens sur la vue de la porte en question.
+- ÉTANT DONNÉ que je suis sur la page paramètre d'une porte et que j'ai modifier le nom, le tag de la porte QUAND je clique sur le bouton “sauvegarder” et que les données ont été envoyées sur la DB ALORS je reviens sur la vue de la porte en question.
 
 
 ## US n°8 : Suppression de porte
