@@ -172,3 +172,10 @@ Le seul problème qui a persisté concerne de nombreux conflits avec les "node_m
 * Technical Task n°1.2 : Enregistrement en base de données. **Temps estimé :** 3h
 * Technical Task n°1.3 : Encryption des mots de passe. **Temps estimé :** 2h
 * Technical Task n°1.5 : Gestion des erreurs. **Temps estimé :** 5h
+
+## "Weekly Scrum"
+### Travail effectué
+* Nathan a réalisé les TT 2.2 et 2.3, à savoir l'encodage du formulaire et l'interraction avec la base de données.
+* Arnaud s'est documenté sur l'intégration continue et a avancé dans sa formation React Native.
+* Damien a terminé la réalisation de la maquette du projet, correspondant à la TT 7.3.
+* Lucas a pû démarrer sa formation React 
