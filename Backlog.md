@@ -12,7 +12,6 @@ Lorsque j’ouvre l’application j'atterris sur l’écran de connexion sur leq
 Dans ce formulaire je désire indiquer : 
 * Nom
 * Prénom
-* Pseudo
 * Téléphone
 * Sexe
 * Mon adresse mail
