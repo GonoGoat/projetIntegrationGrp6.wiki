@@ -201,7 +201,7 @@ Le seul problème qui a persisté concerne de nombreux conflits avec les "node_m
 * Lucas a eu besoin d'un certain temps pour maitriser les package Axios et Regex
 * Tom a légèrement bloqué sur le traitement des réponses en JSON.
 
-# Sprint 3 (15/10 → 29/10)
+# Sprint 4 (29/10 → 11/11)
 ## Product Backlog
 **Date :** 15/10/2020
 * Tout le monde continuera d'avancer sur ses formations respectives
