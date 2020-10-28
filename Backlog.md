@@ -164,6 +164,8 @@ En tant qu’utilisateur, je veux pouvoir accéder à l’historique d’utilisa
 - L’heure à laquelle le changement d'état a été réalisé
 - Le nom et le prénom de l’utilisateur ayant effectué le changement d'état
 
+![Historique de portes](https://user-images.githubusercontent.com/64266650/97495640-28660580-1968-11eb-9b98-1b2389718a74.png)
+
 Dans le cas où l'historique est vide (lorsqu'aucun changement d'état n'a été enregistré depuis la création de la porte au sein de l'application), alors à la place des différents changements d'état, ce message s'affiche : "Cette porte n'a enregistré aucun changement d'état jusqu'à maintenant."
 
 Dans le coin supérieur droit de la page historique, un bouton "Retour" est présent, celui-ci permettant de revenir à la page précédente, soit la page affichant les détails de la porte.
