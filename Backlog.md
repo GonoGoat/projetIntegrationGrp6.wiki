@@ -147,7 +147,7 @@ En tant qu’utilisateur, je veux pouvoir supprimer (une porte de ma liste afin 
 
 ## US n°10 : Historique de fréquentation d'un porte (Matthieu)
 ### Description
-En tant qu’utilisateur, je veux pouvoir accéder à l’historique d’utilisation d’une porte afin d’être au courant de tous les changements d'état de celle-ci qui y ont été effectués depuis sa création au sein de l'application. Le bouton d'accès à cet historique est situé sur la page des détails de la porte pour laquelle je désire voir ces informations (cf. US n°6). Lorsque la page de l'historique est chargée, une liste de tous les changements d'états de la porte concernée s'affiche. Au sein de chaque point de cette liste, je veux y retrouver ces différentes informations :
+En tant qu’utilisateur, je veux pouvoir accéder à l’historique d’utilisation d’une porte afin d’être au courant de tous les changements d'état de celle-ci qui y ont été effectués depuis sa création au sein de l'application. Le bouton d'accès à cet historique est situé sur la page des détails de la porte pour laquelle je désire voir ces informations (cf. US n°6). Lorsque la page de l'historique est chargée, je désire voir le numéro de la porte en en-tête de la page, ainsi qu'une liste de tous les changements d'états de la porte concernée. Au sein de chaque point de cette liste, je veux y retrouver ces différentes informations :
 - La définition du changement d'état qui a été réalisée sur la porte (Ouverture ou Fermeture)
 - L’heure à laquelle le changement d'état a été réalisé
 - Le nom et le prénom de l’utilisateur ayant effectué le changement d'état
