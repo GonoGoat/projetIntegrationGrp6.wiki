@@ -18,22 +18,34 @@ Dans ce formulaire je désire indiquer :
 * Mon mot de passe
 * La confirmation de mon mot de passe
 
-Je veux aussi pouvoir visualiser mon mot de passe afin de vérifier que celui-ci est bon.
+Je veux aussi pouvoir y trouver un bouton me renvoyant vers la page de connexion au cas où je me serai trompé.
 
-Finalement en cas de soucis dans le remplissage du formulaire, je veux que celui-ci nous prévienne (ex : mdp de confirmation non correct).
+Finalement en cas de soucis dans le remplissage du formulaire, je veux que celui-ci nous prévienne (ex : “mot de passe de confirmation non correct” ) .
+
+Cette fonctionnalité me permettra par la suite de me connecter à l’application (US 2) afin de récupérer les différentes portes m'étant attibuées.
 
 ### Design
 ![Inscription](https://github.com/PastoriLucas/projetIntegrationGrp6/blob/master/Design/page_inscription.png)
 
-### Critères d'acceptance
-ÉTANT DONNÉ que je suis sur la page du formulaire d'inscription, QUAND je clique sur le bouton valider et que le formulaire est correct ALORS celui-ci est envoyé au back-end qui l'enregistre dans la base de données.
+### API utilisé : 
+Post - /newUser : me permettant de rajouter un user dans la base de données.
 
-ETANT DONNÉ que je suis sur la page du formulaire d'inscription, QUAND je clique sur le bouton valider et que le formulaire est incorrect ALORS celui-ci est bloqué et un message d'erreur apparaît reprenant les différents champs à modifier ceux-ci pouvant être :
+Bien entendu le mot de passe de confirmation ne sera pas envoyé vers la base de données, celui-ci ne sert qu’à la vérification.
+
+Tous les autres champs par contre sont à envoyer à l’API pour être enregistrés en base de données.
+
+### Critères d'acceptance
+ETANT DONNÉ que je suis sur la page du formulaire d'inscription, QUAND je clique sur le bouton valider et que le formulaire est correct ALORS celui-ci est envoyé au back-end qui l'enregistre dans la base de données et je suis redirigé vers l’écran de connexion 
+
+ETANT DONNÉ que je suis sur la page du formulaire d'inscription, QUAND je clique sur le bouton valider et que le formulaire est incorrect ALORS celui-ci est bloqué et un message d'erreur (un “alert”) apparaît reprenant les différents champs à modifier ceux-ci pouvant être :
  - Nom → seulement en lettres
  - Prénom → seulement en lettres
  - Téléphone → seulement en chiffres
  - e-mail → dans le format e-mail
  - mot de passe → 8 caractères contenant au minimum 1 majuscule, 1 minuscule, 1 chiffre et 1 caractère spécial
+
+ETANT DONNÉ que je suis sur la page du formulaire d'inscription, QUAND je clique sur le bouton “Déjà un compte” ALORS je suis redirigé vers la page me permettant de me connecter.
+
 
 ## US n°2 : Connexion (Nathan)
 ### Description
