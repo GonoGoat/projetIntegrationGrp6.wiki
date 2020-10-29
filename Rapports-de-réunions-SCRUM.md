@@ -201,6 +201,40 @@ Le seul problème qui a persisté concerne de nombreux conflits avec les "node_m
 * Lucas a eu besoin d'un certain temps pour maitriser les package Axios et Regex
 * Tom a légèrement bloqué sur le traitement des réponses en JSON.
 
+## Sprint Retrospective/Review
+**Date :** 15/10/2020
+
+**Rédacteur :** Gauthier Verschraegen
+
+### Travail effectué
+* Nathan et Tom se sont tout les 2 formés en React Native et ont collaboré pour développer un menu de connexion et d'inscription (Nathan) ainsi qu'un menu de navigation (Tom).
+* Matthieu et Lucas ont créés l'API Node.js ainsi que sa documentation. Matthieu a pu également s'avancer dans sa formation en React Native, là ou Lucas essaie encore de le faire fonctionner.
+* Arnaud s'est formé en React Native et Node.js et a géré le VPS sur lequel il a déployé un container PostGreSQL et Node.js.
+* Damien a fini ses recherches en matériel électronique et a ainsi pu acheter le nécessaire, en plus de s'être initié à React Native et Node.js.
+* Gauthier a avancé dans ses formations Node.js et React Native en plus d'avoir géré le VPS et d'y déployer le container Node.js lié à la base de données, tout en continuant de gérer Trello et GitHub.
+
+## Temps investi
+* Arnaud : **15h40** (3h40 React Native + 5h Node.js + 7h Serveur/Déploiement)
+* Damien : **10h40** (2h React Native + 2h40 Node.js + 6h Electronique)
+* Gauthier : **14h40** (5h30 React Native + 2h45 Node.js + 4h Serveur + 2h25 Gestion Trello/GitHub)
+* Lucas : **12h40** (7h débug React Native + 5h40 API)
+* Matthieu : **7h10** (6h API + 1h10 Documentation API)
+* Nathan : **15h** (10h30 React Native + 2h30 Développement app)
+* Tom : **17h30** (8h30 React Native + 9h Développement app)
+
+**Temps des réunions :**
+* Sprint/Product Backlog : **1h15**
+* Weekly Scrum : **1h**
+* Briefing Démo : **30min**
+* Sprint Retrospective : **1h**
+
+### Eléments améliorables
+* Nous voulons au fur et à mesure du projet optimiser le temps entre l'apprentissage et la mise en pratique de chaque fonctionnalité.
+* Nous avons encore quelques détails manquants sur certaines user story et pouvons donc encore améliorer celles-ci.
+* Nous devons penser à prévoir des tâches "en trop" que n'importe qui pourrait démarrer s'il venait à bout des tâches qui lui auraient été données.
+* Notre Trello ne distinguait pas suffisament les tâches en préparation, en cours et terminées. De plus, certaines cartes étaient incomplètes (pas d'objectif, de date de début, etc). Il pourra également être intéressant de mettre à jour les cartes évoluant au fur et à mesure du projet
+* Notre API n'est pas encore complète. En effet, il manque encore beaucoup de end-point. Et certains de ceux déjà présent sont trop complexe (/a/param1/param2 ...) ou leur nom n'est pas assez explicite. Nous allons donc retravailler cela.
+
 # Sprint 4 (29/10 → 11/11)
 ## Product Backlog
 
