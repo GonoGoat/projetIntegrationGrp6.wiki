@@ -267,13 +267,13 @@ Le seul problème qui a persisté concerne de nombreux conflits avec les "node_m
 * Maquettes Front-End. **Temps estimé :** 00h00
 * HTTPS. **Temps estimé :** 00h00
 ### Gauthier
-* TT 4.0 Test Unitaires. **Temps estimé :** 00h00
-* TT 4.1 Ajout dans menu de navigation. **Temps estimé :** 00h00
-* TT 4.2 Création formulaire de recherche. **Temps estimé :** 00h00
-* TT 4.3 Validation via DB. **Temps estimé :** 00h00
-* TT 4.4 Formulaire d'envoi. **Temps estimé :** 00h00
-* TT 4.5 Gestion erreurs/réussites. **Temps estimé :** 00h00
-* TT 4.6 Style. **Temps estimé :** 00h00
+* TT 4.0 Test Unitaires. **Temps estimé :** 2h00
+* TT 4.1 Ajout dans menu de navigation. **Temps estimé :** 0h30
+* TT 4.2 Création formulaire de recherche. **Temps estimé :** 2h00
+* TT 4.3 Validation via DB. **Temps estimé :** 1h00
+* TT 4.4 Formulaire d'envoi. **Temps estimé :** 1h00
+* TT 4.5 Gestion erreurs/réussites. **Temps estimé :** 3h00
+* TT 4.6 Style. **Temps estimé :** 2h30
 ### Tom
 * TT 5.4 Accès aux détails des portes. **Temps estimé :** 00h00
 * TT 5.5 Style. **Temps estimé :** 00h00
