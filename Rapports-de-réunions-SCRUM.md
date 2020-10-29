@@ -1,11 +1,12 @@
 # Liste des sprints
-## [Sprint 1 (17/09 → 01/10)](https://github.com/PastoriLucas/projetIntegrationGrp6/wiki/Rapports-de-r%C3%A9unions-SCRUM#sprint-1-1709--0110-1)
-## [Sprint 2 (01/10 → 15/10)](https://github.com/PastoriLucas/projetIntegrationGrp6/wiki/Rapports-de-r%C3%A9unions-SCRUM#sprint-2-0110--1510-1)
-## [Sprint 3 (15/10 → 29/10)](https://github.com/PastoriLucas/projetIntegrationGrp6/wiki/Rapports-de-r%C3%A9unions-SCRUM#sprint-3-1510--2910-1)
+## [Sprint 1 (17/09 → 30/09)](https://github.com/PastoriLucas/projetIntegrationGrp6/wiki/Rapports-de-r%C3%A9unions-SCRUM#sprint-1-1709--0110-1)
+## [Sprint 2 (01/10 → 14/10)](https://github.com/PastoriLucas/projetIntegrationGrp6/wiki/Rapports-de-r%C3%A9unions-SCRUM#sprint-2-0110--1510-1)
+## [Sprint 3 (15/10 → 28/10)](https://github.com/PastoriLucas/projetIntegrationGrp6/wiki/Rapports-de-r%C3%A9unions-SCRUM#sprint-3-1510--2910-1)
+## [Sprint 4 (29/10 → 11/11)](https://github.com/PastoriLucas/projetIntegrationGrp6/wiki/Rapports-de-r%C3%A9unions-SCRUM#sprint-3-2910--1111-1)
 
 ***
 
-# Sprint 1 (17/09 → 01/10)
+# Sprint 1 (17/09 → 30/09)
 
 ## Product Backlog
 **Date :** 27/09/2020
@@ -50,7 +51,7 @@
 * Pseudo dans pour inscription et connexion
 * Système de tag pour rassembler différentes portes
 
-# Sprint 2 (01/10 → 15/10)
+# Sprint 2 (01/10 → 14/10)
 
 ## Product Backlog
 **Date :** 02/10/2020
@@ -125,7 +126,7 @@ Le seul problème qui a persisté concerne de nombreux conflits avec les "node_m
 * Notre Trello ne distinguait pas suffisament les tâches en préparation, en cours et terminées. De plus, certaines cartes étaient incomplètes (pas d'objectif, de date de début, etc). Il pourra également être intéressant de mettre à jour les cartes évoluant au fur et à mesure du projet
 * Notre API n'est pas encore complète. En effet, il manque encore beaucoup de end-point. Et certains de ceux déjà présent sont trop complexe (/a/param1/param2 ...) ou leur nom n'est pas assez explicite. Nous allons donc retravailler cela.
 
-# Sprint 3 (15/10 → 29/10)
+# Sprint 3 (15/10 → 28/10)
 ## Product Backlog
 **Date :** 15/10/2020
 * Tout le monde continuera d'avancer sur ses formations respectives
@@ -207,8 +208,8 @@ Le seul problème qui a persisté concerne de nombreux conflits avec les "node_m
 **Rédacteur :** Lucas Pastori
 
 ### Travail effectué
-* Lucas a continué la formation React, a reformé quelques maquettes et a fini la création du formulaire d'inscription.
-* Damien a construit la maquette de la porte et a lier le moteur a l'arduino.
+* Lucas a continué la formation React Native, a refait quelques maquettes et a fini la création du formulaire d'inscription.
+* Damien a construit la maquette de la porte et a lié le moteur a l'Arduino.
 * Nathan a réalisé la majeure partie de sa US sur les connexion (TT 2.2 et 2.3) lui restant la gestion de sessions utilisateur, il a aussi pu finir sa formation sa React.
 * Tom a réalisé la structure de l'application et à majoritairement avancer sur l'affichage / sélection de la liste des portes sa US. Il a aussi avancer sur sa formation React.
 * Arnaud a avancé sur l'affichage des détails d'une porte quelques modifications restent a faire. Il a aussi avancer sur sa formation react.
@@ -252,9 +253,44 @@ Le seul problème qui a persisté concerne de nombreux conflits avec les "node_m
 
 # Sprint 4 (29/10 → 11/11)
 ## Product Backlog
+**Date :** 29/10/2020
+* Tout le monde excepté Nathan continuera d'avancer sur ses formations respectives.
+* Lucas réalisera les nouvelles maquettes de l'application front-end, ainsi que de la mise en place d'HTTPS pour notre API.
+* Nathan continuera d'avancer sur la connexion via l'application (User Story n°2).
+* Gauthier démarrera sa User Story, à savoir la n°4 concernant l'ajout de nouvelle porte
+* Tom terminera la US n°5 sur la liste des portes
+* Arnaud et Matthieu finiront rapidement ensemble la US n°6 (Détails des portes) pour ensuite débuter leur US personnelles,  à savoir respectivement la n°8 (gestion des tags) et la n°10 (Historique des actions).
+* Damien avancera sur sa User Story personnelle. Il s'agit de la n°7, celle sur l'ouverture et la fermeture des portes.
 
 ## Sprint Backlog
-
+### Lucas
+* Maquettes Front-End. **Temps estimé :** 00h00
+* HTTPS. **Temps estimé :** 00h00
+### Gauthier
+* TT 4.0 Test Unitaires. **Temps estimé :** 00h00
+* TT 4.1 Ajout dans menu de navigation. **Temps estimé :** 00h00
+* TT 4.2 Création formulaire de recherche. **Temps estimé :** 00h00
+* TT 4.3 Validation via DB. **Temps estimé :** 00h00
+* TT 4.4 Formulaire d'envoi. **Temps estimé :** 00h00
+* TT 4.5 Gestion erreurs/réussites. **Temps estimé :** 00h00
+* TT 4.6 Style. **Temps estimé :** 00h00
+### Tom
+* TT 5.4 Accès aux détails des portes. **Temps estimé :** 00h00
+* TT 5.5 Style. **Temps estimé :** 00h00
+### Matthieu
+* TT 6.2 Bouton ouverture/fermeture. **Temps estimé :** 00h00
+* TT 6.5 Style. **Temps estimé :** 00h00
+* TT 10.3 Choix de l'historique d'une porte. **Temps estimé :** 00h00
+* TT 10.4 Style. **Temps estimé :** 00h00
+### Arnaud
+* TT 6.2 Bouton ouverture/fermeture. **Temps estimé :** 00h00
+* TT 6.5 Style. **Temps estimé :** 00h00
+* TT 8.1 Page édition nom/tags/image. **Temps estimé :** 00h00
+* TT 8.2 Interraction DB. **Temps estimé :** 00h00
+* TT 8.3 Style. **Temps estimé :** 00h00
+### Damien
+* TT 7.5 Gestion du module WiFi avec le microcontrolleur. **Temps estimé :** 00h00
+* TT 7.6 Liaison du module wifi avec l'application. **Temps estimé :** 00h00
 ## "Weekly Scrum"
 
 ### Travail effectué
