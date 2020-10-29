@@ -202,38 +202,53 @@ Le seul problème qui a persisté concerne de nombreux conflits avec les "node_m
 * Tom a légèrement bloqué sur le traitement des réponses en JSON.
 
 ## Sprint Retrospective/Review
-**Date :** 15/10/2020
+**Date :** 29/10/2020
 
-**Rédacteur :** Gauthier Verschraegen
+**Rédacteur :** Lucas Pastori
 
 ### Travail effectué
-* Nathan et Tom se sont tout les 2 formés en React Native et ont collaboré pour développer un menu de connexion et d'inscription (Nathan) ainsi qu'un menu de navigation (Tom).
-* Matthieu et Lucas ont créés l'API Node.js ainsi que sa documentation. Matthieu a pu également s'avancer dans sa formation en React Native, là ou Lucas essaie encore de le faire fonctionner.
-* Arnaud s'est formé en React Native et Node.js et a géré le VPS sur lequel il a déployé un container PostGreSQL et Node.js.
-* Damien a fini ses recherches en matériel électronique et a ainsi pu acheter le nécessaire, en plus de s'être initié à React Native et Node.js.
-* Gauthier a avancé dans ses formations Node.js et React Native en plus d'avoir géré le VPS et d'y déployer le container Node.js lié à la base de données, tout en continuant de gérer Trello et GitHub.
+* Lucas a continué la formation React, a reformé quelques maquettes et a fini la création du formulaire d'inscription.
+* Damien a construit la maquette de la porte et a lier le moteur a l'arduino.
+* Nathan a réalisé la majeure partie de sa US sur les connexion (TT 2.2 et 2.3) lui restant la gestion de sessions utilisateur, il a aussi pu finir sa formation sa React.
+* Tom a réalisé la structure de l'application et à majoritairement avancer sur l'affichage / sélection de la liste des portes sa US. Il a aussi avancer sur sa formation React.
+* Arnaud a avancé sur l'affichage des détails d'une porte quelques modifications restent a faire. Il a aussi avancer sur sa formation react.
+* Gauthier a finit son initiation de nodeJs. Il a continué sa formation React. Il a aussi réalisé le déploiement continu de notre Back-End.
+* Matthieu a avancé sur les détails d'une porte. Il a aussi continuer sa formation React.
+
 
 ## Temps investi
-* Arnaud : **15h40** (3h40 React Native + 5h Node.js + 7h Serveur/Déploiement)
-* Damien : **10h40** (2h React Native + 2h40 Node.js + 6h Electronique)
-* Gauthier : **14h40** (5h30 React Native + 2h45 Node.js + 4h Serveur + 2h25 Gestion Trello/GitHub)
-* Lucas : **12h40** (7h débug React Native + 5h40 API)
-* Matthieu : **7h10** (6h API + 1h10 Documentation API)
-* Nathan : **15h** (10h30 React Native + 2h30 Développement app)
-* Tom : **17h30** (8h30 React Native + 9h Développement app)
+* Arnaud : **5h** (2h React + 1h mins intégration continue + 2h détails des portes)
+* Damien : **10h** (8h construction et réalisation maquette + 1h achat matériel )
+* Gauthier : **9h** (2h30 React + 3h30 gestion Trello / clocify + 3h NodeJs)
+* Lucas : **17h30** (2h20 React + 13h page "inscription" + 50 mins maquette + 1h20 US)
+* Matthieu : **20h30** (11h40 page "détails porte" + 4h30 React + 4h20 page "description")
+* Nathan : **9h45** (6h page "connexion" + 2h tests frontend + 1h45 données persistantes)
+* Tom : **10h30** (5h30 page "liste portes" + 3h30 React + 1h30 ajout composants)
 
 **Temps des réunions :**
-* Sprint/Product Backlog : **1h15**
-* Weekly Scrum : **1h**
-* Briefing Démo : **30min**
-* Sprint Retrospective : **1h**
+* Weekly scrum : **1h30**
+* product backlog : **1h** 
+* sprint backlog : **1h**
+* Briefing démo : **30 min**
 
 ### Eléments améliorables
-* Nous voulons au fur et à mesure du projet optimiser le temps entre l'apprentissage et la mise en pratique de chaque fonctionnalité.
-* Nous avons encore quelques détails manquants sur certaines user story et pouvons donc encore améliorer celles-ci.
-* Nous devons penser à prévoir des tâches "en trop" que n'importe qui pourrait démarrer s'il venait à bout des tâches qui lui auraient été données.
-* Notre Trello ne distinguait pas suffisament les tâches en préparation, en cours et terminées. De plus, certaines cartes étaient incomplètes (pas d'objectif, de date de début, etc). Il pourra également être intéressant de mettre à jour les cartes évoluant au fur et à mesure du projet
-* Notre API n'est pas encore complète. En effet, il manque encore beaucoup de end-point. Et certains de ceux déjà présent sont trop complexe (/a/param1/param2 ...) ou leur nom n'est pas assez explicite. Nous allons donc retravailler cela.
+* Certaines maquettes reste a améliorer.
+* Augmenter la communication sur clockify.
+* Faire des pushs plus souvent et des rebase "progressifs" (intégrer les fonctionnalités quand elles sont finit).
+
+
+### Points positif 
+* Team working excellent.
+* Réunion claire et structuré.
+* Organisation fluide.
+* Groupe indépendant.
+* Github fluide.
+
+### Points négatif :
+* Démotivant de ne travailler que sur les formations.
+* Problèmes avec React.
+* Incohérence entre expo et npm.
+* Manque d'intéraction de groupe (chacun était concentré sur sa user story).
 
 # Sprint 4 (29/10 → 11/11)
 ## Product Backlog
