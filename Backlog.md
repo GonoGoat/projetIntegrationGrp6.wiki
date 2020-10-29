@@ -64,10 +64,11 @@ Démarrage de l’application:
 ÉTANT DONNÉ que je suis sur la page de connexion, QUAND je clique sur le bouton “connexion” et que les formulaires 'e-mail' et 'mot de passe' ne sont pas vides ALORS
 1. L'application récupère la liste des utilisateurs dans la base de données (GET /users/*)
 2. L'application vérifie la cohérence entre les données envoyées par le formulaire et les données récupérées dans la base de données.
-3. Traitement des données
+3. Comparaison des mots de passes enregistrés en db et le mot de passe envoyé dans le formulaire
+4. Traitement des données
 * SI les données correspondent, l'application récupère toutes les données liées à l'utilisateur (GET /userDoors/:userId (userId a déjà été récupéré))
 * Les données récupérées sont stockées par l'application tant que la session utilisateur est ouverte.
-4. SI les données ne correspondent pas, l'application affiche un message sous le formulaire : 'E-mail ou mot de passe incorrect'.
+5. SI les données ne correspondent pas, l'application affiche un message sous le formulaire : 'E-mail ou mot de passe incorrect'.
 
 ÉTANT DONNÉ que je suis sur la page de connexion, QUAND je clique sur le bouton “mot de passe oublié” ALORS j’arrive sur la page de récupération de mot de passe.
 
