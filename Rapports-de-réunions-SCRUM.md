@@ -203,22 +203,11 @@ Le seul problème qui a persisté concerne de nombreux conflits avec les "node_m
 
 # Sprint 4 (29/10 → 11/11)
 ## Product Backlog
-**Date :** 29/10/2020
-* Tout le monde continuera d'avancer sur ses formations respectives
-* Lucas avancera sur la réalisation du système d'inscription de l'application mobile (User Story n°1)
-* Nathan continuera le développement du système de connexion sur l'application mobile (User Story n°2)
-* Tom débutera la fonctionnalité de listing des portes disponibles sur l'application (User Story n°5)
-* Matthieu s'occupera de développer l'affichage des détails des portes (User Story n°6)
-* Arnaud aidera Matthieu dans l'accomplissement de sa tâche, ainsi qu'intégrer les fonctionnalités d'intégration continue au niveau du serveur
-* Gauthier accompagnera Arnaud dans les différents réglages du serveur.
-* Damien avancera sur la fonctionnalité d'ouverture et de fermeture de porte (User Story n°7)
 
 ## Sprint Backlog
-**Date :** 29/10/2020
-
 
 ## "Weekly Scrum"
-**Date :** 
+
 ### Travail effectué
 
 
