@@ -264,8 +264,8 @@ Le seul problème qui a persisté concerne de nombreux conflits avec les "node_m
 
 ## Sprint Backlog
 ### Lucas
-* Maquettes Front-End. **Temps estimé :** 00h00
-* HTTPS. **Temps estimé :** 00h00
+* Maquettes Front-End. **Temps estimé :** 03h00
+* HTTPS. **Temps estimé :** 02h00
 ### Nathan
 * TT 2.4 Gestion des sessions. **Temps estimé :** 03h00
 * TT 2.5 Comparaison des cryptages des mots de passes. **Temps estimé :** 01h30
