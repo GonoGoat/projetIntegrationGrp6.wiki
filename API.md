@@ -10,7 +10,13 @@ Paramètre :
 
 Permet de récupérer toutes les données liées à l'utilisateur dont l'identifiant est spécifié en paramètre
 
-### POST - /newUser
+### GET - /userConnection
+Paramètres :
+- Adresse mail
+- Mot de passe
+Permet de vérifier l'existence de l'utilisateur qui souhaite se connecter.
+
+### POST - /newUsers
 Permet d'ajouter un utilisateur à la base de données grâce aux données passées dans le formulaire d'inscription.
 
 ### GET - /access/:door
@@ -53,10 +59,16 @@ Paramètre :
 
 Permet de récupérer l'ensemble des tag dont l'utilisateur spécifié en paramètres est propriétaire
 
-### GET - /doorHistory/:doorId
+### GET - /doorHistory/door/:doorId
 Paramètres :
 - Identifiant de la porte
 Permet de récupérer l'historique de la porte dont l'identifiant est spécifié en paramètres
+
+### GET - /doorHistory/user/:userId
+Paramètres :
+- Identifiant de l'utilisateur
+Permet de récupérer les 3 portes les plus utilisées par l'utilisateur qui se connecte.
+
 
 ### POST - /newaccess
 
