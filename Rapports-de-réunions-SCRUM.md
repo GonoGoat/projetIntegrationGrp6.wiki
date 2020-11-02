@@ -292,8 +292,8 @@ Le seul problème qui a persisté concerne de nombreux conflits avec les "node_m
 * TT 8.2 Interraction DB. **Temps estimé :** 00h00
 * TT 8.3 Style. **Temps estimé :** 00h00
 ### Damien
-* TT 7.5 Gestion du module WiFi avec le microcontrolleur. **Temps estimé :** 00h00
-* TT 7.6 Liaison du module wifi avec l'application. **Temps estimé :** 00h00
+* TT 7.5 Gestion du module WiFi avec le microcontrolleur. **Temps estimé :** 3h00
+* TT 7.6 Liaison du module wifi avec l'application. **Temps estimé :** 3h00
 ## "Weekly Scrum"
 
 ### Travail effectué
