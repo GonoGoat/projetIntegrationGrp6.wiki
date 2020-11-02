@@ -281,10 +281,10 @@ Le seul problème qui a persisté concerne de nombreux conflits avec les "node_m
 * TT 5.4 Accès aux détails des portes. **Temps estimé :** 00h00
 * TT 5.5 Style. **Temps estimé :** 00h00
 ### Matthieu
-* TT 6.2 Bouton ouverture/fermeture. **Temps estimé :** 00h00
-* TT 6.5 Style. **Temps estimé :** 00h00
-* TT 10.3 Choix de l'historique d'une porte. **Temps estimé :** 00h00
-* TT 10.4 Style. **Temps estimé :** 00h00
+* TT 6.2 Bouton ouverture/fermeture. **Temps estimé :** 02h00
+* TT 6.5 Style. **Temps estimé :** 03h00
+* TT 10.3 Choix de l'historique d'une porte. **Temps estimé :** 00h30
+* TT 10.4 Style. **Temps estimé :** 02h00
 ### Arnaud
 * TT 6.2 Bouton ouverture/fermeture. **Temps estimé :** 00h00
 * TT 6.5 Style. **Temps estimé :** 00h00
