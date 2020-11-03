@@ -35,6 +35,13 @@ Paramètre :
 
 Permet de récupérer les informations liées à la porte dont l'identifiant est spécifié en paramètres
 
+### *POST - /door/check (Gauthier)*
+Body :
+- Identifiant de porte
+- Mot de passe lié à la porte
+
+Permet de savoir si la porte avec l'id donné existe bien avec le mot de passe fourni, ou si le mot de passe est mauvais, ou s'il n'existe pas de porte avec cet id.
+
 ### GET - /doors
 
 Permet de récupérer les informations liées à l'ensemble des portes
