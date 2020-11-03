@@ -286,11 +286,11 @@ Le seul problème qui a persisté concerne de nombreux conflits avec les "node_m
 * TT 10.3 Choix de l'historique d'une porte. **Temps estimé :** 00h30
 * TT 10.4 Style. **Temps estimé :** 02h00
 ### Arnaud
-* TT 6.2 Bouton ouverture/fermeture. **Temps estimé :** 00h00
-* TT 6.5 Style. **Temps estimé :** 00h00
-* TT 8.1 Page édition nom/tags/image. **Temps estimé :** 00h00
-* TT 8.2 Interraction DB. **Temps estimé :** 00h00
-* TT 8.3 Style. **Temps estimé :** 00h00
+* TT 6.2 Bouton ouverture/fermeture. **Temps estimé :** 02h00
+* TT 6.5 Style. **Temps estimé :** 03h00
+* TT 8.1 Page édition nom/tags/image. **Temps estimé :** 03h00
+* TT 8.2 Interraction DB. **Temps estimé :** 02h00
+* TT 8.3 Style. **Temps estimé :** 03h00
 ### Damien
 * TT 7.5 Gestion du module WiFi avec le microcontrolleur. **Temps estimé :** 3h00
 * TT 7.6 Liaison du module wifi avec l'application. **Temps estimé :** 3h00
