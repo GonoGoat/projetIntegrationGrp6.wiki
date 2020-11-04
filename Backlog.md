@@ -187,6 +187,16 @@ Dans le coin supérieur droit de la page historique, un bouton "Retour" est pré
 En tant qu’utilisateur, je veux pouvoir consulter et modifier mes données personnelles.
 Une page “Mon compte” y serait dédiée. Elle reprendrait toutes les données de l’utilisateur (nom, prénom, mail, mdp,...) ainsi qu’un bouton permettant à l’utilisateur de modifier ses informations personnelles.
 
+## US n°12 : Déconnexion
+### Description
+En tant qu’utilisateur, je veux pouvoir consulter et modifier mes données personnelles.
+
+### Critères d'acceptance 
+
+L'US 2 : Connexion doit être terminée avant de commencer celle-ci.
+- Etant donné que le menu de navigation est ouvert, quand j'appuie sur le bouton "déconnexion", alors je suis redirigé vers la page de connexion
+
+
 ### Design
 ![Données personnelles](https://github.com/PastoriLucas/projetIntegrationGrp6/blob/master/Design/page_profil.png)
 
