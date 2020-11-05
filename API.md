@@ -69,11 +69,13 @@ Permet de récupérer l'ensemble des tag dont l'utilisateur spécifié en param�
 ### GET - /doorHistory/door/:doorId
 Paramètres :
 - Identifiant de la porte
+
 Permet de récupérer l'historique de la porte dont l'identifiant est spécifié en paramètres
 
 ### GET - /doorHistory/user/:userId
 Paramètres :
 - Identifiant de l'utilisateur
+
 Permet de récupérer les 3 portes les plus utilisées par l'utilisateur qui se connecte.
 
 
