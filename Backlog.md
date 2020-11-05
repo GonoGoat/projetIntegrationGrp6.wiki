@@ -136,12 +136,17 @@ En tant qu’utilisateur, je veux pouvoir cliquer sur une porte et interagir ave
 ## US n°7 : Ouverture et fermeture de porte (Damien)
 ### Description
 En tant qu’utilisateur, je veux pouvoir ouvrir ou fermer une porte choisie à distance via l'application.
-* Chaque porte a une lumière de couleur indiquant son état (ouverte, fermée).
-* Un bouton sur chaque porte permettra de gérer l'ouverture ou la fermeture de celle-ci.
-* L'utilisateur sera prévenu par un indice de couleur si une opération est déjà en cours. Le cas échéant, l'utilisateur ne pourra pas tenter d'ouvrir ou de fermer la porte.
+* Lorsque l’utilisateur arrive sur la page de la porte, il y verra un bouton qui sera soit “Ouverture” soit “Fermeture” en fonction de l’état de la porte.
+* Lorsque l'utilisateur cliquera sur le bouton cela aura pour effet d’envoyer une requête à notre µcontroleur pour ouvrir ou fermer la porte.
+* Lorsque l’utilisateur cliquera sur le bouton, cela aura pour effet de le rendre inaccessible en le grisant pendant que la porte s’ouvre/se ferme.
+* Lorsque l’opération est terminée, le bouton redevient plein et son texte a changé(ouverture/fermeture).
+* Lorsque l’opération est terminée, le statut de la porte a été modifié.
 
 ### Design
-![Ouverture porte](https://github.com/PastoriLucas/projetIntegrationGrp6/blob/master/Design/PORTES.png)
+![Ouverture porte](https://github.com/GonoGoat/projetIntegrationGrp6/blob/master/Design/ScreenPorteOuv.PNG)
+### Critères d'acceptation
+* Etant donné que je suis sur la page d’une porte, quand je clique sur le bouton “Fermeture” alors la porte se ferme, le bouton se grise, le statut de la porte change de “Ouverte” vers “Fermée” et puis le bouton change en “Ouverture”.
+* Etant donné que je suis sur la page d’une porte, quand je clique sur le bouton “Ouverture” alors la porte s’ouvre, le bouton se grise, le statut de la porte change de “Fermée” vers “Ouverte” et puis le bouton change en “Fermeture”.
 
 ## US n°8 : Nom et tag des portes (Arnaud)
 ### Description
