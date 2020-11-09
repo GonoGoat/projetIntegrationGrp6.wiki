@@ -114,7 +114,7 @@ En tant qu’utilisateur, je veux pouvoir avoir accès à la liste des portes po
 * La liste des portes s’affichent par leur nom et lors d’un clic sur celle-ci, on accède aux détails de cette porte.
 
 ### Design
-![Liste porte](https://github.com/PastoriLucas/projetIntegrationGrp6/blob/master/Design/PORTES_sans_bouton.png)
+![Liste porte](https://github.com/GonoGoat/projetIntegrationGrp6/blob/master/Design/selection%20de%20portes%20(tag).png)
 
 ### Critères d'acceptance
 ÉTANT DONNÉ que je clique sur le bouton "Mes portes", QUAND je souhaite voir l'ensemble de mes portes ALORS je suis redirigé vers cette page.
