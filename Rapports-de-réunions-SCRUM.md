@@ -295,11 +295,24 @@ Le seul problème qui a persisté concerne de nombreux conflits avec les "node_m
 * TT 7.5 Gestion du module WiFi avec le microcontrolleur. **Temps estimé :** 3h00
 * TT 7.6 Liaison du module wifi avec l'application. **Temps estimé :** 3h00
 ## "Weekly Scrum"
-
+**Date :** 05/11/2020
 ### Travail effectué
-
+* Lucas a fait toutes les maquettes sauf celle pour l'US n°4 "Ajout de porte"
+* Nathan a effectué les TT 2.4 et 2.5, à savoir la gestion des sessions utilisateur etl a comparaison de mot de passe crypté.
+* Gauthier a effectué les formulaires de l'US n°4 ainsi que l'accès à la fonctionnalité via le menu de navigation
+* Tom a terminé de développer les fonctionnalités de l'US n°5 ainsi que le style de celle-ci.
+* Matthieu a fini les US 10 et 6 à l'exception des tests de celles-ci.
+* Arnaud et Damien n'ont rien terminé.
 
 ### Travail restant
-
+* Lucas doit finir la dernière maquette, installer HTTPS sur le serveur Node.js ainsi que développer le style et le testing de l'US n°1
+* Gauthier doit terminer l'US n°4.
+* Tom doit faire les test de l'US n°5 ainsi que débuter l'US n°13.
+* Matthieu doit faire les test des US n°10 et 6 ainsi que débuter l'US n°9.
+* Arnaud doit faire l'US n°8.
+* Damien doit terminer l'US n°7.
 
 ### Bloquage
+* Les tests unitaires en React Native sont très difficiles à faire, car il fallait définir quels framework utiliser et également comprendre comment les utiliser.
+* Nous avons rencontré quelques problèmes liés à notre Arduino qui n'avait pas tout le matériel requis pour bien fonctionner.
+* Un effort assez conséquent a dû être effectué pour bien comprendre comment styliser les composants.
