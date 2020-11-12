@@ -161,8 +161,11 @@ En tant qu’utilisateur, je veux pouvoir attribuer un nom propre ainsi qu’un 
 - ÉTANT DONNÉ que je suis sur la page d'une porte, QUAND je clique sur le bouton “paramètres” ALORS j’arrive sur la page des paramètres.
 - ÉTANT DONNÉ que je suis sur la page paramètre d'une porte et que j'ai modifier le nom, le tag de la porte QUAND je clique sur le bouton “sauvegarder” et que les données ont été envoyées sur la DB ALORS je reviens sur la vue de la porte en question.
 
+### Design
+![Ouverture porte](https://github.com/GonoGoat/projetIntegrationGrp6/blob/master/Design/d%C3%A9tails%20porte%20%C3%A9dition.png)
 
 ## US n°9 : Suppression de porte
+
 ### Description
 En tant qu’utilisateur, je veux pouvoir supprimer (une porte de ma liste afin de réduire le nombre de portes dans ma liste.)
 
