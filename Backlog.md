@@ -152,6 +152,9 @@ En tant qu’utilisateur, je veux pouvoir ouvrir ou fermer une porte choisie à 
 
 ### Design
 ![Ouverture porte](https://github.com/GonoGoat/projetIntegrationGrp6/blob/master/Design/ScreenPorteOuv.PNG)
+### API utilisée
+* Ouverture de la porte : 192.168.1.60/ouverture
+* Fermeture de la porte : 192.168.1.60/fermeture
 ### Critères d'acceptation
 * Etant donné que je suis sur la page d’une porte, quand je clique sur le bouton “Fermeture” alors la porte se ferme, le bouton se grise, le statut de la porte change de “Ouverte” vers “Fermée” et puis le bouton change en “Ouverture”.
 * Etant donné que je suis sur la page d’une porte, quand je clique sur le bouton “Ouverture” alors la porte s’ouvre, le bouton se grise, le statut de la porte change de “Fermée” vers “Ouverte” et puis le bouton change en “Fermeture”.
