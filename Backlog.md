@@ -65,7 +65,7 @@ Démarrage de l’application:
 
 ### Critères d'acceptance
 ÉTANT DONNÉ que je suis sur la page de connexion, QUAND je clique sur le bouton “connexion” et que les formulaires 'e-mail' et 'mot de passe' ne sont pas vides ALORS
-1. L'application récupère la liste des utilisateurs dans la base de données (GET /users/*)
+1. L'application récupère la liste des utilisateurs dans la base de données (POST /userConnection/)
 2. L'application vérifie la cohérence entre les données envoyées par le formulaire et les données récupérées dans la base de données.
 3. Comparaison des mots de passes enregistrés en db et le mot de passe envoyé dans le formulaire
 4. Traitement des données
