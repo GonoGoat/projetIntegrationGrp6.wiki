@@ -112,7 +112,7 @@ En tant qu’utilisateur, je souhaite pouvoir ajouter une porte via un id et un 
 En tant qu’utilisateur, je veux pouvoir avoir accès à la liste des portes pour lesquelles j’ai accès.
 
 * Dans le menu de navigation, l’utilisateur aura un onglet “Mes portes” .
-* Tout d’abord, l’utilisateur aura accès à une liste déroulante reprenant tous les tags enregistrés.
+* Tout d’abord, l’utilisateur aura accès à une des boutons reprenant tous ses tags enregistrés.
 * Une fois que l’utilisateur a choisi son tag, une liste de toutes ses portes apparaît à l’écran les unes en dessous des autres.
 * La liste des portes s’affichent par leur nom et lors d’un clic sur celle-ci, on accède aux détails de cette porte.
 
