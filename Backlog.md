@@ -18,11 +18,11 @@ Dans ce formulaire je désire indiquer :
 * Mon mot de passe
 * La confirmation de mon mot de passe
 
-Je veux aussi pouvoir y trouver un bouton me renvoyant vers la page de connexion au cas où je me serai trompé.
+Je veux aussi pouvoir y trouver un bouton renvoyant l'utilisateur vers la page de connexion au cas où je me serai trompé.
 
-Finalement en cas de soucis dans le remplissage du formulaire, je veux que celui-ci nous prévienne (ex : “mot de passe de confirmation non correct” ) .
+Finalement en cas de soucis dans le remplissage du formulaire, je veux que celui-ci prévienne l'utilisateur (ex : “mot de passe de confirmation non correct” ) .
 
-Cette fonctionnalité me permettra par la suite de me connecter à l’application (US 2) afin de récupérer les différentes portes m'étant attibuées.
+Cette fonctionnalité me permettra par la suite de me connecter à l’application (US 2) afin de récupérer les différentes portes étant attribuées à cet utilisateur.
 
 ### Design
 ![Inscription](https://github.com/PastoriLucas/projetIntegrationGrp6/blob/master/Design/page_inscription.png)
@@ -47,7 +47,7 @@ ETANT DONNÉ que je suis sur la page du formulaire d'inscription, QUAND je cliqu
  - e-mail → dans le format e-mail
  - mot de passe → 8 caractères contenant au minimum 1 majuscule, 1 minuscule, 1 chiffre et 1 caractère spécial
 
-ETANT DONNÉ que je suis sur la page du formulaire d'inscription, QUAND je clique sur le bouton “Déjà un compte” ALORS je suis redirigé vers la page me permettant de me connecter.
+ETANT DONNÉ que je suis sur la page du formulaire d'inscription, QUAND je clique sur le bouton “Déjà un compte” ALORS je suis redirigé vers la page me permettant de me connecter (US 2).
 
 
 ## US n°2 : Connexion (Nathan)
