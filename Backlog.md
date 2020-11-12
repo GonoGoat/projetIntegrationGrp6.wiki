@@ -40,7 +40,7 @@ Tous les autres champs par contre sont à envoyer à l’API pour être enregist
 ### Critères d'acceptance
 ETANT DONNÉ que je suis sur la page du formulaire d'inscription, QUAND je clique sur le bouton valider et que le formulaire est correct ALORS celui-ci est envoyé au back-end qui l'enregistre dans la base de données et je suis redirigé vers l’écran de connexion 
 
-ETANT DONNÉ que je suis sur la page du formulaire d'inscription, QUAND je clique sur le bouton valider et que le formulaire est incorrect ALORS celui-ci est bloqué et un message d'erreur apparaît reprenant les différents champs à modifier ceux-ci pouvant être :
+ETANT DONNÉ que je suis sur la page du formulaire d'inscription, QUAND je clique sur le bouton valider et que le formulaire est incorrect ALORS celui-ci est bloqué et un message d'erreur apparaît en rouge au-dessus du bouton d'inscription reprenant les différents champs à modifier ceux-ci pouvant être :
  - Nom → seulement en lettres
  - Prénom → seulement en lettres
  - Téléphone → seulement en chiffres
