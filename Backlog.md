@@ -155,7 +155,7 @@ En tant qu’utilisateur, je veux pouvoir ouvrir ou fermer une porte choisie à 
 ### Description
 En tant qu’utilisateur, je veux pouvoir attribuer un nom propre ainsi qu’un tag à chaque porte enregistrée au sein de mon compte afin de la reconnaître.
 - Sur la vue contenant les informations de la porte l’utilisateur aura accès à un bouton “paramètre”.
-- Ce bouton dirigera l’utilisateur vers une vue lui permettant de modifier le tag, le nom ou la photo de la porte.
+- Ce bouton dirigera l’utilisateur vers une vue lui permettant de modifier le tag, le nom de la porte.
 
 ### Critères d'acceptance
 - ÉTANT DONNÉ que je suis sur la page d'une porte, QUAND je clique sur le bouton “paramètres” ALORS j’arrive sur la page des paramètres.
