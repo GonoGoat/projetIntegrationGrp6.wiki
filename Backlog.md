@@ -123,6 +123,7 @@ En tant qu’utilisateur, je veux pouvoir avoir accès à la liste des portes po
 ÉTANT DONNÉ que je clique sur le bouton "Mes portes", QUAND je souhaite voir l'ensemble de mes portes ALORS je suis redirigé vers cette page.
 
 ÉTANT DONNÉ que je sélectionne un tag dans une liste déroulante, QUAND je souhaite voir les portes qui lui sont attribuées ALORS la liste de ces portes s'affichent.
+* Si la requête n'aboutit pas (pas d'envoi ou délai de réponse dépassé), un message d'erreur est donné au client en fonction de l'erreur produite.
 
 ÉTANT DONNÉ que je souhaite voir les détails d'une porte, QUAND je clique sur celle-ci, ALORS je serais redirigé vers une page comprenant les détails de cette porte.
 
