@@ -37,7 +37,7 @@ Bien entendu le mot de passe de confirmation ne sera pas envoyé vers la base de
 
 Tous les autres champs par contre sont à envoyer à l’API pour être enregistrés en base de données.
 
-### Critères d'acceptance
+### Critères d'acceptation
 ETANT DONNÉ que je suis sur la page du formulaire d'inscription, QUAND je clique sur le bouton valider et que le formulaire est correct ALORS celui-ci est envoyé au back-end qui l'enregistre dans la base de données et je suis redirigé vers l’écran de connexion 
 
 ETANT DONNÉ que je suis sur la page du formulaire d'inscription, QUAND je clique sur le bouton valider et que le formulaire est incorrect ALORS celui-ci est bloqué et un message d'erreur apparaît en rouge au-dessus du bouton d'inscription reprenant les différents champs à modifier ceux-ci pouvant être :
@@ -96,7 +96,7 @@ En tant qu’utilisateur, je souhaite pouvoir ajouter une porte via un id et un 
 * La description est un moyen d’identifier spécifiquement une porte en fonction du tag. (Exemple : “Porte de la chambre”).
 * Ensuite, l’utilisateur devra valider son formulaire.
 
-### Critères d'acceptance
+### Critères d'acceptation
 ÉTANT DONNÉ que je suis dans le menu de navigation, QUAND j'appuie sur le bouton "Ajouter une porte" ALORS j'arrive sur la page adéquate à savoir un formulaire de détection de la porte contenant un champs "ID" et un champ "Mot de passe".
 
 ÉTANT DONNÉ que je suis sur la page de détection de porte, QUAND j'entre des données dans le formulaire de détection et valide mon formulaire ALORS une requête est effectuée sur notre API (*GET 82.165.248.136:8081/door/detect*). Cette requête nous dira si les informations rentrées correspondent bien à celle d'une porte existante en base de donnée.
@@ -125,7 +125,7 @@ En tant qu’utilisateur, je veux pouvoir avoir accès à la liste des portes po
 Get- /listeTag: me permettant de récupérer tous les tags de l'utilisateur de la base de données. <br>
 Get- /doorTag: me permettant de récupérer toutes les portes reliées au tag depuis la base de données.
 
-### Critères d'acceptance
+### Critères d'acceptation
 ÉTANT DONNÉ que je clique sur le bouton "Mes portes", QUAND je souhaite voir l'ensemble de mes portes ALORS je suis redirigé vers cette page.
 
 ÉTANT DONNÉ que je sélectionne un tag dans une liste déroulante, QUAND je souhaite voir les portes qui lui sont attribuées ALORS la liste de ces portes s'affichent.
@@ -204,7 +204,7 @@ Dans le coin supérieur droit de la page historique, un bouton "Retour" est pré
 ### Requêtes de l'API utilisées
 - GET /doorHistory/:doorId => Renvoie l'ensemble de l'historique lié à une certaine porte (identifiée grâce à son identifiant appelé doorId dans la requête)
 
-### Critères d'acceptance
+### Critères d'acceptation
 - Etant donné que je suis sur la page d'une porte, quand j'appuie sur le bouton 'Historique' de celle-ci, alors une page 'Historique' s'ouvrira .
 - Étant donné que je suis sur la page historique d'une certaine porte, alors l'historique de cette porte s'affichera dans la page en question.
 - Etant donné que je suis sur la page historique, alors je désire voir l'ensemble des heures auxquelles les actions ont été réalisées, le nom de l'utilisateur, et les différentes actions qui ont été réalisées.
