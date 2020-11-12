@@ -170,7 +170,7 @@ Patch - /door/:id : permet de modifer les données de la porte
 
 ### Critères d'acceptance
 - ÉTANT DONNÉ que je suis sur la page d'une porte, QUAND je clique sur le bouton “paramètres” ALORS j’arrive sur la page des paramètres ou je peux visualiser les champs nom et tag récupérer via notre API.
-- ÉTANT DONNÉ que je suis sur la page paramètre d'une porte et que j'ai modifier le nom, le tag de la porte QUAND je clique sur le bouton “sauvegarder” et que les données ont été envoyées sur la DB ALORS je reviens sur la vue de la porte en question.
+- ÉTANT DONNÉ que je suis sur la page paramètre d'une porte et que j'ai modifier le nom, le tag de la porte QUAND je clique sur le bouton “sauvegarder” et que les données ont été envoyées sur la DB ALORS je reviens sur la vue de la porte en question et reçoit un message de confirmation.
 
 ### Design
 <img src="https://github.com/GonoGoat/projetIntegrationGrp6/blob/master/Design/d%C3%A9tails%20porte%20%C3%A9dition.png" alt="détails porte édition" width="300px"/> 
