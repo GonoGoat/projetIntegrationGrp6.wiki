@@ -119,6 +119,10 @@ En tant qu’utilisateur, je veux pouvoir avoir accès à la liste des portes po
 ### Design
 ![Liste porte](https://github.com/GonoGoat/projetIntegrationGrp6/blob/master/Design/selection%20de%20portes%20(tag).png)
 
+### API utilisé : 
+Get- /listeTag: me permettant de récupérer tous les tags de l'utilisateur de la base de données.
+Get- /doorTag: me permettant de récupérer toutes les portes reliées au tag depuis la base de données.
+
 ### Critères d'acceptance
 ÉTANT DONNÉ que je clique sur le bouton "Mes portes", QUAND je souhaite voir l'ensemble de mes portes ALORS je suis redirigé vers cette page.
 
