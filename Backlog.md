@@ -164,7 +164,7 @@ En tant qu’utilisateur, je veux pouvoir attribuer un nom propre ainsi qu’un 
 ### API utilisé : 
 Get - /door/:id : permet de récupérer les données de la porte
 
-Post - /door/:id : permet de modifer les données de la porte
+Patch - /door/:id : permet de modifer les données de la porte
 
 ### Critères d'acceptance
 - ÉTANT DONNÉ que je suis sur la page d'une porte, QUAND je clique sur le bouton “paramètres” ALORS j’arrive sur la page des paramètres ou je peux visualiser les champs nom et tag récupérer via notre API.
