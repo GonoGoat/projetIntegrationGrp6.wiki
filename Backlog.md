@@ -161,9 +161,10 @@ En tant qu’utilisateur, je veux pouvoir ouvrir ou fermer une porte choisie à 
 En tant qu’utilisateur, je veux pouvoir attribuer un nom propre ainsi qu’un tag à chaque porte enregistrée au sein de mon compte afin de la reconnaître.
 - Sur la vue contenant les informations de la porte l’utilisateur aura accès à un bouton “paramètre”.
 - Ce bouton dirigera l’utilisateur vers une vue lui permettant de modifier le tag, le nom de la porte.
-
+### API utilisé : 
+Get - /door/:id : permet de récupérer les données de la porte
 ### Critères d'acceptance
-- ÉTANT DONNÉ que je suis sur la page d'une porte, QUAND je clique sur le bouton “paramètres” ALORS j’arrive sur la page des paramètres ou je peux visualiser les champs nom et tag récupérer via ( GET - /door/:id ).
+- ÉTANT DONNÉ que je suis sur la page d'une porte, QUAND je clique sur le bouton “paramètres” ALORS j’arrive sur la page des paramètres ou je peux visualiser les champs nom et tag récupérer via notre API.
 - ÉTANT DONNÉ que je suis sur la page paramètre d'une porte et que j'ai modifier le nom, le tag de la porte QUAND je clique sur le bouton “sauvegarder” et que les données ont été envoyées sur la DB ALORS je reviens sur la vue de la porte en question.
 
 ### Design
