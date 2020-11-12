@@ -63,13 +63,15 @@ Démarrage de l’application:
 ### Design
 ![Connexion](https://github.com/PastoriLucas/projetIntegrationGrp6/blob/master/Design/login_2.png)
 
-### Critères d'acceptance
+### Critères d'acceptation
 ÉTANT DONNÉ que je suis sur la page de connexion, QUAND je clique sur le bouton “connexion” et que les formulaires 'e-mail' et 'mot de passe' ne sont pas vides ALORS
-1. L'application récupère la liste des utilisateurs dans la base de données (POST /userConnection/)
+1. L'application envoie les valeurs que l'utilisateur à donné dans le formulaire (POST /userConnection/)
 2. L'application vérifie la cohérence entre les données envoyées par le formulaire et les données récupérées dans la base de données.
-3. Comparaison des mots de passes enregistrés en db et le mot de passe envoyé dans le formulaire
+3. Comparaison des mots de passes enregistrés et hachés en base de données et le mot de passe envoyé dans le formulaire
 4. Traitement des données
-* SI les données correspondent, l'application récupère toutes les données liées à l'utilisateur (GET /userDoors/:userId (userId a déjà été récupéré))
+* SI les données correspondent, l'application récupère toutes les données liées à l'utilisateur :
+     * Les 3 portes les plus souvent utilisées par l'utilisateur (GET /userDoors/:userId (userId a déjà été récupéré))
+     * L'identifiant de l'utilisateur
 * Les données récupérées sont stockées par l'application tant que la session utilisateur est ouverte.
 5. SI les données ne correspondent pas, l'application affiche un message sous le formulaire : 'E-mail ou mot de passe incorrect'.
 
