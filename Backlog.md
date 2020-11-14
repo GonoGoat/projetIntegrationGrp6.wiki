@@ -216,12 +216,13 @@ Une page “Mon compte” y serait dédiée. Elle reprendrait toutes les donnée
 
 ## US n°12 : Déconnexion
 ### Description
-En tant qu’utilisateur, je veux pouvoir consulter et modifier mes données personnelles.
+En tant qu’utilisateur, je veux pouvoir me déconnecter de l'application afin de laisser la possibilité à d'autres utilisateur de se connecter sur mon appareil.
 
 ### Critères d'acceptance 
 
 L'US 2 : Connexion doit être terminée avant de commencer celle-ci.
-- Etant donné que le menu de navigation est ouvert, quand j'appuie sur le bouton "déconnexion", alors je suis redirigé vers la page de connexion
+
+- Etant donné que le menu de navigation est ouvert et que je suis connecté, quand j'appuie sur le bouton "déconnexion", alors je suis redirigé vers la page de connexion
 
 
 ### Design
