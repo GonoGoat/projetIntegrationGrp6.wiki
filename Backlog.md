@@ -245,8 +245,15 @@ En tant qu’utilisateur, je veux pouvoir me déconnecter de l'application afin 
 
 L'US 2 : Connexion doit être terminée avant de commencer celle-ci.
 
-- Etant donné que le menu de navigation est ouvert et que je suis connecté, quand j'appuie sur le bouton "déconnexion", alors je suis redirigé vers la page de connexion
+- Etant donné que le menu de navigation est ouvert et que je suis connecté, quand j'appuie sur le bouton "déconnexion", alors je suis redirigé vers la page de connexion.
 
+## US n°14 : Création d'une porte
+En tant qu'administrateur, je veux pouvoir créer une nouvelle porte afin que celle-ci puisse par après être accessible aux utilisateurs.
+
+* Tout d'abord, je dois être authentifié avec un compte administrateur pour atteindre la fonctionnalité.
+* Si cela est bien le cas, un bouton avec une case à cocher sont présentées. La case à cocher permettra éventuellement à l'administrateur de choisir l'id qu'aura la porte. Si cela n'est pas coché, l'id sera choisi dynamiquement.
+* Un bouton permet d'enclencher la procédure de création après une dernière confirmation via un pop-up.
+* Si tout se passe correctement, l'id et le mot de passe de la nouvelle porte sont affichés à l'administrateur.
 
 ### Design
 ![Données personnelles](https://github.com/PastoriLucas/projetIntegrationGrp6/blob/master/Design/page_profil.png)
