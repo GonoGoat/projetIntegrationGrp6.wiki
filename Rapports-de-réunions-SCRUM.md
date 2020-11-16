@@ -2,7 +2,7 @@
 ## [Sprint 1 (17/09 → 30/09)](https://github.com/PastoriLucas/projetIntegrationGrp6/wiki/Rapports-de-r%C3%A9unions-SCRUM#sprint-1-1709--0110-1)
 ## [Sprint 2 (01/10 → 14/10)](https://github.com/PastoriLucas/projetIntegrationGrp6/wiki/Rapports-de-r%C3%A9unions-SCRUM#sprint-2-0110--1510-1)
 ## [Sprint 3 (15/10 → 28/10)](https://github.com/PastoriLucas/projetIntegrationGrp6/wiki/Rapports-de-r%C3%A9unions-SCRUM#sprint-3-1510--2910-1)
-## [Sprint 4 (29/10 → 11/11)](https://github.com/PastoriLucas/projetIntegrationGrp6/wiki/Rapports-de-r%C3%A9unions-SCRUM#sprint-4-2910--1111-1)
+## [Sprint 4 (29/10 → 18/11)](https://github.com/PastoriLucas/projetIntegrationGrp6/wiki/Rapports-de-r%C3%A9unions-SCRUM#sprint-4-2910--1811-1)
 
 ***
 
@@ -251,7 +251,7 @@ Le seul problème qui a persisté concerne de nombreux conflits avec les "node_m
 * Incohérence entre expo et npm.
 * Manque d'intéraction de groupe (chacun était concentré sur sa user story).
 
-# Sprint 4 (29/10 → 11/11)
+# Sprint 4 (29/10 → 18/11)
 ## Product Backlog
 **Date :** 29/10/2020
 * Tout le monde excepté Nathan continuera d'avancer sur ses formations respectives.
@@ -302,7 +302,8 @@ Le seul problème qui a persisté concerne de nombreux conflits avec les "node_m
 * Gauthier a effectué les formulaires de l'US n°4 ainsi que l'accès à la fonctionnalité via le menu de navigation
 * Tom a terminé de développer les fonctionnalités de l'US n°5 ainsi que le style de celle-ci.
 * Matthieu a fini les US 10 et 6 à l'exception des tests de celles-ci.
-* Arnaud et Damien n'ont rien terminé.
+* Damien a avancé sur la US 7.5.
+* Arnaud n'a rien fait.
 
 ### Travail restant
 * Lucas doit finir la dernière maquette, installer HTTPS sur le serveur Node.js ainsi que développer le style et le testing de l'US n°1
@@ -316,3 +317,23 @@ Le seul problème qui a persisté concerne de nombreux conflits avec les "node_m
 * Les tests unitaires en React Native sont très difficiles à faire, car il fallait définir quels framework utiliser et également comprendre comment les utiliser.
 * Nous avons rencontré quelques problèmes liés à notre Arduino qui n'avait pas tout le matériel requis pour bien fonctionner.
 * Un effort assez conséquent a dû être effectué pour bien comprendre comment styliser les composants.
+
+## "Weekly Scrum"
+**Date :** 12/11/2020
+### Travail effectué
+* Lucas a avancé sur le déploiement d'HTTPS. Il a également terminé la dernière maquette demandée (l'ajout de porte) ainsi que le style de l'US 1.
+* Nathan a avancé sur les tests unitaires de sa US, la US n°2.
+* Gauthier a terminé tout l'aspect fonctionnel de l'US 4. Il a avancé sur le seule élément restant à sa US : le testing.
+* Tom a avancé sur le testing de la US 5.
+* Matthieu a terminé les TT 9.1 et 9.2 de l'US 9 Suppression de porte.
+* Arnaud a terminé les TT 8.1 et 8.3 de l'US 8 Nom et tag des portes
+* Damien a terminé la TT 7.5, à savoir la gestion du module wifi avec le microcontroleur.
+
+### Travail restant
+* Lucas terminera le testing de la US 1, débutera la réalisation de la US 3 Réinitialisation de mot de passe. Il avancera éventuellement sur le déploiement d'HTTPS.
+* Nathan terminera le testing de la US 2 et débutera la réalisation de la US 12 Déconnexion.
+* Gauthier terminera le testing de la US 4 et débutera la réalisation de la US 14 Création d'une porte.
+* Tom terminera le testing de la US 5 et débutera la réalisation de la US 13 Porte favorite.
+* Matthieu terminera le testing des US 10 et 6 et terminera la US 9.
+* Arnaud terminera la US 8 Nom et Tag des portes.
+* Damien avancera sur la TT 7.6 Liaison entre le module Wifi et l'application.
