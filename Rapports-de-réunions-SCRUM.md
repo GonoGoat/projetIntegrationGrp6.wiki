@@ -337,3 +337,6 @@ Le seul problème qui a persisté concerne de nombreux conflits avec les "node_m
 * Matthieu terminera le testing des US 10 et 6 et terminera la US 9.
 * Arnaud terminera la US 8 Nom et Tag des portes.
 * Damien avancera sur la TT 7.6 Liaison entre le module Wifi et l'application.
+
+### Bloquage
+Le développement des tests unitaires en front-end nous freine vraiment dans l'avancement de notre projet : Savoir quoi tester exactement et surtout comment l'accomplir.
