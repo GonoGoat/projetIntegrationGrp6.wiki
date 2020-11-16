@@ -3,6 +3,25 @@
 
 Les différents User Stories ci-dessous vont expliquer les différents fonctionnalités possibles par et via cette porte.
 
+# Ordre d'importance
+Les User Stories ci-dessous ont été numérotées dans l'ordre auquel les fonctionnalités nous sont venues. L'ordre d'importance, et donc de réalisation ces fonctionnalités est le suivant :
+* US 1 : Inscription (Lucas)
+* US 2 : Connexion (Nathan)
+* US 5 : Liste des portes (Tom)
+* US 6 : Détails d'une porte
+* US 7 : Ouverture et fermeture des portes (Damien)
+* US 4 : Ajout d'une porte (Gauthier)
+* US 10 : Historique porte (Matthieu)
+* US 8 : Nom et tag des portes (Arnaud)
+* US 9 : Suppression porte
+* US 3 : Réinitialisation mot de passe
+* US 12 : Déconnexion (à venir)
+* US 13 : Porte favorite (à venir)
+* US 14 : Création d'une porte (à venir)
+* US 11 : Informations personnelles
+
+*Remarque :* Certaines US sont apparues plus tard dans le projet. Il se peut donc que certaines US avec une plus grosse importance apparaissent plus bas dans la liste d'importance.
+
 # User Stories
 ## US n°1 : Inscription (Lucas)
 ### Description
@@ -90,24 +109,28 @@ En tant qu’utilisateur, je veux pouvoir réinitialiser mon mot de passe en cas
 ### Description
 En tant qu’utilisateur, je souhaite pouvoir ajouter une porte via un id et un mot de passe.
 	
-* Lorsque l’utilisateur veut ajouter une porte, il doit d’abord l’ajouter grâce à l’id et au mot de passe propre à la porte et ensuite, il cliquera sur “Suivant”.
-* Si le mot de passe correspond bien à l’id, l’utilisateur est amené vers une page qui lui permettra de définir le tag et la description de la porte.
+* Lorsque l’utilisateur veut ajouter une porte, il doit d’abord l’ajouter grâce à l’id et au mot de passe propre à la porte et ensuite, il cliquera sur un bouton pour soumettre son formulaire.
+* Si le mot de passe correspond bien à l’id, l’utilisateur est amené vers une page qui lui permettra de définir le tag et le nom de la porte.
 * Le tag est un moyen de regrouper plusieurs portes ensemble spécial à l’utilisateur. (Exemple: “Maison Papa”).
-* La description est un moyen d’identifier spécifiquement une porte en fonction du tag. (Exemple : “Porte de la chambre”).
+* Le nom est un moyen d’identifier spécifiquement une porte en fonction du tag. (Exemple : “Porte de la chambre”).
 * Ensuite, l’utilisateur devra valider son formulaire.
+
+### Design
+[Formulaire de vérification pour l'ajout d'une porte](https://github.com/GonoGoat/projetIntegrationGrp6/blob/master/Design/ajout%20porte%20(1).png)
+[Formulaire de création d'accès à la porte](https://github.com/GonoGoat/projetIntegrationGrp6/blob/master/Design/ajout%20porte%20(2).png
 
 ### Critères d'acceptation
 ÉTANT DONNÉ que je suis dans le menu de navigation, QUAND j'appuie sur le bouton "Ajouter une porte" ALORS j'arrive sur la page adéquate à savoir un formulaire de détection de la porte contenant un champs "ID" et un champ "Mot de passe".
 
-ÉTANT DONNÉ que je suis sur la page de détection de porte, QUAND j'entre des données dans le formulaire de détection et valide mon formulaire ALORS une requête est effectuée sur notre API (*GET 82.165.248.136:8081/door/detect*). Cette requête nous dira si les informations rentrées correspondent bien à celle d'une porte existante en base de donnée.
+ÉTANT DONNÉ que je suis sur la page de détection de porte, QUAND j'entre des données dans le formulaire de détection et valide mon formulaire ALORS une requête est effectuée sur notre API (*GET 82.165.248.136:8081/door/check*). Cette requête nous dira si les informations rentrées correspondent bien à celle d'une porte existante en base de donnée.
 * Si la requête n'aboutit pas (pas d'envoi ou délai de réponse dépassé), un message d'erreur est donné au client en fonction de l'erreur produite.
 * Si la requête aboutit et qu'aucune porte ne coïncide, un message d'erreur informera l'utilisateur que ces informations sont incorrectes.
 
-ÉTANT DONNÉ que je suis sur la page de détection de porte, QUAND j'envoie des données valides dans le formulaire de détection ALORS je suis redirigé vers le formulaire d'encodage qui me permettra de personnaliser la porte nouvellement ajoutée. Les champs sont les suivants : "Nom", "Tag" et "Description".
+ÉTANT DONNÉ que je suis sur la page de détection de porte, QUAND j'envoie des données valides dans le formulaire de détection ALORS je suis redirigé vers le formulaire d'encodage qui me permettra de personnaliser la porte nouvellement ajoutée. Les champs sont les suivants : "Nom", "Tag" .
 
-ÉTANT DONNÉ que je suis sur le formulaire d'encodage de la nouvelle porte, QUAND j'insère des données valides dans le formulaire et que je l'envoie ALORS une requête est effectuée sur notre API (*POST 82.165.248.136:8081/door/add*). Cette requête ajoutera une entrée dans la table "access" de notre base de données, avec toutes les données fournies par l'utilisateur lors du dernier formulaire ainsi que l'ID de l'utilisateur ayant fait la requête.
+ÉTANT DONNÉ que je suis sur le formulaire d'encodage de la nouvelle porte, QUAND j'insère des données valides dans le formulaire et que je l'envoie ALORS une requête est effectuée sur notre API (*POST 82.165.248.136:8081/newaccess*). Cette requête ajoutera une entrée dans la table "access" de notre base de données, avec toutes les données fournies par l'utilisateur lors du dernier formulaire ainsi que l'ID de l'utilisateur ayant fait la requête.
 * Si la requête n'aboutit pas (pas d'envoi ou délai de réponse dépassé) ou qu'elle aboutit mais que les données sont invalides, un message d'erreur est donné au client en fonction de l'erreur produite.
-* Si la requête aboutit, l'entrée est bien ajoutée et l'utilisateur reçoit un message de succès avec une redirection vers la porte nouvellement créée. 
+* Si la requête aboutit, l'entrée est bien ajoutée et l'utilisateur reçoit un message de succès et est redirigé vers la page initiale d'ajout de porte. 
 
 ## US n°5 : Liste des portes (Tom)
 ### Description
