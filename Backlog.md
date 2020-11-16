@@ -117,7 +117,7 @@ En tant qu’utilisateur, je souhaite pouvoir ajouter une porte via un id et un 
 
 ### Design
 [Formulaire de vérification pour l'ajout d'une porte](https://github.com/GonoGoat/projetIntegrationGrp6/blob/master/Design/ajout%20porte%20(1).png)
-[Formulaire de création d'accès à la porte](https://github.com/GonoGoat/projetIntegrationGrp6/blob/master/Design/ajout%20porte%20(2).png
+[Formulaire de création d'accès à la porte](https://github.com/GonoGoat/projetIntegrationGrp6/blob/master/Design/ajout%20porte%20(2).png)
 
 ### Critères d'acceptation
 ÉTANT DONNÉ que je suis dans le menu de navigation, QUAND j'appuie sur le bouton "Ajouter une porte" ALORS j'arrive sur la page adéquate à savoir un formulaire de détection de la porte contenant un champs "ID" et un champ "Mot de passe".
