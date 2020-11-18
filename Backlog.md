@@ -247,6 +247,12 @@ L'US 2 : Connexion doit être terminée avant de commencer celle-ci.
 
 - Etant donné que le menu de navigation est ouvert et que je suis connecté, quand j'appuie sur le bouton "déconnexion", alors je suis redirigé vers la page de connexion.
 
+## US n°13 : Liste des portes favorites
+En tant qu'utilisateur, je souhaite avoir un accès plus direct aux portes que j'ai l'habitude d'ouvrir. 
+* Un composant porte favorite serra affiché par défaut. 
+* Ce composant reprendra les 3 portes les plus ouvertes/fermées par l'utilisateur. 
+* L'utilisateur pourra ensuite ouvrir et fermer ces portes à sa guise.
+
 ## US n°14 : Création d'une porte
 En tant qu'administrateur, je veux pouvoir créer une nouvelle porte afin que celle-ci puisse par après être accessible aux utilisateurs.
 
