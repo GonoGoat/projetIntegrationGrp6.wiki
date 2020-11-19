@@ -83,16 +83,18 @@ Démarrage de l’application:
 ![Connexion](https://github.com/PastoriLucas/projetIntegrationGrp6/blob/master/Design/login_2.png)
 
 ### Critères d'acceptation
-ÉTANT DONNÉ que je suis sur la page de connexion, QUAND je clique sur le bouton “connexion” et que les formulaires 'e-mail' et 'mot de passe' ne sont pas vides ALORS
+ÉTANT DONNÉ que je suis sur la page de connexion, QUAND je clique sur le bouton “connexion” et que les formulaires 'e-mail' et 'mot de passe' sont remplis ALORS
 1. L'application envoie les valeurs que l'utilisateur à donné dans le formulaire (POST /userConnection/)
-2. L'application vérifie la cohérence entre les données envoyées par le formulaire et les données récupérées dans la base de données.
-3. Comparaison des mots de passes enregistrés et hachés en base de données et le mot de passe envoyé dans le formulaire
+2. L'application vérifie la cohérence entre les données envoyées depuis le formulaire et les données enregistrées dans la base de données.
+3. L'application compare les mots de passes enregistrés et hachés en base de données et le mot de passe envoyé dans le formulaire
 4. Traitement des données
 * SI les données correspondent, l'application récupère toutes les données liées à l'utilisateur :
      * Les 3 portes les plus souvent utilisées par l'utilisateur (GET /userDoors/:userId (userId a déjà été récupéré))
      * L'identifiant de l'utilisateur
 * Les données récupérées sont stockées par l'application tant que la session utilisateur est ouverte.
 5. SI les données ne correspondent pas, l'application affiche un message sous le formulaire : 'E-mail ou mot de passe incorrect'.
+
+ÉTANT DONNÉ que je suis sur la page de connexion, QUAND je clique sur le bouton “connexion” et que les formulaires 'e-mail' et 'mot de passe' sont vides ALORS l'application indique un message d'erreur: 'Veuillez renseigner une valeur dans chaque champ'.
 
 ÉTANT DONNÉ que je suis sur la page de connexion, QUAND je clique sur le bouton “mot de passe oublié” ALORS j’arrive sur la page de récupération de mot de passe.
 
