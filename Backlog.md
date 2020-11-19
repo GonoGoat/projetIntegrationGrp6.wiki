@@ -189,8 +189,10 @@ En tant qu’utilisateur, je veux pouvoir ouvrir ou fermer une porte choisie à 
 ## US n°8 : Nom et tag des portes (Arnaud)
 ### Description
 En tant qu’utilisateur, je veux pouvoir attribuer un nom propre ainsi qu’un tag à chaque porte enregistrée au sein de mon compte afin de la reconnaître.
+
 - Sur la vue contenant les informations de la porte l’utilisateur aura accès à un bouton “paramètre”.
-- Ce bouton dirigera l’utilisateur vers une vue lui permettant de modifier le tag, le nom de la porte.
+- Ce bouton dirigera l’utilisateur vers une vue lui permettant de modifier le tag, le nom ou la photo de la porte.
+
 ### API utilisé : 
 Get - /door/:id : permet de récupérer les données de la porte
 
@@ -198,9 +200,10 @@ Patch - /door/:id : permet de modifer les données de la porte
 ### Prérequis : 
 - US n°6 : Détails d'une porte (point de départ pour accéder à la modification du nom & tag)
 
-### Critères d'acceptance
-- ÉTANT DONNÉ que je suis sur la page d'une porte, QUAND je clique sur le bouton “paramètres” ALORS j’arrive sur la page des paramètres ou je peux visualiser les champs nom et tag récupérer via notre API.
-- ÉTANT DONNÉ que je suis sur la page paramètre d'une porte et que j'ai modifier le nom, le tag de la porte QUAND je clique sur le bouton “sauvegarder” et que les données ont été envoyées sur la DB ALORS je reviens sur la vue de la porte en question et reçoit un message de confirmation.
+### Critères d'acceptation
+- ÉTANT DONNÉ que je suis sur la page détails d'une porte, QUAND je clique sur le bouton “édition” ALORS j’arrive sur la page de modification.
+
+- ÉTANT DONNÉ que je suis sur la page de modification d'une porte et que j'ai modifié le nom et/ou le tag de la porte QUAND je clique sur le bouton “sauvegarder” et que les données ont été envoyées sur la DB ALORS je reviens sur la vue de la porte en question.
 
 ### Design
 <img src="https://github.com/GonoGoat/projetIntegrationGrp6/blob/master/Design/d%C3%A9tails%20porte%20%C3%A9dition.png" alt="détails porte édition" width="300px"/> 
