@@ -190,12 +190,12 @@ En tant qu’utilisateur, je veux pouvoir ouvrir ou fermer une porte choisie à 
 ### Description
 En tant qu’utilisateur, je veux pouvoir modifier le nom ainsi que le tag de chaque porte enregistrée au sein de mon compte afin de la reconnaître.
 
-- Sur la vue contenant les informations de la porte l’utilisateur aura accès à un bouton “paramètre”.
-- Ce bouton dirigera l’utilisateur vers une vue lui permettant de modifier le tag, le nom ou la photo de la porte.
+- Sur la vue contenant les informations de la porte l’utilisateur aura accès à un bouton “édition”.
+- Ce bouton dirigera l’utilisateur vers une vue lui permettant de modifier le tag, le nom.
 
 ### API utilisé : 
 
-Patch - /access/update : permet de modifer les données de la porte
+Patch - /access/update : permet de modifier les données de la porte
 
 ### Prérequis : 
 - US n°6 : Détails d'une porte (point de départ pour accéder à la modification du nom & tag)
@@ -203,7 +203,12 @@ Patch - /access/update : permet de modifer les données de la porte
 ### Critères d'acceptation
 - ÉTANT DONNÉ que je suis sur la page détails d'une porte, QUAND je clique sur le bouton “édition” ALORS j’arrive sur la page de modification.
 
-- ÉTANT DONNÉ que je suis sur la page de modification d'une porte et que j'ai modifié le nom et/ou le tag de la porte QUAND je clique sur le bouton “sauvegarder” et que les données ont été envoyées sur la DB ALORS je reviens sur la vue de la porte en question.
+- ÉTANT DONNÉ que je suis sur la page de modification d'une porte et que je clique sur le bouton "sauvegarder" et que le champ nom et/ou tag est vide alors je reçois une notification d'erreur et je reste sur la vue de modification.
+
+- ÉTANT DONNÉ que je suis sur la page de modification d'une porte et que je clique sur le bouton "annuler" alors je reviens sur la vue de la porte en question.
+
+- ÉTANT DONNÉ que je suis sur la page de modification d'une porte et que j'ai modifié le nom et/ou le tag de la porte QUAND je clique sur le bouton “sauvegarder” et que les données ont été envoyées et sauvegardé sur la DB ALORS je reçois une notification de confirmation et ensuite je reviens sur la vue de la porte en question.
+
 
 ### Design
 <img src="https://github.com/GonoGoat/projetIntegrationGrp6/blob/master/Design/d%C3%A9tails%20porte%20%C3%A9dition.png" alt="détails porte édition" width="300px"/> 
