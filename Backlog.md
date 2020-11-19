@@ -194,9 +194,9 @@ En tant qu’utilisateur, je veux pouvoir attribuer un nom propre ainsi qu’un 
 - Ce bouton dirigera l’utilisateur vers une vue lui permettant de modifier le tag, le nom ou la photo de la porte.
 
 ### API utilisé : 
-Get - /door/:id : permet de récupérer les données de la porte
 
-Patch - /door/:id : permet de modifer les données de la porte
+Patch - /access/update : permet de modifer les données de la porte
+
 ### Prérequis : 
 - US n°6 : Détails d'une porte (point de départ pour accéder à la modification du nom & tag)
 
