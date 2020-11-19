@@ -188,7 +188,7 @@ En tant qu’utilisateur, je veux pouvoir ouvrir ou fermer une porte choisie à 
 
 ## US n°8 : Nom et tag des portes (Arnaud)
 ### Description
-En tant qu’utilisateur, je veux pouvoir attribuer un nom propre ainsi qu’un tag à chaque porte enregistrée au sein de mon compte afin de la reconnaître.
+En tant qu’utilisateur, je veux pouvoir modifier le nom ainsi que le tag de chaque porte enregistrée au sein de mon compte afin de la reconnaître.
 
 - Sur la vue contenant les informations de la porte l’utilisateur aura accès à un bouton “paramètre”.
 - Ce bouton dirigera l’utilisateur vers une vue lui permettant de modifier le tag, le nom ou la photo de la porte.
