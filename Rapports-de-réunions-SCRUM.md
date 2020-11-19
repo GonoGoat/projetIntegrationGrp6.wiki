@@ -340,3 +340,33 @@ Le seul problème qui a persisté concerne de nombreux conflits avec les "node_m
 
 ### Bloquage
 Le développement des tests unitaires en front-end nous freine vraiment dans l'avancement de notre projet : Savoir quoi tester exactement et surtout comment l'accomplir.
+## Sprint retrospective/Review
+**Date :** 19/11/2020
+
+**Rédacteur :** Damien Delestienne
+### Travail
+* Lucas: A travaillé sur la réinitialisation de mot de passes (fait: 3.1, 3.2, 3.3,3.5 commencé: 3.6), a commencé la réalisation des tests de la US 1 et a continué sa formation react native
+* Nathan: A fini la US 2 sauf les tests, a travaillé sur la US 12 et aussi sur le style des ces différentes US.
+* Arnaud: A réalisé les TT 8.1 à 8.4 et a commencé les tests unitaires.
+* Gauthier: A fini la US 4 (réalisé les TT 4.1 à 4.6), a continué sur sa formation react native, a travaillé sur la gestion de trello et de github
+* Matthieu: A fini la US 6 (réalisé: 6.2, 6.5, 6.6), a travaillé sur la US 9 (9.1 à 9.4) et a travaillé sur la US 10(10.1 à 10.6)
+* Damien: A fini la US 7 sauf les tests
+### Temps investis
+* Gauthier: 47h
+* Tom: 16h
+* Arnaud: 19h
+* Damien: 15h
+* Nathan: 13h
+* Lucas: 19h
+* Matthieu: 20h
+### Temps des réunions
+* Sprint planning : 1h15
+* Weekly scrum: 2h
+* Prépa démo: 1h
+### Points positif
+* Le projet commence à prendre formes
+* Les fonctionnalités avancent bien et on commence à avoir du concret
+* De plus en  plus rapide pour mettre en place des fonctionnalités
+### Points négatifs
+* Prise en main difficile des test(but/fonctionnement)
+* Personne à vérifié la date de fin de sprint et donc nous pensions que c'était la semaine passée(12.11)
