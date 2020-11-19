@@ -73,7 +73,7 @@ ETANT DONNÉ que je suis sur la page du formulaire d'inscription, QUAND je cliqu
 ### Description
 En tant qu’utilisateur, je veux pouvoir me connecter à mon compte pour accéder aux fonctionnalités de l’application.
 
-Démarrage de l’application: 
+Lors du démarrage de l’application, la page de connexion s'affiche. Celle-ci est composée de : 
 * Un formulaire de connexion avec adresse mail et mot de passe
 * Un bouton de connexion. 
 * Un bouton d’inscription pour un nouvel utilisateur
@@ -91,14 +91,15 @@ Démarrage de l’application:
 * SI les données correspondent, l'application récupère toutes les données liées à l'utilisateur :
      * Les 3 portes les plus souvent utilisées par l'utilisateur (GET /userDoors/:userId (userId a déjà été récupéré))
      * L'identifiant de l'utilisateur
-* Les données récupérées sont stockées par l'application tant que la session utilisateur est ouverte.
-5. SI les données ne correspondent pas, l'application affiche un message sous le formulaire : 'E-mail ou mot de passe incorrect'.
+
+   Les données récupérées sont stockées par l'application tant que la session utilisateur est ouverte.
+* SI les données ne correspondent pas, l'application affiche un message sous le formulaire : 'E-mail ou mot de passe incorrect'.
 
 ÉTANT DONNÉ que je suis sur la page de connexion, QUAND je clique sur le bouton “connexion” et que les formulaires 'e-mail' et 'mot de passe' sont vides ALORS l'application indique un message d'erreur: 'Veuillez renseigner une valeur dans chaque champ'.
 
-ÉTANT DONNÉ que je suis sur la page de connexion, QUAND je clique sur le bouton “mot de passe oublié” ALORS j’arrive sur la page de récupération de mot de passe.
+ÉTANT DONNÉ que je suis sur la page de connexion, QUAND je clique sur le bouton “mot de passe oublié” ALORS j’arrive sur la page de récupération de mot de passe. (US n°3)
 
-ÉTANT DONNÉ que je suis sur la page de connexion, QUAND je clique sur le bouton “Pas encore de compte ?” ALORS j’arrive sur la page d'inscription.
+ÉTANT DONNÉ que je suis sur la page de connexion, QUAND je clique sur le bouton “Pas encore de compte ?” ALORS j’arrive sur la page d'inscription. (US n°1)
 
 ## US n°3 : Réinitialisation de mot de passe
 ### Description
