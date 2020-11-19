@@ -141,7 +141,7 @@ En tant qu’utilisateur, je veux pouvoir avoir accès à la liste des portes po
 * Dans le menu de navigation, l’utilisateur aura un onglet “Mes portes” .
 * Tout d’abord, l’utilisateur aura accès à une des boutons reprenant tous ses tags enregistrés.
 * Une fois que l’utilisateur a choisi son tag, une liste de toutes ses portes apparaît à l’écran les unes en dessous des autres.
-* La liste des portes s’affichent par leur nom et lors d’un clic sur celle-ci, on accède aux détails de cette porte.
+* La liste des portes s’affichent par leur nom et lors d’un clic sur celle-ci, on accède aux détails de cette porte.(cfr US6)
 
 ### Design
 ![Liste porte](https://github.com/GonoGoat/projetIntegrationGrp6/blob/master/Design/selection%20de%20portes%20(tag).png)
@@ -153,10 +153,10 @@ Get- /doorTag: me permettant de récupérer toutes les portes reliées au tag de
 ### Critères d'acceptation
 ÉTANT DONNÉ que je clique sur le bouton "Mes portes", QUAND je souhaite voir l'ensemble de mes portes ALORS je suis redirigé vers cette page.
 
-ÉTANT DONNÉ que je sélectionne un tag dans une liste déroulante, QUAND je souhaite voir les portes qui lui sont attribuées ALORS la liste de ces portes s'affichent.
+ÉTANT DONNÉ que je sélectionne un tag parmi ceux disponible, QUAND je souhaite voir les portes qui lui sont attribuées ALORS la liste de ces portes s'affichent.
 * Si la requête n'aboutit pas (pas d'envoi ou délai de réponse dépassé), un message d'erreur est donné au client en fonction de l'erreur produite.
 
-ÉTANT DONNÉ que je souhaite voir les détails d'une porte, QUAND je clique sur celle-ci, ALORS je serais redirigé vers une page comprenant les détails de cette porte.
+ÉTANT DONNÉ que je souhaite voir les détails d'une porte, QUAND je clique sur celle-ci, ALORS je serais redirigé vers une page comprenant les détails de cette porte.(cfr US6)
 
 ## US n°6 : Détails d'une porte
 ### Description
