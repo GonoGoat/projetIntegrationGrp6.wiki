@@ -363,7 +363,7 @@ Le développement des tests unitaires en front-end nous freine vraiment dans l'a
 * Sprint planning : 1h15
 * Weekly scrum: 2h
 * Prépa démo: 1h
-### Points positif
+### Points positifs
 * Le projet commence à prendre formes
 * Les fonctionnalités avancent bien et on commence à avoir du concret
 * De plus en  plus rapide pour mettre en place des fonctionnalités
