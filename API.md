@@ -1,7 +1,7 @@
 # Documentation de l'API
 
 ## Requêtes 
-### **GET** - /user/:id
+### **GET** - /user/
 
 Permet de récupérer toutes les informations liées à un utilisateur.
 
@@ -14,7 +14,7 @@ Permet de récupérer tous les noms et prénoms des utilisateurs.
 
 Pas de paramètres.
 
-### **GET** - /userConnection
+### **GET** - /userConnection/
 
 Permet de vérifier l'existence de l'utilisateur qui souhaite se connecter.
 
@@ -22,83 +22,143 @@ Paramètres :
 - Adresse mail
 - Mot de passe
 
-### **POST** - /newUsers
-Permet d'ajouter un utilisateur à la base de données grâce aux données passées dans le formulaire d'inscription.
+### **POST** - /newUsers/
 
-### GET - /access/:door
+Permet d'ajouter un utilisateur à la base de données.
+
+Paramètres :
+- Prénom
+- Nom
+- Téléphone
+- Sexe
+- Mail
+- Mot de passe
+
+### **GET** - /userMail/
+
+Permet de connaitre l'existence ou non de l'adresse mail
+
+Paramètre : 
+- Adresse mail
+
+### **PATCH** - /access/update/
+
+Permet de modifier les données d'un access.
+
+Paramètres : 
+- Identifiant de la porte
+- Tag
+- Nickname
+
+### **POST** - /access/delete
+
+Permet de supprimer un access
+
+Paramètres : 
+- Identifiant de la porte
+- Identifiant de l'utilisateur
+
+### **GET** - /listTag
+
+Permet de récupérer l'ensemble des tags uniques (distincts)  
+
+Pas de paramètres.
+
+### **GET** - /doors
+
+Permet de récupérer l'ensemble des portes
+
+Pas de paramètres.
+
+### **GET** - /door/
+
+Permet de récupérer les informations liées à une certaine porte.
+
 Paramètre : 
 - Identifiant de la porte
 
-Permet de récupérer l'ensemble des accès de la porte dont l'identifiant est spécifié en paramètres
+### **POST** - /door/check/ (Gauthier)
 
-### GET - /listTag (seulement chez Lucas et Tom pour l'instant)
+Permet de savoir si : 
+- Une certaine porte existe bien avec le mot de passe fourni
+OU
+- Le mot de passe est mauvais 
+OU
+- Il n'existe pas de porte avec cet id
 
-Permet de récupérer la liste des tag sans double.
-
-### GET - /door/:id
-Paramètre : 
+Paramètres :
 - Identifiant de la porte
+- Mot de passe
 
-Permet de récupérer les informations liées à la porte dont l'identifiant est spécifié en paramètres
+### **PUT** - /doorStatus/
 
-### *POST - /door/check (Gauthier)*
-Body :
-- Identifiant de porte
-- Mot de passe lié à la porte
+Permet de mettre à jour le statut d'une porte
 
-Permet de savoir si la porte avec l'id donné existe bien avec le mot de passe fourni, ou si le mot de passe est mauvais, ou s'il n'existe pas de porte avec cet id.
+Paramètres : 
+- Identifiant de la porte
+- Nouveau statut
 
-### GET - /doors
+### **GET** - /doorTag/
 
-Permet de récupérer les informations liées à l'ensemble des portes
+Permet de récupérer l'ensemble des access liés à un certain tag.
 
-
-### GET - /doorTag/:tag
 Paramètre :
 - Nom du tag
 
-Permet de récupérer l'ensemble des accès liés à un certain tag dont le nom est spécifié en paramètres
+### **GET** - /doorTagUser/
 
-### GET - /doorTagUser/:tag/:users
+Permet de récupérer l'ensemble des portes faisant partie d'un certain tag, et dont le tag appartient à un certain utilisateur.
+
 Paramètres :
 - Nom du tag
 - Identifiant de l'utilisateur
 
-Permet de récupérer l'ensemble des portes faisant partie du tag spécifié en paramètres, et dont le tag appartient à l'utilisateur spécifié en paramètres.
+### **GET** - /userTag/
 
-### GET - /userTag/:userId
+Permet de récupérer l'ensemble des tag dont un certain utilisateur est propriétaire.
+
 Paramètre :
 - Identifiant de l'utilisateur
 
-Permet de récupérer l'ensemble des tag dont l'utilisateur spécifié en paramètres est propriétaire
+### **GET** - /doorHistory/
 
-### GET - /doorHistory/door/:doorId
+Permet de récupérer l'historique d'une certaine porte.
+
 Paramètres :
 - Identifiant de la porte
 
-Permet de récupérer l'historique de la porte dont l'identifiant est spécifié en paramètres
+### **GET** - /doorHistory/user/
 
-### GET - /doorHistory/user/:userId
-Paramètres :
+Permet de récupérer les 3 portes les plus utilisées par un certain utilisateur.
+
+Paramètre :
 - Identifiant de l'utilisateur
 
-Permet de récupérer les 3 portes les plus utilisées par l'utilisateur qui se connecte.
 
+### **POST** - /newaccess/
 
-### POST - /newaccess
+Permet d'ajouter un nouvel accès d'un certain utilisateur à une certaine porte.
 
-Permet d'ajouter dans la base de données un nouvel accès d'un utilisateur à une porte
+Paramètres : 
+- Identifiant de la porte
+- Identifiant de l'utilisateur
+- Tag
+- Nickname
 
-### POST - /newdoor
+### **POST** - /newdoor/
 
 Permet d'ajouter une porte à la base de données
 
-### POST - /newhistory
-Permet d'ajouter un historique contenant l'utilisateur, la porte, la date et l'action liés au changement d'état d'une porte
+Paramètres : 
+- Mot de passe
+- Statut
 
-### POST - /changeDoorStatus/:doorId (uniquement chez Matthieu pour l'instant)
-Paramètres :
+### **POST** - /newhistory/
+
+Permet d'enregistrer tout changement d'état de la porte ainsi que toutes les informations liées.
+
+Paramètres : 
 - Identifiant de la porte
-
-Permet de modifier l'état de la porte
-
+- Identifiant de l'utilisateur
+- Date
+- Action effectuée
