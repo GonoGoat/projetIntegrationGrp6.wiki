@@ -1,19 +1,28 @@
 # Documentation de l'API
 
 ## Requêtes 
-### GET - /user/:id
+### **GET** - /user/:id
+
+Permet de récupérer toutes les informations liées à un utilisateur.
+
 Paramètre : 
 - Identifiant de l'utilisateur
 
-Permet de récupérer toutes les données liées à l'utilisateur dont l'identifiant est spécifié en paramètre
+### **GET** - /users/name
 
-### GET - /userConnection
+Permet de récupérer tous les noms et prénoms des utilisateurs.
+
+Pas de paramètres.
+
+### **GET** - /userConnection
+
+Permet de vérifier l'existence de l'utilisateur qui souhaite se connecter.
+
 Paramètres :
 - Adresse mail
 - Mot de passe
-Permet de vérifier l'existence de l'utilisateur qui souhaite se connecter.
 
-### POST - /newUsers
+### **POST** - /newUsers
 Permet d'ajouter un utilisateur à la base de données grâce aux données passées dans le formulaire d'inscription.
 
 ### GET - /access/:door
