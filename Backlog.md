@@ -221,22 +221,23 @@ En tant qu’utilisateur, je veux pouvoir supprimer (une porte de ma liste afin 
 
 ## US n°10 : Historique de fréquentation d'un porte (Matthieu)
 ### Description
-En tant qu’utilisateur, je veux pouvoir accéder à l’historique d’utilisation d’une porte afin d’être au courant de tous les changements d'état de celle-ci qui y ont été effectués depuis sa création au sein de l'application. Le bouton d'accès à cet historique est situé sur la page des détails de la porte pour laquelle je désire voir ces informations (cf. US n°6). Lorsque la page de l'historique est chargée, je désire voir le numéro de la porte en en-tête de la page, ainsi qu'une liste de tous les changements d'états de la porte concernée. Au sein de chaque point de cette liste, je veux y retrouver ces différentes informations :
+En tant qu’utilisateur, je veux pouvoir accéder à l’historique d’utilisation d’une porte afin d’être au courant de tous les changements d'état de celle-ci qui y ont été effectués depuis sa création au sein de l'application. Le bouton d'accès à cet historique est situé sur la page des détails de la porte pour laquelle je désire voir ces informations (cf. US n°6). Lorsque la page de l'historique est chargée, je désire voir le surnom de la porte en en-tête de la page, ainsi qu'une liste de tous les changements d'états de la porte concernée. Au sein de chaque point de cette liste, je veux y retrouver ces différentes informations :
 - La définition du changement d'état qui a été réalisée sur la porte (Ouverture ou Fermeture)
-- L’heure à laquelle le changement d'état a été réalisé
+- L’heure et la date à laquelle le changement d'état a été réalisé
 - Le nom et le prénom de l’utilisateur ayant effectué le changement d'état
 
 <img src="https://user-images.githubusercontent.com/64266650/97495640-28660580-1968-11eb-9b98-1b2389718a74.png" width="300">
 
 Dans le cas où l'historique est vide (lorsqu'aucun changement d'état n'a été enregistré depuis la création de la porte au sein de l'application), alors à la place des différents changements d'état, ce message s'affiche : "Cette porte n'a enregistré aucun changement d'état jusqu'à maintenant."
 
-Dans le coin supérieur droit de la page historique, un bouton "Retour" est présent, celui-ci permettant de revenir à la page précédente, soit la page affichant les détails de la porte.
+En bas de la page historique, un bouton "Retour" est présent, celui-ci permettant de revenir à la page précédente, soit la page affichant les détails de la porte.
 
 ### Prérequis : 
 - US n°6 : Détails d'une porte (C'est à cet endroit que l'accès à la page Historique est possible)
 
 ### Requêtes de l'API utilisées
 - GET /doorHistory/:doorId => Renvoie l'ensemble de l'historique lié à une certaine porte (identifiée grâce à son identifiant appelé doorId dans la requête)
+- GET /users/name => Renvoie l'ensemble des noms et prénoms afin d'annoter quelle personne a modifier l'état de la porte
 
 ### Critères d'acceptation
 - Etant donné que je suis sur la page d'une porte, quand j'appuie sur le bouton 'Historique' de celle-ci, alors une page 'Historique' s'ouvrira .
