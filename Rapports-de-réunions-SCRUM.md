@@ -388,10 +388,10 @@ Le développement des tests unitaires en front-end nous freine vraiment dans l'a
 ## Sprint Backlog
 **Date :** 19/11/2020
 ### Lucas
-* Refactoring US 1. **Temps estimé :** 00h00
-* TT 1.8 Testing. **Temps estimé :** 00h00
-* TT 3.4 Testing.  **Temps estimé :** 00h00
-* TT 3.7 Style. **Temps estimé :** 00h00
+* Refactoring US 1. **Temps estimé :** 03h00
+* TT 1.8 Testing. **Temps estimé :** 05h00
+* TT 3.4 Testing.  **Temps estimé :** 03h00
+* TT 3.7 Style. **Temps estimé :** 00h30
 ### Nathan
 * Refactoring US 2. **Temps estimé :** 00h00
 * Style navigation. **Temps estimé :** 00h00
