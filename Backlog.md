@@ -174,7 +174,7 @@ En tant qu’utilisateur, je veux pouvoir cliquer sur une porte et interagir ave
 En tant qu’utilisateur, je veux pouvoir ouvrir ou fermer une porte choisie à distance via l'application.
 * Lorsque l’utilisateur arrive sur la page de la porte, il y verra un bouton qui sera soit “Ouverture” soit “Fermeture” en fonction de l’état de la porte.
 * Lorsque l'utilisateur cliquera sur le bouton cela aura pour effet d’envoyer une requête à notre µcontroleur pour ouvrir ou fermer la porte.
-* Lorsque l’utilisateur cliquera sur le bouton, cela aura pour effet de le rendre inaccessible en le grisant pendant que la porte s’ouvre/se ferme.
+* Lorsque l’utilisateur cliquera sur le bouton, cela aura pour effet de le rendre inaccessible en changeant le texte du bouton en "Ouverture../Fermeture.."
 * Lorsque l’opération est terminée, le bouton redevient plein et son texte a changé(ouverture/fermeture).
 * Lorsque l’opération est terminée, le statut de la porte a été modifié.
 
