@@ -404,14 +404,14 @@ Le développement des tests unitaires en front-end nous freine vraiment dans l'a
 * TT 14.5 Style. **Temps estimé :** 1h
 * TT 14.6 Testing. **Temps estimé :** 3h
 ### Tom
-* Refactoring US 5. **Temps estimé :** 00h00
-* TT 5.6 Testing. **Temps estimé :** 00h00
-* TT 13.1 Onglet par défaut "porte favorite". **Temps estimé :** 00h00
-* TT 13.2 Récupération des portes les plus ouvertes. **Temps estimé :** 00h00
-* TT 13.3 Affichage des portes les plus ouvertes. **Temps estimé :** 00h00
-* TT 13.4 Ouverture/fermeture rapides des portes favorites. **Temps estimé :** 00h00
-* TT 13.5 Style. **Temps estimé :** 00h00
-* TT 13.6 Testing.  **Temps estimé :** 00h00
+* Refactoring US 5. **Temps estimé :** 2h00
+* TT 5.6 Testing. **Temps estimé :** 8h00
+* TT 13.1 Onglet par défaut "porte favorite". **Temps estimé :** 00h10
+* TT 13.2 Récupération des portes les plus ouvertes. **Temps estimé :** 1h30
+* TT 13.3 Affichage des portes les plus ouvertes. **Temps estimé :** 1h30
+* TT 13.4 Ouverture/fermeture rapides des portes favorites. **Temps estimé :** 2h30
+* TT 13.5 Style. **Temps estimé :** 2h
+* TT 13.6 Testing.  **Temps estimé :** 6h
 ### Matthieu
 * Refactoring US 6. **Temps estimé :** 00h00
 * Refactoring US 10.  **Temps estimé :** 00h00
