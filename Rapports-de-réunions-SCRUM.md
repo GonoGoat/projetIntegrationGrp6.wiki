@@ -1,9 +1,9 @@
 # Liste des sprints
-## [Sprint 1 (17/09 → 30/09)](https://github.com/PastoriLucas/projetIntegrationGrp6/wiki/Rapports-de-r%C3%A9unions-SCRUM#sprint-1-1709--0110-1)
-## [Sprint 2 (01/10 → 14/10)](https://github.com/PastoriLucas/projetIntegrationGrp6/wiki/Rapports-de-r%C3%A9unions-SCRUM#sprint-2-0110--1510-1)
-## [Sprint 3 (15/10 → 28/10)](https://github.com/PastoriLucas/projetIntegrationGrp6/wiki/Rapports-de-r%C3%A9unions-SCRUM#sprint-3-1510--2910-1)
-## [Sprint 4 (29/10 → 18/11)](https://github.com/PastoriLucas/projetIntegrationGrp6/wiki/Rapports-de-r%C3%A9unions-SCRUM#sprint-4-2910--1811-1)
-## [Sprint 5 (19/11 → 02/12)](https://github.com/PastoriLucas/projetIntegrationGrp6/wiki/Rapports-de-r%C3%A9unions-SCRUM#sprint-5-1911--0212-1)
+## [Sprint 1 (17/09 → 30/09)](https://github.com/GonoGoat/projetIntegrationGrp6/wiki/Rapports-de-r%C3%A9unions-SCRUM#sprint-1-1709--0110-1)
+## [Sprint 2 (01/10 → 14/10)](https://github.com/GonoGoat/projetIntegrationGrp6/wiki/Rapports-de-r%C3%A9unions-SCRUM#sprint-2-0110--1510-1)
+## [Sprint 3 (15/10 → 28/10)](https://github.com/GonoGoat/projetIntegrationGrp6/wiki/Rapports-de-r%C3%A9unions-SCRUM#sprint-3-1510--2910-1)
+## [Sprint 4 (29/10 → 18/11)](https://github.com/GonoGoat/projetIntegrationGrp6/wiki/Rapports-de-r%C3%A9unions-SCRUM#sprint-4-2910--1811-1)
+## [Sprint 5 (19/11 → 02/12)](https://github.com/GonoGoat/projetIntegrationGrp6/wiki/Rapports-de-r%C3%A9unions-SCRUM#sprint-5-1911--0212-1)
 
 ***
 
