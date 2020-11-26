@@ -370,3 +370,61 @@ Le développement des tests unitaires en front-end nous freine vraiment dans l'a
 ### Points négatifs
 * Prise en main difficile des test(but/fonctionnement)
 * Personne à vérifié la date de fin de sprint et donc nous pensions que c'était la semaine passée(12.11)
+
+# Sprint 5 (19/11 → 02/12)
+## Product Backlog
+**Date :** 19/11/2020
+* Tout le monde excepté Nathan continuera d'avancer sur ses formations respectives.
+* Lucas repassera sur les fonctionnalités de l'inscription.
+* Nathan repassera sur les fonctionnalités de la connexion et se penchera sur l'accès à l'application (réservé aux personnes connectées).
+* Gauthier commencera la création de porte par un administrateur (US 14).
+* Tom repassera sur les fonctionnalités de la liste des portes de l'utilisateur et débutera la fonctionnalité d'ajout de porte favorite (US 13)
+* Arnaud repassera sur le style de la navigation.
+* Matthieu repassera sur le détail des portes ainsi que l'historique de celle-ci. Il aidera également Nathan dans la gestion de l'accès à l'application au besoin.
+* Damien débutera la modification des données personnelles de l'utilisateur (US 11).
+
+## Sprint Backlog
+**Date :** 19/11/2020
+### Lucas
+* Refactoring US 1. **Temps estimé :** 00h00
+* TT 1.8 Testing. **Temps estimé :** 00h00
+* TT 3.4 Testing.  **Temps estimé :** 00h00
+* TT 3.7 Style. **Temps estimé :** 00h00
+### Nathan
+* Refactoring US 2. **Temps estimé :** 00h00
+* Style navigation. **Temps estimé :** 00h00
+### Gauthier
+* TT 4.0 Test Unitaires. **Temps restant estimé :** 5h00
+* TT 14.1 Ajout au menu de navigation. **Temps estimé :** 1h
+* TT 14.2 Accès réservé à l'administrateur. **Temps estimé :** 1h
+* TT 14.3 Fonctionnalité front-end. **Temps estimé :** 4h
+* TT 14.4 Adaptation back-end. **Temps estimé :** 2h30
+* TT 14.5 Style. **Temps estimé :** 1h
+* TT 14.6 Testing. **Temps estimé :** 3h
+### Tom
+* Refactoring US 5. **Temps estimé :** 00h00
+* TT 5.6 Testing. **Temps estimé :** 00h00
+* TT 13.1 Onglet par défaut "porte favorite". **Temps estimé :** 00h00
+* TT 13.2 Récupération des portes les plus ouvertes. **Temps estimé :** 00h00
+* TT 13.3 Affichage des portes les plus ouvertes. **Temps estimé :** 00h00
+* TT 13.4 Ouverture/fermeture rapides des portes favorites. **Temps estimé :** 00h00
+* TT 13.5 Style. **Temps estimé :** 00h00
+* TT 13.6 Testing.  **Temps estimé :** 00h00
+### Matthieu
+* Refactoring US 6. **Temps estimé :** 00h00
+* Refactoring US 10.  **Temps estimé :** 00h00
+* TT 6.6 Testing. **Temps estimé :** 00h00
+* TT 10.6 Testing. **Temps estimé :** 00h00
+### Arnaud
+* TT 8.5 Testing. **Temps estimé :** 00h00
+* Style navigation. **Temps estimé :** 00h00
+### Damien
+* TT 7.7 Testing. **Temps estimé :** 00h00
+* TT 11.1 Onglet "Mon compte". **Temps estimé :** 00h00
+* TT 11.2 Affichage des informations du compte. **Temps estimé :** 00h00
+* TT 11.3 Bouton de modification des données. **Temps estimé :** 00h00
+* TT 11.4 Modification des données existantes. **Temps estimé :** 00h00
+* TT 11.5 Interaction API. **Temps estimé :** 00h00
+* TT 11.6 Modification du mot de passe.  **Temps estimé :** 00h00
+* TT 11.7 Style. **Temps estimé :** 00h00
+* TT 11.8 Testing. **Temps estimé :** 00h00
