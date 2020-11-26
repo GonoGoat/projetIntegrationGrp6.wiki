@@ -341,6 +341,7 @@ Le seul problème qui a persisté concerne de nombreux conflits avec les "node_m
 
 ### Bloquage
 Le développement des tests unitaires en front-end nous freine vraiment dans l'avancement de notre projet : Savoir quoi tester exactement et surtout comment l'accomplir.
+
 ## Sprint retrospective/Review
 **Date :** 19/11/2020
 
@@ -429,3 +430,26 @@ Le développement des tests unitaires en front-end nous freine vraiment dans l'a
 * TT 11.6 Modification du mot de passe.  **Temps estimé :** 00h00
 * TT 11.7 Style. **Temps estimé :** 00h00
 * TT 11.8 Testing. **Temps estimé :** 00h00
+
+## "Weekly Scrum"
+**Date :** 12/11/2020
+### Travail effectué
+* Lucas a avancé sur le refactoring de l'US 1 ainsi que les tests de cette US. Il a également terminé le refactoring de la US 3 et de la TT 1.3 Cryptage des mots de passe.
+* Nathan a avancé sur le refactoring de l'US 2 ainsi que les tests de cette US.
+* Gauthier a terminé le testing de l'US 4.
+* Tom a terminé le refactoring de l'US 5 et a avancé sur son testing. Il a également débuté l'US 13 avec la réalisation de la TT 13.1.
+* Matthieu a refactoré les US 6 et 10 et a avancé sur la gestion de l'accès à l'application.
+* Arnaud avancé sur le refactoring de l'US 8 et a terminé les tests de cette US.
+* Damien a travaillé sur la sécurité de la porte et a refactoré la TT 7.6 Interraction entre le module wifi et l'application.
+
+### Travail restant
+* Lucas terminera de refactorer l'US 1. Il devra également finir les tests des US 1 et 3.
+* Nathan terminera de refactorer l'US 2 ainsi que son testing.
+* Gauthier développera la US 14 Création d'une porte.
+* Tom terminera de refactorer l'US 5 ainsi que son testing. Il essaiera également de finir la US 13 Porte favorite.
+* Matthieu terminera le testing des US 10 et 6 et terminera la gestion d'accès de l'application.
+* Arnaud terminera de refactorer l'US 8 et refera le style de la navigation.
+* Damien avancera sur les tests unitaires débutera le développement de l'US 11 Informations personnelles.
+
+### Bloquage
+Nous avons rencontré beaucoup de difficultés à adapter nous documenter sur la réalisation des tests et par la suite de les adapter à notre code.
