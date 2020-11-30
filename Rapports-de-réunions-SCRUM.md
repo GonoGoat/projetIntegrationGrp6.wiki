@@ -413,10 +413,10 @@ Le développement des tests unitaires en front-end nous freine vraiment dans l'a
 * TT 13.5 Style. **Temps estimé :** 2h
 * TT 13.6 Testing.  **Temps estimé :** 6h
 ### Matthieu
-* Refactoring US 6. **Temps estimé :** 00h00
-* Refactoring US 10.  **Temps estimé :** 00h00
-* TT 6.6 Testing. **Temps estimé :** 00h00
-* TT 10.6 Testing. **Temps estimé :** 00h00
+* Refactoring US 6. **Temps estimé :** 01h30
+* Refactoring US 10.  **Temps estimé :** 01h00
+* TT 6.6 Testing. **Temps estimé :** 04h00
+* TT 10.6 Testing. **Temps estimé :** 03h00
 ### Arnaud
 * TT 8.5 Testing. **Temps estimé :** 00h00
 * Style navigation. **Temps estimé :** 00h00
