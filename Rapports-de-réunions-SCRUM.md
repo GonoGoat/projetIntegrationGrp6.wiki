@@ -432,7 +432,7 @@ Le développement des tests unitaires en front-end nous freine vraiment dans l'a
 * TT 11.8 Testing. **Temps estimé :** 00h00
 
 ## "Weekly Scrum"
-**Date :** 12/11/2020
+**Date :** 26/11/2020
 ### Travail effectué
 * Lucas a avancé sur le refactoring de l'US 1 ainsi que les tests de cette US. Il a également terminé le refactoring de la US 3 et de la TT 1.3 Cryptage des mots de passe.
 * Nathan a avancé sur le refactoring de l'US 2 ainsi que les tests de cette US.
