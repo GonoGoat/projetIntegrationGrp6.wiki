@@ -371,7 +371,7 @@ Le développement des tests unitaires en front-end nous freine vraiment dans l'a
 * De plus en  plus rapide pour mettre en place des fonctionnalités
 ### Points négatifs
 * Prise en main difficile des test(but/fonctionnement)
-* Personne à vérifié la date de fin de sprint et donc nous pensions que c'était la semaine passée(12.11)
+* Personne a vérifié la date de fin de sprint et donc nous pensions que c'était la semaine passée(12.11)
 
 # Sprint 5 (19/11 → 02/12)
 ## Product Backlog
@@ -381,7 +381,7 @@ Le développement des tests unitaires en front-end nous freine vraiment dans l'a
 * Nathan repassera sur les fonctionnalités de la connexion et se penchera sur l'accès à l'application (réservé aux personnes connectées).
 * Gauthier commencera la création de porte par un administrateur (US 14).
 * Tom repassera sur les fonctionnalités de la liste des portes de l'utilisateur et débutera la fonctionnalité d'ajout de porte favorite (US 13)
-* Arnaud repassera sur le style de la navigation.
+* Arnaud repassera sur le style de la navigation ainsi que le testing et refactorisation de la US8.
 * Matthieu repassera sur le détail des portes ainsi que l'historique de celle-ci. Il aidera également Nathan dans la gestion de l'accès à l'application au besoin.
 * Damien débutera la modification des données personnelles de l'utilisateur (US 11).
 
@@ -418,8 +418,9 @@ Le développement des tests unitaires en front-end nous freine vraiment dans l'a
 * TT 6.6 Testing. **Temps estimé :** 04h00
 * TT 10.6 Testing. **Temps estimé :** 03h00
 ### Arnaud
-* TT 8.5 Testing. **Temps estimé :** 00h00
-* Style navigation. **Temps estimé :** 00h00
+* Refactoring US 8. **Temps estimé :** 01h00
+* TT 8.5 Testing. **Temps estimé :** 03h00
+* Style navigation. **Temps estimé :** 05h00
 ### Damien
 * TT 7.7 Testing. **Temps estimé :** 00h00
 * TT 11.1 Onglet "Mon compte". **Temps estimé :** 00h00
@@ -440,7 +441,7 @@ Le développement des tests unitaires en front-end nous freine vraiment dans l'a
 * Tom a terminé le refactoring de l'US 5 et a avancé sur son testing. Il a également débuté l'US 13 avec la réalisation de la TT 13.1.
 * Matthieu a refactoré les US 6 et 10 et a avancé sur la gestion de l'accès à l'application.
 * Arnaud avancé sur le refactoring de l'US 8 et a terminé les tests de cette US.
-* Damien a travaillé sur la sécurité de la porte et a refactoré la TT 7.6 Interraction entre le module wifi et l'application.
+* Damien a travaillé sur la sécurité de la porte et a refactorer la TT 7.6 Interaction entre le module wifi et l'application.
 
 ### Travail restant
 * Lucas terminera de refactorer l'US 1. Il devra également finir les tests des US 1 et 3.
