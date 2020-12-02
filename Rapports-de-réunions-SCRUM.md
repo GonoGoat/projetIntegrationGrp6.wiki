@@ -393,8 +393,9 @@ Le développement des tests unitaires en front-end nous freine vraiment dans l'a
 * TT 3.4 Testing.  **Temps estimé :** 03h00
 * TT 3.7 Style. **Temps estimé :** 00h30
 ### Nathan
-* Refactoring US 2. **Temps estimé :** 00h00
-* Style navigation. **Temps estimé :** 00h00
+* Refactoring US 2. **Temps estimé :** 03h00
+* Style navigation. **Temps estimé :** 04h00
+* TT 2.6 Testing. **Temps estimé :** 5h
 ### Gauthier
 * TT 4.0 Test Unitaires. **Temps restant estimé :** 5h00
 * TT 14.1 Ajout au menu de navigation. **Temps estimé :** 1h
