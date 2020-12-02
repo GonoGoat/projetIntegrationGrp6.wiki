@@ -423,15 +423,10 @@ Le développement des tests unitaires en front-end nous freine vraiment dans l'a
 * TT 8.5 Testing. **Temps estimé :** 03h00
 * Style navigation. **Temps estimé :** 05h00
 ### Damien
-* TT 7.7 Testing. **Temps estimé :** 00h00
-* TT 11.1 Onglet "Mon compte". **Temps estimé :** 00h00
-* TT 11.2 Affichage des informations du compte. **Temps estimé :** 00h00
-* TT 11.3 Bouton de modification des données. **Temps estimé :** 00h00
-* TT 11.4 Modification des données existantes. **Temps estimé :** 00h00
-* TT 11.5 Interaction API. **Temps estimé :** 00h00
-* TT 11.6 Modification du mot de passe.  **Temps estimé :** 00h00
-* TT 11.7 Style. **Temps estimé :** 00h00
-* TT 11.8 Testing. **Temps estimé :** 00h00
+* TT 11.1 Onglet "Mon compte". **Temps estimé :** 01h00
+* TT 11.2 Affichage des informations du compte. **Temps estimé :** 04h00
+* TT 11.7 Style. **Temps estimé :** 00h30
+
 
 ## "Weekly Scrum"
 **Date :** 26/11/2020
