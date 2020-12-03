@@ -516,10 +516,10 @@ Nous avons rencontré beaucoup de difficultés à adapter nous documenter sur la
 ## Sprint Backlog
 **Date :** 03/12/2020
 ### Lucas
-* TT 11.5 Interaction avec DB. **Temps estimé :** 00h00
-* TT 11.6 Modification de mot de passe.**Temps estimé :** 00h00
-* TT 11.7 Style.**Temps estimé :** 00h00
-* TT 11.8 Testing. **Temps estimé :** 00h00
+* TT 11.5 Interaction avec DB. **Temps estimé :** 02h00
+* TT 11.6 Modification de mot de passe.**Temps estimé :** 03h00
+* TT 11.7 Style.**Temps estimé :** 01h30
+* TT 11.8 Testing. **Temps estimé :** 02h00
 ### Matthieu
 * Refactoring US 7. **Temps estimé :** 00h00
 ### Damien
