@@ -6,6 +6,20 @@
 ## [Sprint 5 (19/11 → 02/12)](https://github.com/GonoGoat/projetIntegrationGrp6/wiki/Rapports-de-r%C3%A9unions-SCRUM#sprint-5-1911--0212-1)
 
 ***
+# Introduction
+Dans le cadre du cours, il nous a été demandé d'adopter la méthodologie SCRUM dans le cadre de notre organisation. Voici donc comment nous l'avons implémenté :
+1. Chaque sprint est constitué de 2 semaines
+2. Au début de chaque sprint, 2 réunions seront effectuées :
+* **Product Backlog** : Fixer ce qui va être fait pour le client, ce qui sera à lui montrer à la fin du sprint. Les personnes travaillant sur chaque parties seront également fixées.
+* **Sprint Backlog** : Fixer d'un point de vue technique tout ce qui sera à faire et par qui durant le sprint.
+3. Au milieu du sprint (après une semaine), un "Weekly Scrum" sera organisé. Normalement appelé "Daily Scrum", nous l'avons appelé ainsi car nous ne pouvions pas faire de suivi quotidien du projet. En effet, dans un cadre scolaire, nous avons préféré nous fixé une seule date intermédiaire pour voir l'avancement du projet. Le "Weekly Scrum" met en avant les points suivants :
+* Le travail effectué par chacun
+* Le travail restant pour chacun
+* Les points de bloquage communs à l'équipe ou propre à un de ses membres.
+4. En fin de sprint, après la démonstration, nous organisons la **Sprint Retrospective**. Celle-ci a pour but de recenser le travail effectué et les heures consacrées par chacun, ainsi que les points positifs et négatifs du sprint.
+*Remarque :* Nous avons tout de même souhaité continuer les réunions Scrum après le dernier sprint prévu (Sprint 5). Voilà donc pourquoi nous avons produits les rapports Scrum de ce "sprint".
+
+
 
 # Sprint 1 (17/09 → 30/09)
 
@@ -486,3 +500,40 @@ Nous avons rencontré beaucoup de difficultés à adapter nous documenter sur la
 
 ### Points négatifs
 * Quelques incompréhension lorsqu'une personne a besoin du code d'un autre.
+
+# "Sprint final" (03/12 → 16/12)
+## Product Backlog
+**Date :** 03/12/2020
+* Lucas sera chargé de terminer l'US 11 Données personnelles
+* Matthieu peaufinera le système d'ouverture/fermeture de la porte.
+* Damien développera la nouvelle TT de l'US 11, à savoir la TT 11.9 Suppression de compte
+* Gauthier terminera la US 14 création de porte
+* Arnaud s'occupera de l'implémentation de la sécurité au sein de notre infrastructure
+* Nathan débutera des tests d'intégration et produira les premiers schémas.
+* Tom terminera l'US 13 Portes favorites
+
+## Sprint Backlog
+**Date :** 03/12/2020
+### Lucas
+* TT 11.5 Interaction avec DB. **Temps estimé :** 00h00
+* TT 11.6 Modification de mot de passe.**Temps estimé :** 00h00
+* TT 11.7 Style.**Temps estimé :** 00h00
+* TT 11.8 Testing. **Temps estimé :** 00h00
+### Damien
+* TT 11.9 Suppression de compte. **Temps estimé :** 00h00
+### Gauthier
+* TT 14.2 Accès réservé à l'administrateur. **Temps réestimé :** 2h
+* TT 14.3 Fonctionnalité front-end. **Temps restant estimé :** 1h
+* TT 14.4 Adaptation back-end. **Temps restant estimé :** 1h
+* TT 14.5 Style. **Temps estimé :** 2h
+* TT 14.6 Testing. **Temps estimé :** 3h
+### Arnaud
+* Implémentation de la sécurité.  **Temps estimé :** 00h00
+* Analyse de sécurité.  **Temps estimé :** 00h00
+### Nathan
+* Test d'intégration Postman. **Temps estimé :** 00h00
+* Schémas DB. **Temps estimé :** 00h00
+### Tom
+* Refactoring TT 13.4 Interaction des portes. **Temps estimé :** 00h00
+* TT 13.5 Style. **Temps estimé :** 00h00
+* TT 13.6 Testing. **Temps estimé :** 00h00
