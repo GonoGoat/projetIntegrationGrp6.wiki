@@ -450,3 +450,38 @@ Le développement des tests unitaires en front-end nous freine vraiment dans l'a
 
 ### Bloquage
 Nous avons rencontré beaucoup de difficultés à adapter nous documenter sur la réalisation des tests et par la suite de les adapter à notre code.
+
+## Sprint Retrospective/Review
+**Date :** 03/12/2020
+
+**Rédacteur :** Matthieu Luyckx
+
+### Travail effectué
+* Lucas s'est penché sur le refactoring des User Stories 1 & 3 (inscription et réinitialisation de mots de passe). Ca a été principalement l'encryption de mots de passe et la gestion d'erreurs/succès pour la US 1, et pour la US 3, il a créé des mots de passes plus sécurisés lors de l'oubli de mots de passe, ainsi que la gestion d'erreurs et de succès. Il a également avancé sur ses tests.
+* Nathan a réalisé les tests pour les User Stories 2 et 12 (connexion et déconnexion), et a également refactoré ces deux mêmes US.
+* Arnaud a refactoré la User Story 8 (Nom et tags des portes), en a fait les tests et s'est penché sur la navigation de l'application.
+* Gauthier a retravaillé sur la User Story 4 (l'ajout d'une porte), et a avancé sur la création de porte (l'ajout au Drawer de navigation est effectué, et le front-end et le backend sont en avancement)
+* Damien quant à lui a réalisé les tests pour sa User Story 7 (L'ouverture et fermeture de la porte), et a commencé la modification des informations du compte.
+* Tom a terminé la User Story 5 (La liste des portes) et l'a retravaillée, et a bien avancé sur la page des portes favorites.
+* Matthieu, lui, a réalisé la gestion d'erreurs pour l'ouverture et la fermeture de la porte, a refactoré la User Story 10 (historique des portes). Il a également aidé Damien dans la modification des informations du compte.
+
+## Temps investi
+* Arnaud : **11h10** (6h55 Backend + 4h15 Frontend)
+* Damien : **13h30** (6h Frontend + 4h30 Discussion + 3h Electronique)
+* Gauthier : **22h05** (2h API + 2h35 Discussion + 17h30 Frontend)
+* Lucas : **21H54** (1h20 Backend + 19h21 Frontend + 1h11 Maquette)
+* Matthieu : **21h49** (1h32 API + 20h16 Frontend)
+* Nathan : **14h12** (00h45 Discussion + 13h27 Frontend)
+* Tom : **17h05** (00h30 Discussion + 16h35 Frontend)
+
+**Temps des réunions :**
+* Sprint/Product Backlog : **45min**
+* Weekly Scrum : **1h15**
+* Briefing Démo : **25min**
+* Sprint Retrospective : **1h**
+
+### Points positifs
+* Le projet prend tout doucement forme, nous sentons tous que nous arrivons à quelque chose de concret au vu de la présentation et de la défense finale dans 2 semaines et c'est assez motivant pour terminer et peaufiner le projet.
+
+### Points négatifs
+* Quelques incompréhension lorsqu'une personne a besoin du code d'un autre.
