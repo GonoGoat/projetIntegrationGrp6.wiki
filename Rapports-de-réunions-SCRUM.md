@@ -4,6 +4,7 @@
 ## [Sprint 3 (15/10 → 28/10)](https://github.com/GonoGoat/projetIntegrationGrp6/wiki/Rapports-de-r%C3%A9unions-SCRUM#sprint-3-1510--2910-1)
 ## [Sprint 4 (29/10 → 18/11)](https://github.com/GonoGoat/projetIntegrationGrp6/wiki/Rapports-de-r%C3%A9unions-SCRUM#sprint-4-2910--1811-1)
 ## [Sprint 5 (19/11 → 02/12)](https://github.com/GonoGoat/projetIntegrationGrp6/wiki/Rapports-de-r%C3%A9unions-SCRUM#sprint-5-1911--0212-1)
+## ["Sprint final" (03/12 → 16/12)](https://github.com/GonoGoat/projetIntegrationGrp6/wiki/Rapports-de-r%C3%A9unions-SCRUM#sprint-final-0312--1612)
 
 ***
 # Introduction
@@ -519,6 +520,8 @@ Nous avons rencontré beaucoup de difficultés à adapter nous documenter sur la
 * TT 11.6 Modification de mot de passe.**Temps estimé :** 00h00
 * TT 11.7 Style.**Temps estimé :** 00h00
 * TT 11.8 Testing. **Temps estimé :** 00h00
+### Matthieu
+* Refactoring US 7. **Temps estimé :** 00h00
 ### Damien
 * TT 11.9 Suppression de compte. **Temps estimé :** 00h00
 ### Gauthier
