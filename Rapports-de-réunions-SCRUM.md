@@ -352,6 +352,7 @@ Le développement des tests unitaires en front-end nous freine vraiment dans l'a
 * Arnaud: A réalisé les TT 8.1 à 8.4 et a commencé les tests unitaires.
 * Gauthier: A fini la US 4 (réalisé les TT 4.1 à 4.6), a continué sur sa formation react native, a travaillé sur la gestion de trello et de github
 * Matthieu: A fini la US 6 (réalisé: 6.2, 6.5, 6.6), a travaillé sur la US 9 (9.1 à 9.4) et a travaillé sur la US 10(10.1 à 10.6)
+* Tom: A travaillé sur l'accès aux détails des portes (TT 5.4 et 5.5) et il s'est aussi occupé de l'onglet des portes favorites (US 13)
 * Damien: A fini la US 7 sauf les tests
 ### Temps investis
 * Gauthier: 47h
