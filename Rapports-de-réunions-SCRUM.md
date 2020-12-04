@@ -537,6 +537,6 @@ Nous avons rencontré beaucoup de difficultés à adapter nous documenter sur la
 * Test d'intégration Postman. **Temps estimé :** 00h00
 * Schémas DB. **Temps estimé :** 00h00
 ### Tom
-* Refactoring TT 13.4 Interaction des portes. **Temps estimé :** 00h00
-* TT 13.5 Style. **Temps estimé :** 00h00
-* TT 13.6 Testing. **Temps estimé :** 00h00
+* Refactoring TT 13.4 Interaction des portes. **Temps estimé :** 1h30
+* TT 13.5 Style. **Temps estimé :** 1h30
+* TT 13.6 Testing. **Temps estimé :** 2h00
