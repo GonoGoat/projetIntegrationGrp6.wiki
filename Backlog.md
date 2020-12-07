@@ -129,8 +129,9 @@ En tant qu’utilisateur, je souhaite pouvoir ajouter une porte via un id et un 
 ![Formulaire de création d'accès à la porte](https://github.com/GonoGoat/projetIntegrationGrp6/blob/master/Design/ajout%20porte%20(2).png)
 
 ### API utilisée :
-POST /door/detect : Cette requête nous dira si les informations rentrées correspondent bien à celle d'une porte existante en base de données.
-POST /door/add : Cette requête ajoutera une entrée dans la table "access" de notre base de données, avec toutes les données fournies par l'utilisateur lors du dernier formulaire ainsi que l'ID de l'utilisateur ayant fait la requête.
+POST /door/check : Cette requête nous dira si les informations rentrées correspondent bien à celle d'une porte existante en base de données.
+
+POST /door/newaccess: Cette requête ajoutera une entrée dans la table "access" de notre base de données, avec toutes les données fournies par l'utilisateur lors du dernier formulaire ainsi que l'ID de l'utilisateur ayant fait la requête.
 
 
 ### Critères d'acceptation
