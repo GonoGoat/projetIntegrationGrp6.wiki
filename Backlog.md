@@ -82,7 +82,7 @@ Lors du démarrage de l’application, la page de connexion s'affiche. Celle-ci 
 ### Design
 ![Connexion](https://github.com/PastoriLucas/projetIntegrationGrp6/blob/master/Design/login_2.png)
 
-###API utilisé 
+### API utilisé 
 
 GET /doorHistory/user/ (userId a déjà été récupéré) : permettant de récupérer les 3 portes les plus utilisées par l'utilisateur
 
