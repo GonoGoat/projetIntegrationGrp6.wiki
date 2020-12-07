@@ -49,7 +49,7 @@ Cette fonctionnalité me permettra par la suite de me connecter à l’applicati
 ### API utilisé : 
 Post - /newUser : me permettant de rajouter un user dans la base de données.
 
-Get - /userMail/:mail : me permettant de vérifier si le mail qui essaye de s'inscrire n'existe pas déjà.
+Post - /userMail : me permettant de vérifier si le mail qui essaye de s'inscrire n'existe pas déjà.
 
 
 Bien entendu le mot de passe de confirmation ne sera pas envoyé vers la base de données, celui-ci ne sert qu’à la vérification.
