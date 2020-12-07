@@ -82,6 +82,12 @@ Lors du démarrage de l’application, la page de connexion s'affiche. Celle-ci 
 ### Design
 ![Connexion](https://github.com/PastoriLucas/projetIntegrationGrp6/blob/master/Design/login_2.png)
 
+###API utilisé 
+
+GET /doorHistory/user/ (userId a déjà été récupéré) : permettant de récupérer les 3 portes les plus utilisées par l'utilisateur
+
+POST /userConnection/ : permettant de vérifier si le créateur existe bien en base de données
+
 ### Critères d'acceptation
 ÉTANT DONNÉ que je suis sur la page de connexion, QUAND je clique sur le bouton “connexion” et que les formulaires 'e-mail' et 'mot de passe' sont remplis ALORS
 1. L'application envoie les valeurs que l'utilisateur à donné dans le formulaire (POST /userConnection/)
