@@ -162,3 +162,11 @@ Paramètres :
 - Identifiant de l'utilisateur
 - Date
 - Action effectuée
+
+### **PUT** - /resetPassword/
+
+Permet de réinitialiser le mot de passe d'un utilisateur avec un nouveau mot de passe généré aléatoirement.
+
+Paramètre :
+- Adresse mail de l'utlisateur
+
