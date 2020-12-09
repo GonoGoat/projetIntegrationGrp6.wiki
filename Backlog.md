@@ -253,9 +253,9 @@ En bas de la page historique, un bouton "Retour" est présent, celui-ci permetta
 - GET /users/name => Renvoie l'ensemble des noms et prénoms afin d'annoter quelle personne a modifier l'état de la porte
 
 ### Critères d'acceptation
-- Etant donné que je suis sur la page d'une porte, quand j'appuie sur le bouton 'Historique' de celle-ci, alors une page 'Historique' s'ouvrira .
-- Étant donné que je suis sur la page historique d'une certaine porte, alors l'historique de cette porte s'affichera dans la page en question.
-- Etant donné que je suis sur la page historique, alors je désire voir l'ensemble des heures auxquelles les actions ont été réalisées, le nom de l'utilisateur, et les différentes actions qui ont été réalisées.
+- ÉTANT DONNÉ que je suis sur la page d'une porte, QUAND j'appuie sur le bouton 'Historique' de celle-ci, ALORS une page 'Historique' s'ouvrira .
+- ÉTANT DONNÉ que je suis sur la page historique d'une certaine porte, ALORS l'historique de cette porte s'affichera dans la page en question.
+- ÉTANT DONNÉ que je suis sur la page historique, ALORS je désire voir l'ensemble des heures auxquelles les actions ont été réalisées, le nom de l'utilisateur, et les différentes actions qui ont été réalisées.
 
 ## US n°11 : Modification des données personnelles
 ### Description
