@@ -266,7 +266,7 @@ Une page “Mon compte” y serait dédiée. Elle reprendrait toutes les donnée
 ### Description
 En tant qu’utilisateur, je veux pouvoir me déconnecter de l'application afin de laisser la possibilité à d'autres utilisateur de se connecter sur mon appareil.
 
-### Critères d'acceptance 
+### Critères d'acceptation
 
 L'US 2 : Connexion doit être terminée avant de commencer celle-ci.
 
