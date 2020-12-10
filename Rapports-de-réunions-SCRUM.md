@@ -524,7 +524,8 @@ Nous avons rencontré beaucoup de difficultés à adapter nous documenter sur la
 ### Matthieu
 * Refactoring US 7. **Temps estimé :** 01h00
 ### Damien
-* TT 11.9 Suppression de compte. **Temps estimé :** 00h00
+* TT 11.9 Suppression de compte. **Temps estimé :** 4h00
+* Schéma électronique : 0h30
 ### Gauthier
 * TT 14.2 Accès réservé à l'administrateur. **Temps réestimé :** 2h
 * TT 14.3 Fonctionnalité front-end. **Temps restant estimé :** 1h
