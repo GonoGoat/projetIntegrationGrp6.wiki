@@ -534,8 +534,8 @@ Nous avons rencontré beaucoup de difficultés à adapter nous documenter sur la
 * Implémentation de la sécurité.  **Temps estimé :** 00h00
 * Analyse de sécurité.  **Temps estimé :** 00h00
 ### Nathan
-* Test d'intégration Postman. **Temps estimé :** 00h00
-* Schémas DB. **Temps estimé :** 00h00
+* Test d'intégration Postman. **Temps estimé :** 04h00
+* Schémas DB. **Temps estimé :** 00h30
 ### Tom
 * Refactoring TT 13.4 Interaction des portes. **Temps estimé :** 1h30
 * TT 13.5 Style. **Temps estimé :** 1h30
