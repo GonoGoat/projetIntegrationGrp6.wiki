@@ -39,7 +39,7 @@ Doorz permet donc l'ouverture et la fermeture de portes de manière aisée. L'ut
 
 ## 4. Backend
 ### 4.3 [Documentation API](https://github.com/GonoGoat/projetIntegrationGrp6/wiki/4.3-Documentation-API)
-### 4.8 Configuration serveur
+### 4.8 [Configuration serveur](https://github.com/GonoGoat/projetIntegrationGrp6/wiki/4.8-Configuration-Serveur)
 
 ## 5. Frontend
 ### 5.6 Mesure Metrics
