@@ -46,6 +46,6 @@ Doorz permet donc l'ouverture et la fermeture de portes de manière aisée. L'ut
 
 ## 6. Testing
 
-## 7. Sécurité
+## 7. [Sécurité](https://github.com/GonoGoat/projetIntegrationGrp6/wiki/7.-S%C3%A9curit%C3%A9)
 
 ## 9. RSE
