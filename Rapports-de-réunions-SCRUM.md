@@ -564,4 +564,4 @@ Nous avons rencontré beaucoup de difficultés à adapter nous documenter sur la
 * Tout le monde s'occupera de créer les diagrammes de classe des composants qu'ils ont développé.
 
 ### Blocages
-Pour cette dernière semaine, nous n'avons pas eu de blocage en particulier. Le travail a juste été moindre à cause de la charge de travail d'autres cours.
+Pour cette avant-dernière semaine, nous n'avons pas eu de blocage en particulier. Le travail a juste été moindre à cause de la charge de travail d'autres cours.
