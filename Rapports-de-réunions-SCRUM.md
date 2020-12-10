@@ -522,7 +522,7 @@ Nous avons rencontré beaucoup de difficultés à adapter nous documenter sur la
 * TT 11.7 Style.**Temps estimé :** 01h30
 * TT 11.8 Testing. **Temps estimé :** 02h00
 ### Matthieu
-* Refactoring US 7. **Temps estimé :** 00h00
+* Refactoring US 7. **Temps estimé :** 01h00
 ### Damien
 * TT 11.9 Suppression de compte. **Temps estimé :** 00h00
 ### Gauthier
