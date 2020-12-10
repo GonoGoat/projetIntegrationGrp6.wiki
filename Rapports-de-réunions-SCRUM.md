@@ -16,8 +16,9 @@ Dans le cadre du cours, il nous a été demandé d'adopter la méthodologie SCRU
 3. Au milieu du sprint (après une semaine), un "Weekly Scrum" sera organisé. Normalement appelé "Daily Scrum", nous l'avons appelé ainsi car nous ne pouvions pas faire de suivi quotidien du projet. En effet, dans un cadre scolaire, nous avons préféré nous fixé une seule date intermédiaire pour voir l'avancement du projet. Le "Weekly Scrum" met en avant les points suivants :
 * Le travail effectué par chacun
 * Le travail restant pour chacun
-* Les points de bloquage communs à l'équipe ou propre à un de ses membres.
+* Les points de blocage communs à l'équipe ou propre à un de ses membres.
 4. En fin de sprint, après la démonstration, nous organisons la **Sprint Retrospective**. Celle-ci a pour but de recenser le travail effectué et les heures consacrées par chacun, ainsi que les points positifs et négatifs du sprint.
+
 *Remarque :* Nous avons tout de même souhaité continuer les réunions Scrum après le dernier sprint prévu (Sprint 5). Voilà donc pourquoi nous avons produits les rapports Scrum de ce "sprint".
 
 
@@ -105,7 +106,7 @@ la mise en ligne du serveur hébergeant notre API **(3h)**, la mise en place de 
 * Documentation de l'API
 * Calcul de la vélocité de chacun
 
-### Bloquage
+### Blocage
 Le seul problème qui a persisté concerne de nombreux conflits avec les "node_modules" nécessaire au développement de l'application mobile
 
 ## Sprint Retrospective/Review
@@ -213,7 +214,7 @@ Le seul problème qui a persisté concerne de nombreux conflits avec les "node_m
 * Gauthier repassera sur la structure de l'API et des différents end-points. Il pourra également débuter le développement de l'US n°4.
 * Chacun avancera sur ses formations respectives.
 
-### Bloquage
+### Blocage
 * Nathan a rencontré quelques difficultés dans la gestion des différents package nécessaire aux sessions utilisateurs.
 * Lucas a eu besoin d'un certain temps pour maitriser les package Axios et Regex
 * Tom a légèrement bloqué sur le traitement des réponses en JSON.
@@ -329,7 +330,7 @@ Le seul problème qui a persisté concerne de nombreux conflits avec les "node_m
 * Arnaud doit faire l'US n°8.
 * Damien doit terminer l'US n°7.
 
-### Bloquage
+### Blocage
 * Les tests unitaires en React Native sont très difficiles à faire, car il fallait définir quels framework utiliser et également comprendre comment les utiliser.
 * Nous avons rencontré quelques problèmes liés à notre Arduino qui n'avait pas tout le matériel requis pour bien fonctionner.
 * Un effort assez conséquent a dû être effectué pour bien comprendre comment styliser les composants.
@@ -354,7 +355,7 @@ Le seul problème qui a persisté concerne de nombreux conflits avec les "node_m
 * Arnaud terminera la US 8 Nom et Tag des portes.
 * Damien avancera sur la TT 7.6 Liaison entre le module Wifi et l'application.
 
-### Bloquage
+### Blocage
 Le développement des tests unitaires en front-end nous freine vraiment dans l'avancement de notre projet : Savoir quoi tester exactement et surtout comment l'accomplir.
 
 ## Sprint retrospective/Review
@@ -464,7 +465,7 @@ Le développement des tests unitaires en front-end nous freine vraiment dans l'a
 * Arnaud terminera de refactorer l'US 8 et refera le style de la navigation.
 * Damien avancera sur les tests unitaires débutera le développement de l'US 11 Informations personnelles.
 
-### Bloquage
+### Blocage
 Nous avons rencontré beaucoup de difficultés à adapter nous documenter sur la réalisation des tests et par la suite de les adapter à notre code.
 
 ## Sprint Retrospective/Review
@@ -540,3 +541,27 @@ Nous avons rencontré beaucoup de difficultés à adapter nous documenter sur la
 * Refactoring TT 13.4 Interaction des portes. **Temps estimé :** 1h30
 * TT 13.5 Style. **Temps estimé :** 1h30
 * TT 13.6 Testing. **Temps estimé :** 2h00
+
+## "Weekly Scrum"
+**Date :** 
+### Travail effectué
+* Lucas a terminé les TT 11.5 Ajout à la DB, 11.6 Modifier le mot de passse et 11.7 Style de la page.
+* Matthieu a fini de refactorer l'US 7 et à débuter la refonte de la documentation API
+* Damien n'a pas su avancé sur le projet durant cette semaine
+* Gauthier a terminé les TT 14.2 à 14.4 (Accès réservé administrateur et implémentation front-end/backend). Il a aussi débuter la TT 14.5 Style.
+* Arnaud a configurer la sécurité serveur et a ainsi débuté le rapport de sécurité.
+* Nathan a créer le schéma de base de données.
+* Tom a refactoré la TT 13.4 Interactions des portes et a fini la TT 13.6 Testing. Il a également bien démarré l'analyse RSE du projet.
+
+### Travail restant
+* Lucas terminera la US 11 avec la TT 11.8 Testing. Il se chargera également de réaliser les tests End-to-end.
+* Matthieu terminera la documentation de l'API et s'occupera de la partie "Mesure Metrics"
+* Damien terminera la TT 11.9 Suppression de compte et réalisera également le schéma électronique des composants de notre projet.
+* Gauthier finira la US 14 Créer une porte avec les TT 14.5 Style et 14.6 Testing. Il fera également les tests d'intégration de l'US 4.
+* Arnaud avancera sur l'analyse de sécurité, avec l'analyse de sécurité logicielle, de droit ainsi que l'utilisation de outils de vérifications.
+* Nathan fera les tests d'intégration de l'API sur Postman et s'occupera d'expliquer l'intégration du projet en réalisant le schéma d'infrastructure du projet.
+* Tom termina la US 13 Portes favorites en finissant la TT 13.5 Style. Il terminera également l'analyse RSE du projet.
+* Tout le monde s'occupera de créer les diagrammes de classe des composants qu'ils ont développé.
+
+### Blocages
+Pour cette dernière semaine, nous n'avons pas eu de blocage en particulier. Le travail a juste été moindre à cause de la charge de travail d'autres cours.
