@@ -26,7 +26,7 @@ DoorZ est une application permettant l'ouverture et la fermeture de portes à pa
 Doorz permet donc l'ouverture et la fermeture de portes de manière aisée. L'utilisation rapide et efficace de l'application a été réfléchi, entre autre en redirigeant l'utilisateur dès le démarrage vers une page contenant ses 3 portes le plus fréquemment utilisées, permettant d'éviter au maximum la perte de temps en navigation dans l'application. Un système de tag a également été mis en place permettant de regrouper ses portes pour optimiser la rapidité d'utilisation. 
 
 ### 2.2 [Backlog avec US ordonnées par ordre d'importance](https://github.com/GonoGoat/projetIntegrationGrp6/wiki/2.2-Backlog)
-### 2.6 [Application et intégration](https://github.com/GonoGoat/projetIntegrationGrp6/wiki/2.6-Choix-techniques)
+### 2.6 [Application et intégration](https://github.com/GonoGoat/projetIntegrationGrp6/wiki/2.6-Application-et-Int%C3%A9gration)
 ### 2.7 [Documentation et schémas](https://github.com/GonoGoat/projetIntegrationGrp6/wiki/2.7-Documentation-et-sch%C3%A9mas)
 
 ## 3. Collaboration
