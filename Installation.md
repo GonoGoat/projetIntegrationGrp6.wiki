@@ -1,4 +1,4 @@
-Avant tout, il faut que vous ayez installé Node.js sur votre machine.
+Avant tout, il faut que vous ayez installé Node.js sur votre machine. (https://nodejs.org/fr/download/)
 
 
 Pour installer notre application, vous devez d'abord clone notre github:
