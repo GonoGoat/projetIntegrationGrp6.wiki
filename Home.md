@@ -44,7 +44,7 @@ Doorz permet donc l'ouverture et la fermeture de portes de manière aisée. L'ut
 ## 5. Frontend
 ### 5.6 [Mesure Metrics](https://github.com/GonoGoat/projetIntegrationGrp6/wiki/5.6-Mesures-Metrics)
 
-## 6. Testing
+## 6. [Testing](https://github.com/GonoGoat/projetIntegrationGrp6/wiki/6.-Testing)
 
 ## 7. [Sécurité](https://github.com/GonoGoat/projetIntegrationGrp6/wiki/7.-S%C3%A9curit%C3%A9)
 
