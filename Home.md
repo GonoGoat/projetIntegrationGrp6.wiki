@@ -36,6 +36,7 @@ Doorz permet donc l'ouverture et la fermeture de portes de manière aisée. L'ut
 ### 3.3 [Trello](https://trello.com/b/fmkcZz6E/projet-dint%C3%A9gration)
 ### 3.4 [Clockify](https://github.com/GonoGoat/projetIntegrationGrp6/wiki/3.4-Clockify)
 ### 3.6 Règles de bonne pratiques
+Nous ne nous sommes pas réellement fixé de règles à appliquer de l'ensemble outre les règles de "base" de la programmation tel que bien indenter son code, écrire des fonctions utiles, que le nom de ces fonctions soit claire, etc..
 
 ## 4. Backend
 ### 4.3 [Documentation API](https://github.com/GonoGoat/projetIntegrationGrp6/wiki/4.3-Documentation-API)
