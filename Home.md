@@ -10,7 +10,7 @@
 
 ## 1. Général
 ### 1.2 [Points d'améliorations](https://github.com/GonoGoat/projetIntegrationGrp6/wiki/1.2-Points-d'am%C3%A9liorations)
-### 1.5 Aspects intéressants
+### 1.5 [Aspects intéressants](https://github.com/GonoGoat/projetIntegrationGrp6/wiki/1.5-Aspects-int%C3%A9ressants)
 
 ## 2. Définition du projet, Analyse, sprints et Intégration
 ### 2.1 [Description du projet](https://github.com/GonoGoat/projetIntegrationGrp6/wiki/2.1-Description-du-projet)
